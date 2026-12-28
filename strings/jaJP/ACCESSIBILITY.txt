@@ -1,0 +1,2135 @@
+TAG	TEXT	COMMENT
+ACCESSIBILITY_WELCOME_TO_HEARTHSTONE	Hearthstoneへようこそ	
+
+ACCESSIBILITY_PRESS_KEY_TO_START	{0} を押してスタート	0=key e.g. Press Enter to start
+ACCESSIBILITY_PRESS_KEY_TO_CONTINUE	{0} を押して続ける	0=key e.g. Press Enter to continue
+ACCESSIBILITY_PRESS_KEY_TO_FINISH	{0} を押して完了	0=key e.g. Press Enter to finish
+ACCESSIBILITY_PRESS_KEY_TO_GO_BACK	{0} を押して戻る	0=key e.g. Press backspace to go back
+ACCESSIBILITY_PRESS_KEY_TO_READ_DETAILS	{0} を押して詳細を確認	0=key e.g. Press space to read more details
+ACCESSIBILITY_PRESS_KEY_TO_EXIT	{0} を押して終了	0=key e.g. Press Enter to exit
+ACCESSIBILITY_PRESS_KEY_ONCE_DONE	完了したら {0} を押してください	0=key e.g. Press Enter once you're done
+
+ACCESSIBILITY_MENU_HELP_NO_BACK_BUTTON	上下の矢印キーを使用してメニュー項目を移動します。 {0} を押して決定します	0=Enter key
+ACCESSIBILITY_MENU_HELP_WITH_BACK_BUTTON	上下の矢印キーを使用してメニュー項目を移動します。  {0} を押して決定します。 {1} を押して戻ります	0=Enter key 1=Backspace key
+ACCESSIBILITY_MENU_HORIZONTAL_HELP_NO_BACK_BUTTON	左右の矢印キーを使用してメニュー項目を移動します。 上下の矢印キーを使用してオプションを読みます。 {0} を押してオプションを決定します	0=Enter key
+ACCESSIBILITY_MENU_HORIZONTAL_HELP_WITH_BACK_BUTTON	左右の矢印キーを使用してメニュー項目を移動します。 上下の矢印キーを使用してオプションを読みます。 {0} を押してオプションを決定します。 {1} を押して戻ります	0=Enter key 1=Backspace key
+ACCESSIBILITY_MENU_OPTION_FORMAT	{0} {1}の{2}	0=option name 1=option number 2=options count e.g. Options 1 of 2
+ACCESSIBILITY_LIST_NO_ITEMS	項目なし	
+
+ACCESSIBILITY_OPTIONS_MENU_TITLE	オプションメニュー	
+ACCESSIBILITY_OPTIONS_MENU_GRAPHICS_QUALITY_OPTION	画質	
+ACCESSIBILITY_OPTIONS_MENU_GRAPHICS_RESOLUTION_OPTION	解像度	
+ACCESSIBILITY_OPTIONS_MENU_DEBUG_LOGGING_OPTION	このゲームの起動中にデバッグログを有効化	
+ACCESSIBILITY_OPTIONS_MENU_SPEECH_IN_BACKGROUND_OPTION	バックグラウンドでの読み上げ	
+ACCESSIBILITY_OPTIONS_MENU_SAVE_BATTLE_LOGS	対戦中の記録を自動的にbattle logsフォルダに保存	
+ACCESSIBILITY_OPTIONS_MENU_ADJUST_VOLUME	左右の矢印キーを使用して音量を調整します	
+ACCESSIBILITY_OPTIONS_MENU_CHECKBOX_LABEL	{0} チェックボックス	0=checkbox name e.g. {Fullscreen} checkbox
+ACCESSIBILITY_OPTIONS_MENU_CHECKBOX_CHECKED	チェック	
+ACCESSIBILITY_OPTIONS_MENU_CHECKBOX_NOT_CHECKED	チェックなし	
+ACCESSIBILITY_OPTIONS_MENU_AUTO_ATTACK_SPEED	オートアタックの早さ: {0}	Options menu
+ACCESSIBILITY_OPTIONS_MENU_AUTO_ATTACK_SPEED_SLOW	遅い	
+ACCESSIBILITY_OPTIONS_MENU_AUTO_ATTACK_SPEED_MEDIUM	普通	
+ACCESSIBILITY_OPTIONS_MENU_AUTO_ATTACK_SPEED_FAST	早い	
+ACCESSIBILITY_OPTIONS_MENU_AUTO_ATTACK_SPEED_FASTEST	最速	
+
+ACCESSIBILITY_HUB_MAIN_MENU_TITLE	メインメニュー	
+ACCESSIBILITY_HUB_MAIN_MENU_OPTION_GAME_MENU	いつでも {0} を押せばゲームメニューが開きます。 ここで試してみましょう！	0=Esc key
+ACCESSIBILITY_HUB_MAIN_MENU_OPTION_SOCIAL_MENU	いつでも {0} を押せばソーシャルメニューが開きます。ここで試してみましょう！	0=F4 key
+ACCESSIBILITY_HUB_MAIN_MENU_OPTION_HELP	迷ったときは、いつでも {0} を押してください。 視力によるサポートが必要になったら、いつでも {1} を押すことでアクセシビリティを無効にして、通常通りのマウス操作が可能になります。 終わったら、 {1} を押してアクセシビリティを再度有効にしてください	0=Esc key 1=F8 key
+ACCESSIBILITY_HUB_TAVERN_BRAWL_INACCESSIBLE	Hearthstone Access は、酒場の喧嘩の現在のルールをまだサポートしていません。しばらくしてからやってみてください	
+
+ACCESSIBILITY_GLOBAL_LOADING_GAME	ゲームを読み込み中	
+ACCESSIBILITY_GLOBAL_CLOSING_GAME	ゲームを終了しています	
+ACCESSIBILITY_GLOBAL_GAME_LOADED	ゲームを読み込みました	
+ACCESSIBILITY_GLOBAL_LOADING	読み込み中	
+ACCESSIBILITY_GLOBAL_PLEASE_WAIT	お待ちください	
+ACCESSIBILITY_GLOBAL_CARD	カード	
+ACCESSIBILITY_GLOBAL_CARD_PLURAL	カード	
+ACCESSIBILITY_GLOBAL_HERO	ヒーロー	
+ACCESSIBILITY_GLOBAL_HERO_POWER	ヒーローパワー	
+ACCESSIBILITY_GLOBAL_SECRET	{0} 秘策	0=secret class e.g. {Mage} secret
+ACCESSIBILITY_GLOBAL_GAME_SPEED	ゲームスピード {0}	0=current game speed
+ACCESSIBILITY_GLOBAL_GAME_SPEED_CANNOT_ADJUST_VS_PLAYERS	対人戦ではゲームスピードを調整できません	
+ACCESSIBILITY_GLOBAL_NEW_HEARTHSTONE_ACCESS_VERSION_AVAILABLE	Hearthstone Maccessの新しいバージョンがあります。不具合の修正が含まれている場合があるため、できるだけ早くインストーラーをもう一度実行してください	
+ACCESSIBILITY_GLOBAL_CANNOT_DO_THAT	それはできません	
+ACCESSIBILITY_GLOBAL_SWITCH_FORMAT	フォーマットを変更	Used as a menu option for switching between standard, wild and classic
+ACCESSIBILITY_GLOBAL_CHOOSE_FORMAT	フォーマットを選んでください	Used as a menu title for choosing standard, wild or classic
+
+ACCESSIBILITY_GLOBAL_KEYWORD_CURSED	呪い	
+ACCESSIBILITY_GLOBAL_KEYWORD_HAUNTED	呪われた	
+
+ACCESSIBILITY_GLOBAL_ACCESSIBILITY_ON	アクセシビリティ オン	Read when F8 is pressed and accessibility is turned on
+ACCESSIBILITY_GLOBAL_ACCESSIBILITY_OFF	アクセシビリティ オフ	Read when F8 is pressed and accessibility is turned off
+ACCESSIBILITY_GLOBAL_STREAMER_MODE_ON	ストリーマーモード オン	Read when Ctrl+Shift+S is pressed and streamer mode is turned on
+ACCESSIBILITY_GLOBAL_STREAMER_MODE_OFF	ストリーマーモード オフ	Read when Ctrl+Shift+S is pressed and streamer mode is turned off
+
+ACCESSIBILITY_FORMATTING_PERIOD	。	
+ACCESSIBILITY_FORMATTING_SENTENCE_ENDING_CHARACTERS	。！？;	
+ACCESSIBILITY_FORMATTING_LIST_SEPARATOR	、	e.g. the ", " in A, B, C, D and E
+ACCESSIBILITY_FORMATTING_LIST_FINAL_SEPARATOR	そして	e.g. the " and " in A, B, C, D and E
+
+ACCESSIBILITY_FORMATTING_ORDINAL_NUMBER_1	1番目の	Languages with grammatical genders can work around using digits and configure text that uses ordinal numbers such as "minion number 1" instead of "first minion"
+ACCESSIBILITY_FORMATTING_ORDINAL_NUMBER_2	2番目の	
+ACCESSIBILITY_FORMATTING_ORDINAL_NUMBER_3	3番目の	
+ACCESSIBILITY_FORMATTING_ORDINAL_NUMBER_4	4番目の	
+ACCESSIBILITY_FORMATTING_ORDINAL_NUMBER_5	5番目の	
+ACCESSIBILITY_FORMATTING_ORDINAL_NUMBER_6	6番目の	
+ACCESSIBILITY_FORMATTING_ORDINAL_NUMBER_7	7番目の	
+ACCESSIBILITY_FORMATTING_ORDINAL_NUMBER_8	8番目の	
+ACCESSIBILITY_FORMATTING_ORDINAL_NUMBER_9	9番目の	
+ACCESSIBILITY_FORMATTING_ORDINAL_NUMBER_10	10番目の	
+
+ACCESSIBILITY_INPUT_COMMAND_WITH_MODIFIER_FORMAT	Shift + {0}	0=key e.g. Shift + F
+ACCESSIBILITY_INPUT_COMMAND_WITH_CTRL_FORMAT	Ctrl + {0}	0=key e.g. Ctrl + F
+
+ACCESSIBILITY_READ_CARD_COST	{0} マナ	0=card cost
+ACCESSIBILITY_READ_CARD_DURABILITY	{0} 耐久力	0=durability e.g. 1 durability, for a location
+ACCESSIBILITY_READ_CARD_ATK_HEALTH	{0} {1}	0=attack 1=health e.g. 3 2
+ACCESSIBILITY_READ_CARD_ATK_DURABILITY	{0} {1}	0=attack 1=durability e.g. 1 3
+ACCESSIBILITY_READ_CARD_RUNE_BLOOD	血	The blood death knight rune
+ACCESSIBILITY_READ_CARD_RUNE_FROST	凍気	The frost death knight rune
+ACCESSIBILITY_READ_CARD_RUNE_UNHOLY	不浄	The unholy death knight rune
+ACCESSIBILITY_READ_HERO_CARD_ATK	{0} 攻撃力	0=attack
+ACCESSIBILITY_READ_HERO_CARD_HEALTH	{0} 体力	0=health
+ACCESSIBILITY_READ_HERO_CARD_ARMOR	{0} 装甲	0=armor
+ACCESSIBILITY_READ_CARD_N_COPIES	{0} 枚のコピー	0=number of copies
+ACCESSIBILITY_READ_CARD_N_TRIAL_COPIES	お試しカード {0} 枚	0=number of copies
+ACCESSIBILITY_READ_COLLECTION_CARD_NAME_GOLDEN	{0} - ゴールデン・エディション	0=card name e.g. {fireball} - golden edition
+ACCESSIBILITY_READ_COLLECTION_CARD_NAME_DIAMOND	{0} - ダイヤモンド・エディション	0=card name
+ACCESSIBILITY_READ_COLLECTION_CARD_NAME_SIGNATURE	{0} - シグネチャー・エディション	0=card name
+
+ACCESSIBILITY_GAMEPLAY_OPPONENT_TURN	相手のターン	
+ACCESSIBILITY_GAMEPLAY_TURN_ENDED	ターン終了	
+ACCESSIBILITY_GAMEPLAY_CHOICES_HIDDEN	選択肢を非表示にしました	
+ACCESSIBILITY_GAMEPLAY_QUERY_REWIND	巻き戻しますか？	
+ACCESSIBILITY_GAMEPLAY_QUERY_ASSEMBLE	{0} を組み立て中	0=name of the minion being assembled, e.g. Assembling {Murloc Tidehunter}
+ACCESSIBILITY_GAMEPLAY_ASSEMBLE_NO_SELECTION	組み立てるパーツを選択してください	Spoken when the user has not selected a part to add to the assembled minion, which is not allowed
+ACCESSIBILITY_GAMEPLAY_CARD_IN_ZONE_TRIGGERED	{0} が発動	0=full card name in zone e.g. {Your second Murloc Raider} triggered
+ACCESSIBILITY_GAMEPLAY_PLAYER_CARD_TRIGGERED	自分の {0} が発動	0=card name e.g. Your {Psyfiend} triggered
+ACCESSIBILITY_GAMEPLAY_OPPONENT_CARD_TRIGGERED	相手の {0} が発動	0=card name e.g. Your opponent's {Psyfiend} triggered
+ACCESSIBILITY_GAMEPLAY_OPPONENT_CARD_TRIGGERED_BIG_CARD	相手の {0} が発動; {1}	0=card name 1=cardText e.g. Your opponent's {Psyfiend} triggered; {After you cast a Shadow spell, deal 2 damage to each Hero.}
+ACCESSIBILITY_GAMEPLAY_PLAYER_PLAYED_CARD	{0} をプレイ	0=card name e.g. You played {Fireball}
+ACCESSIBILITY_GAMEPLAY_PLAYER_PLAYED_CARD_BIG_CARD	{0} をプレイ; {1}	0=card name 1=card text e.g. You played {Fireball}; {Deal 6 damage.}
+ACCESSIBILITY_GAMEPLAY_OPPONENT_PLAYED_CARD	相手は {0} をプレイ	0=card name e.g. Your opponent played {Fireball}
+ACCESSIBILITY_GAMEPLAY_OPPONENT_PLAYED_CARD_BIG_CARD	相手は {0} をプレイ; {1}	0=card name 1=card text e.g. Your opponent played {Fireball}; {Deal 6 damage.}
+ACCESSIBILITY_GAMEPLAY_PLAYER_SUMMONED_MINION	{0} を召喚	0=minion name e.g. You summoned {Raid Leader}
+ACCESSIBILITY_GAMEPLAY_PLAYER_SUMMONED_MINION_BIG_CARD	{0} を召喚; {1} {2} {3}	0=minion name 1=attack 2=health 3=card text e.g. You summoned {Raid Leader}; {2} {3} {Your other minions have +1 Attack.}
+ACCESSIBILITY_GAMEPLAY_OPPONENT_SUMMONED_MINION	相手は {0} を召喚	0=minion name e.g. Your opponent summoned {Raid Leader}
+ACCESSIBILITY_GAMEPLAY_OPPONENT_SUMMONED_MINION_BIG_CARD	相手は {0} を召喚; {1} {2} {3}	0=minion name 1=attack 2=health 3=card text e.g. Your opponent summoned {Raid Leader}; {2} {3} {Your other minions have +1 Attack.}
+ACCESSIBILITY_GAMEPLAY_PLAYER_TRADED_CARD	{0} をトレード	0=card name e.g. You traded {Fire Sale}
+ACCESSIBILITY_GAMEPLAY_OPPONENT_TRADED_CARD	相手は {0} をトレード	0=card name e.g. Your opponent traded {Fire Sale}
+ACCESSIBILITY_GAMEPLAY_PLAYER_EQUIPPED_WEAPON	{0} を装備	0=weapon name e.g. You equipped {Aldrachi Warblades}
+ACCESSIBILITY_GAMEPLAY_PLAYER_EQUIPPED_WEAPON_BIG_CARD	{0} を装備; {1} {2} {3}	0=weapon name 1=attack 2=durability 3=card text e.g. You equipped {Aldrachi Warblades}; {2} {2} {Lifesteal}
+ACCESSIBILITY_GAMEPLAY_OPPONENT_EQUIPPED_WEAPON	相手は {0} を装備	0=weapon name e.g. Your opponent equipped {Aldrachi Warblades}
+ACCESSIBILITY_GAMEPLAY_OPPONENT_EQUIPPED_WEAPON_BIG_CARD	相手は {0} を装備; {1} {2} {3}	0=weapon name 1=attack 2=durability 3=card text e.g. Your opponent equipped {Aldrachi Warblades}; {2} {2} {Lifesteal}
+ACCESSIBILITY_GAMEPLAY_PLAYER_USED_HERO_POWER	{0} を使用	0=hero power name e.g. You used {Fireblast}
+ACCESSIBILITY_GAMEPLAY_PLAYER_USED_HERO_POWER_BIG_CARD	{0} を使用; {1}	0=hero power name 1=card text e.g. You used {Fireblast}; {Hero Power Deal 1 damage.}
+ACCESSIBILITY_GAMEPLAY_OPPONENT_USED_HERO_POWER	相手は {0} を使用	0=hero power name e.g. Your opponent used {Fireblast}
+ACCESSIBILITY_GAMEPLAY_OPPONENT_USED_HERO_POWER_BIG_CARD	相手は {0} を使用; {1}	0=hero power name 1=card text e.g. Your opponent used {Fireblast}; {Hero Power Deal 1 damage.}
+ACCESSIBILITY_GAMEPLAY_PLAYER_CAST_SECRET	{0} をキャスト	0=secret name e.g. You cast {Counterspell}
+ACCESSIBILITY_GAMEPLAY_PLAYER_CAST_SECRET_BIG_CARD	{0} をキャスト; {1}	0=secret name 1=card text e.g. You cast {Counterspell}; {Secret: When your opponent casts a spell, Counter it.}
+ACCESSIBILITY_GAMEPLAY_OPPONENT_CAST_SECRET	相手は 1 {0} の秘策をキャスト	0=secret class e.g. Your opponent cast 1 {mage} secret
+ACCESSIBILITY_GAMEPLAY_OPPONENT_CAST_N_SECRETS	相手は {0} つの秘策をキャスト	0=number of secrets e.g. Your opponent cast {2} secrets
+ACCESSIBILITY_GAMEPLAY_PLAYER_PLAYED_LOCATION_BIG_CARD	{0} をプレイ; {1} 耐久力 {2}	0=location name 1=location durability 2=card text e.g. You played {Muck Pools}; {3} durability {Transform a friendly minion into one that costs (1) more.}
+ACCESSIBILITY_GAMEPLAY_OPPONENT_PLAYED_LOCATION_BIG_CARD	相手は {0} をプレイ; {1} 耐久力 {2}	0=location name 1=location durability 2=card text e.g. Your opponent played {Muck Pools}; {3} durability {Transform a friendly minion into one that costs (1) more.}
+ACCESSIBILITY_GAMEPLAY_PLAYER_DREW_CARD_FROM_EMPTY_DECK	空のデッキからカードを引こうとした	
+ACCESSIBILITY_GAMEPLAY_OPPONENT_DREW_CARD_FROM_EMPTY_DECK	相手は空のデッキからカードを引こうとした	
+ACCESSIBILITY_GAMEPLAY_PLAYER_DREW_CARD_BUT_BURNED	1 枚の {0} を引いたが、バーンした	0=card e.g. You drew 1 {Fireball} but it burned
+ACCESSIBILITY_GAMEPLAY_OPPONENT_DREW_CARD_BUT_BURNED	相手は 1 枚の {0} を引いたが、バーンした	0=card e.g. Your opponent drew 1 {Fireball} but it burned
+ACCESSIBILITY_GAMEPLAY_ENTITY_ATTACKED	{0} は {1} を攻撃	0=attacker name 1=defender name e.g. {Your Murloc Raider} attacked {your opponent's Hero}
+ACCESSIBILITY_GAMEPLAY_ENTITY_ATTACKED_OTHER	{0} は {1} を攻撃しようとしたが、代わりに {2} を攻撃	0=attacker name 1=proposed defender name 2=real defender name e.g. {Your Murloc Raider} attempted to attack {your opponent's Hero} but attacked {your opponent's Bloodfen Raptor} instead
+ACCESSIBILITY_GAMEPLAY_JOUST_PLAYER_REVEALED_CARD	コスト {0} の {1} を公開	0=card cost 1=card name e.g. You revealed a 4 cost Fireball
+ACCESSIBILITY_GAMEPLAY_JOUST_OPPONENT_REVEALED_CARD	相手は、コスト {0} の {1} を公開	0=card cost 1=card name e.g. Your opponent revealed a 4 cost Fireball
+ACCESSIBILITY_GAMEPLAY_JOUST_PLAYER_NO_VALID_CARDS	公開できるカードを持っていなかった	
+ACCESSIBILITY_GAMEPLAY_JOUST_OPPONENT_NO_VALID_CARDS	相手は、公開可能なカードを持っていなかった	
+
+ACCESSIBILITY_GAMEPLAY_PLAYER_TURN_START_READ_MANA	使えるマナは {0}	0=mana
+ACCESSIBILITY_GAMEPLAY_YOU_GO_FIRST	自分の先攻	
+ACCESSIBILITY_GAMEPLAY_OPPONENT_GOES_FIRST	相手の先攻	
+ACCESSIBILITY_GAMEPLAY_YOU_START_WITH_N_CARDS	{0} 枚のカードで開始	0=number of cards
+ACCESSIBILITY_GAMEPLAY_PLAYER_DREW_CARDS	{0} をドロー	0=card names e.g. You drew {1 Bloodfen Raptor and 1 Murloc Raider}
+ACCESSIBILITY_GAMEPLAY_OPPONENT_DREW_CARDS	相手は {0} をドロー	0=card names e.g. Your opponent drew {1 Bloodfen Raptor and 1 Murloc Raider}
+ACCESSIBILITY_GAMEPLAY_PLAYER_DISCARDED_CARDS	{0} を廃棄	0=card names e.g. You discarded {1 Bloodfen Raptor and 1 Murloc Raider}
+ACCESSIBILITY_GAMEPLAY_OPPONENT_DISCARDED_CARDS	相手は {0} を廃棄	0=card names e.g. Your opponent discarded {1 Bloodfen Raptor and 1 Murloc Raider}
+ACCESSIBILITY_GAMEPLAY_YOU_GET_THE_COIN	コインを獲得	
+ACCESSIBILITY_GAMEPLAY_WAITING_FOR_OPPONENT	対戦相手を待機中	
+ACCESSIBILITY_GAMEPLAY_QUERY_SUMMON_MINION	召喚しますか？	
+ACCESSIBILITY_GAMEPLAY_QUERY_SUMMON_MINION_OPPOSING_SIDE	相手側に召喚しますか？	
+ACCESSIBILITY_GAMEPLAY_QUERY_SUMMON_MINION_AT_THE_RIGHT	右側に召喚しますか？	
+ACCESSIBILITY_GAMEPLAY_QUERY_SUMMON_MINION_AT_THE_RIGHT_OPPOSING_SIDE	相手側の右端に召喚しますか？	
+ACCESSIBILITY_GAMEPLAY_QUERY_SUMMON_MINION_AT_THE_LEFT	左側に召喚しますか？	
+ACCESSIBILITY_GAMEPLAY_QUERY_SUMMON_MINION_AT_THE_LEFT_OPPOSING_SIDE	相手側の左端に召喚しますか？	
+ACCESSIBILITY_GAMEPLAY_QUERY_SUMMON_MINION_BETWEEN	{0} と {1} の間に召喚しますか？	Summon between {Murloc Raider} and {Bloodfen Raptor}?
+ACCESSIBILITY_GAMEPLAY_QUERY_SUMMON_MINION_BETWEEN_OPPOSING_SIDE	相手側の {0} と {1} の間に召喚しますか？	Summon between {Murloc Raider} and {Bloodfen Raptor} for opponent?
+ACCESSIBILITY_GAMEPLAY_QUERY_PLAY_CARD	カードをプレイしますか？	
+ACCESSIBILITY_GAMEPLAY_QUERY_TRADE_CARD	カードをトレードしますか？	
+ACCESSIBILITY_GAMEPLAY_QUERY_FORGE_CARD	カードを鍛造しますか？	
+ACCESSIBILITY_GAMEPLAY_QUERY_PREPARE_CARD	カードを準備しますか？	
+ACCESSIBILITY_GAMEPLAY_QUERY_END_TURN_WHEN_VALID_PLAYS	まだプレイ可能な手が残っています。よろしいですか？	
+ACCESSIBILITY_GAMEPLAY_QUERY_END_TURN_WHEN_CAN_ATK	まだ攻撃できます。よろしいですか？	
+ACCESSIBILITY_GAMEPLAY_QUERY_END_TURN_WHEN_CAN_USE_LOCATION	まだ場所を利用できます。よろしいですか？	
+ACCESSIBILITY_GAMEPLAY_QUERY_END_TURN_WHEN_CAN_USE_HERO_POWER	まだヒーローパワーを使用できます。よろしいですか？	
+ACCESSIBILITY_GAMEPLAY_SEND_TO_FACE_NO_MINIONS	召喚したミニオンはいません	
+ACCESSIBILITY_GAMEPLAY_SEND_TO_FACE_HERO_CANT_BE_ATTACKED	相手のヒーローを攻撃できません	
+ACCESSIBILITY_GAMEPLAY_SEND_TO_FACE_HERO_CANT_BE_TARGETED	相手のヒーローを対象にできません	
+ACCESSIBILITY_GAMEPLAY_SEND_TO_FACE_HERO_NO_VALID_ATTACKERS	相手のヒーローを攻撃できるミニオンはいません	
+ACCESSIBILITY_GAMEPLAY_SEND_TO_FACE_NOT_FRIENDLY_MINION	味方のミニオンではありません	
+ACCESSIBILITY_GAMEPLAY_SEND_TO_FACE_NOT_MINION	それはミニオンではありません	
+ACCESSIBILITY_GAMEPLAY_SEND_TO_FACE_NOT_VALID_ATTACKER	そのミニオンは相手のヒーローを攻撃できません	
+ACCESSIBILITY_GAMEPLAY_CHOOSE_TARGET	大賞を選んでください	
+ACCESSIBILITY_GAMEPLAY_N_SECONDS_REMAINING	あと {0} 秒	0=number of seconds e.g. {20} seconds remaining
+ACCESSIBILITY_GAMEPLAY_VS_PLAYER_ANNOUNCEMENT	対戦相手は {0}, {1}	0=opponent's name 1=opponent's class e.g. You're playing against {GuideDev}, the {Demon Hunter}
+
+ACCESSIBILITY_GAMEPLAY_SEE_ZONE_PLAYER_HAND_EMPTY	手札がありません	
+ACCESSIBILITY_GAMEPLAY_SEE_ZONE_PLAYER_MINIONS_EMPTY	召喚したミニオンはいません	
+ACCESSIBILITY_GAMEPLAY_SEE_ZONE_OPPONENT_MINIONS_EMPTY	相手が召喚したミニオンはいません	
+ACCESSIBILITY_GAMEPLAY_SEE_ZONE_PLAYER_SECRETS_EMPTY	秘策はありません	
+ACCESSIBILITY_GAMEPLAY_SEE_ZONE_OPPONENT_SECRETS_EMPTY	相手の秘策はありません	
+ACCESSIBILITY_GAMEPLAY_SEE_ZONE_OPPONENT_SECRETS_COUNT	相手には {0} つの秘策があります	0=number of secrets
+ACCESSIBILITY_GAMEPLAY_SEE_ZONE_PLAYER_HERO_POWER_EMPTY	ヒーローパワーがありません	
+ACCESSIBILITY_GAMEPLAY_SEE_ZONE_OPPONENT_HERO_POWER_EMPTY	相手のヒーローパワーはありません	
+ACCESSIBILITY_GAMEPLAY_SEE_ZONE_PLAYER_WEAPON_EMPTY	装備している武器はありません	
+ACCESSIBILITY_GAMEPLAY_SEE_ZONE_OPPONENT_WEAPON_EMPTY	相手が装備している武器はありません	
+ACCESSIBILITY_GAMEPLAY_READ_PLAYER_MANA_CURRENT_AND_TOTAL	{0} / {1} マナ	0=current mana 1=total mana
+ACCESSIBILITY_GAMEPLAY_READ_PLAYER_MANA	{0} マナ	0=current and total mana
+ACCESSIBILITY_GAMEPLAY_READ_OPPONENT_MANA_CURRENT_AND_TOTAL	相手は {0} / {1} マナ	0=current mana 1=total mana
+ACCESSIBILITY_GAMEPLAY_READ_OPPONENT_MANA	相手は {0} マナ	0=current and total mana
+ACCESSIBILITY_GAMEPLAY_READ_CORPSES	{0} 死体	0=current amount of corpses
+ACCESSIBILITY_GAMEPLAY_READ_CORPSES_EMPTY	死体なし	
+ACCESSIBILITY_GAMEPLAY_READ_STARSHIP_LAUNCH_COST	宇宙船の発射に {0} マナ	0=launch cost e.g. {5} mana to launch starship
+ACCESSIBILITY_GAMEPLAY_READ_OPPONENT_HAND	相手の手札。 {0} 枚	0=number of cards
+ACCESSIBILITY_GAMEPLAY_READ_PLAYER_DECK	デッキ. {0} 枚	0=number of cards
+ACCESSIBILITY_GAMEPLAY_READ_OPPONENT_DECK	相手のデッキ. {0} 枚	0=number of cards
+ACCESSIBILITY_GAMEPLAY_NO_VALID_PLAYS	プレイ可能な手はありません	
+ACCESSIBILITY_GAMEPLAY_NO_ANOMALIES	アノマリーなし	
+
+ACCESSIBILITY_GAMEPLAY_GAME_OVER_WON	勝利	
+ACCESSIBILITY_GAMEPLAY_GAME_OVER_LOST	敗北	
+ACCESSIBILITY_GAMEPLAY_GAME_OVER_TIED	引き分け	
+ACCESSIBILITY_GAMEPLAY_GAME_OVER_GENERIC	ゲームオーバー	
+
+ACCESSIBILITY_GAMEPLAY_ZONE_PLAYER_HERO	自分のヒーロー	Read when you press v
+ACCESSIBILITY_GAMEPLAY_ZONE_OPPONENT_HERO	相手のヒーロー	Read when you press f
+ACCESSIBILITY_GAMEPLAY_ZONE_PLAYER_HERO_POWER	ヒーローパワー	Read when you press r
+ACCESSIBILITY_GAMEPLAY_ZONE_OPPONENT_HERO_POWER	相手のヒーローパワー	Read when you press Shift+r
+ACCESSIBILITY_GAMEPLAY_ZONE_PLAYER_WEAPON	武器	Read when you press w
+ACCESSIBILITY_GAMEPLAY_ZONE_OPPONENT_WEAPON	相手の武器	Read when you press Shift+w
+ACCESSIBILITY_GAMEPLAY_ZONE_PLAYER_HAND	手札	Read when you press c
+ACCESSIBILITY_GAMEPLAY_ZONE_OPPONENT_HAND	相手の手札	Read when you press Shift+c
+ACCESSIBILITY_GAMEPLAY_ZONE_PLAYER_MINIONS	ミニオン	Read when you press b
+ACCESSIBILITY_GAMEPLAY_ZONE_OPPONENT_MINIONS	相手のミニオン	Read when you press g
+ACCESSIBILITY_GAMEPLAY_ZONE_PLAYER_SECRETS	秘策	Read when you press s
+ACCESSIBILITY_GAMEPLAY_ZONE_OPPONENT_SECRETS	相手の秘策	Read when you press Shift+s
+
+ACCESSIBILITY_GAMEPLAY_DIFF_ZONE_PLAYER_HAND	自分の手札	e.g. Your opponent's Murloc Raider moved from your opponent's hand to {your hand}
+ACCESSIBILITY_GAMEPLAY_DIFF_ZONE_OPPONENT_HAND	相手の手札	e.g. Your Murloc Raider moved to {you opponent's hand}
+ACCESSIBILITY_GAMEPLAY_DIFF_ZONE_PLAYER_BATTLEFIELD	自分のバトルフィールド	e.g. Your Murloc Raider moved from your graveyard to {your battlefield}
+ACCESSIBILITY_GAMEPLAY_DIFF_ZONE_OPPONENT_BATTLEFIELD	相手のバトルフィールド	e.g. Your Murloc Raider moved from your graveyard to {your battlefield}
+ACCESSIBILITY_GAMEPLAY_DIFF_ZONE_PLAYER_SECRETS	自分の秘策	e.g. Your Ice Block moved from your deck to {your secrets}
+ACCESSIBILITY_GAMEPLAY_DIFF_ZONE_OPPONENT_SECRETS	相手の秘策	e.g. Your Ice Block moved from your deck to {your opponent's secrets}
+ACCESSIBILITY_GAMEPLAY_DIFF_ZONE_PLAYER_DECK	自分のデッキ	e.g. Your Fireball moved from {your deck} to your opponent's deck
+ACCESSIBILITY_GAMEPLAY_DIFF_ZONE_OPPONENT_DECK	相手のデッキ	e.g. Your Fireball moved from your deck to {your opponent's deck}
+ACCESSIBILITY_GAMEPLAY_DIFF_ZONE_PLAYER_GRAVEYARD	自分の墓地	e.g. Your Murloc Raider moved from {your graveyard} to your battlefield
+ACCESSIBILITY_GAMEPLAY_DIFF_ZONE_OPPONENT_GRAVEYARD	相手の墓地	e.g. Your opponent's Murloc Raider moved from {your opponent's graveyard} to your battlefield
+
+ACCESSIBILITY_GAMEPLAY_MULLIGAN	マリガン	
+ACCESSIBILITY_GAMEPLAY_MULLIGAN_WILL_BE_REPLACED	交換されます	
+ACCESSIBILITY_GAMEPLAY_MULLIGAN_WILL_NOT_BE_REPLACED	交換されません	
+ACCESSIBILITY_GAMEPLAY_MULLIGAN_HELP	開始時のカードを矢印キーを使って確認します。 {0} で交換したいカードをマークします。 完了したら {1} を押します	0=spacebar key 1=Enter key
+ACCESSIBILITY_GAMEPLAY_MULLIGAN_HELP_WAITING_FOR_GAME_TO_START	ゲームはまもなく始まります。しばらくお待ちください	
+
+ACCESSIBILITY_GAMEPLAY_STARSHIP_HUD_INTRO	宇宙船パーツ	
+ACCESSIBILITY_GAMEPLAY_STARSHIP_HUD_HELP	矢印キーを使って宇宙船のパーツを読みます。 {0} で発射、 {1} で中断します	0=Enter key 1=Backspace key
+
+ACCESSIBILITY_GAMEPLAY_DIFF_ENTITY_DIED	を破壊	Singular and plural are often the same in English
+ACCESSIBILITY_GAMEPLAY_DIFF_MULTIPLE_ENTITIES_DIED	を破壊	Singular and plural are often the same in English
+ACCESSIBILITY_GAMEPLAY_DIFF_WEAPON_BROKE	は破壊	
+ACCESSIBILITY_GAMEPLAY_DIFF_AURA_FADED	が解除	Paladin auras, objectives, etc
+ACCESSIBILITY_GAMEPLAY_DIFF_MULTIPLE_AURAS_FADED	が解除	Paladin auras, objectives, etc
+ACCESSIBILITY_GAMEPLAY_DIFF_LOCATION_WAS_DESTROYED	は破壊	
+ACCESSIBILITY_GAMEPLAY_DIFF_MULTIPLE_LOCATIONS_WERE_DESTROYED	は破壊	
+ACCESSIBILITY_GAMEPLAY_DIFF_LOCATION_REOPENED	は再使用可能	
+ACCESSIBILITY_GAMEPLAY_DIFF_MULTIPLE_LOCATIONS_REOPENED	は再使用可能	
+ACCESSIBILITY_GAMEPLAY_DIFF_ENTITY_TRANSFORMED	は 1 {0} に変化	0=name of the card it transformed into e.g. transformed into 1 {Sheep}
+ACCESSIBILITY_GAMEPLAY_DIFF_MULTIPLE_ENTITIES_TRANSFORMED	は 1 {0} に変化	0=name of the card it transformed into e.g. transformed into 1 {Sheep}
+ACCESSIBILITY_GAMEPLAY_DIFF_ENTITY_TOOK_N_DAMAGE	に {0} ダメージ	0=damage taken
+ACCESSIBILITY_GAMEPLAY_DIFF_MULTIPLE_ENTITIES_TOOK_N_DAMAGE	に {0} ダメージ	0=damage taken
+ACCESSIBILITY_GAMEPLAY_DIFF_ENTITY_N_DURABILITY	{0} 耐久力	0=gained/lost durability amount
+ACCESSIBILITY_GAMEPLAY_DIFF_ENTITY_N_ATTACK	{0} 攻撃力	0=gained/lost attack amount
+ACCESSIBILITY_GAMEPLAY_DIFF_ENTITY_N_HEALTH	{0} 体力	0=gained/lost health amount
+ACCESSIBILITY_GAMEPLAY_DIFF_ENTITY_N_ARMOR	{0} 装甲	0=gained/lost armor amount
+ACCESSIBILITY_GAMEPLAY_DIFF_ENTITY_RECOVERED_N_HEALTH	は {0} 体力を回復	0=recovered health
+ACCESSIBILITY_GAMEPLAY_DIFF_MULTIPLE_ENTITIES_RECOVERED_N_HEALTH	は {0} 体力を回復	0=recovered health
+ACCESSIBILITY_GAMEPLAY_DIFF_ENTITY_BECAME_INVULNERABLE	は耐性を獲得	
+ACCESSIBILITY_GAMEPLAY_DIFF_MULTIPLE_ENTITIES_BECAME_INVULNERABLE	は耐性を獲得	
+ACCESSIBILITY_GAMEPLAY_DIFF_ENTITY_WAS_CURSED	に呪いを付与	
+ACCESSIBILITY_GAMEPLAY_DIFF_MULTIPLE_ENTITIES_WERE_CURSED	に呪いを付与	
+ACCESSIBILITY_GAMEPLAY_DIFF_ENTITY_WAS_HAUNTED	は呪い状態	
+ACCESSIBILITY_GAMEPLAY_DIFF_MULTIPLE_ENTITIES_WERE_HAUNTED	は呪い状態	
+ACCESSIBILITY_GAMEPLAY_DIFF_ENTITY_BECAME_SILENCED	は沈黙状態	
+ACCESSIBILITY_GAMEPLAY_DIFF_MULTIPLE_ENTITIES_BECAME_SILENCED	は沈黙状態	
+ACCESSIBILITY_GAMEPLAY_DIFF_ENTITY_BECAME_DORMANT	は休眠状態	
+ACCESSIBILITY_GAMEPLAY_DIFF_MULTIPLE_ENTITIES_BECAME_DORMANT	は休眠状態	
+ACCESSIBILITY_GAMEPLAY_DIFF_ENTITY_NO_LONGER_DORMANT	の休眠状態が解除	
+ACCESSIBILITY_GAMEPLAY_DIFF_MULTIPLE_ENTITIES_NO_LONGER_DORMANT	の休眠状態が解除	
+ACCESSIBILITY_GAMEPLAY_DIFF_ENTITY_BECAME_FROZEN	は凍結状態	
+ACCESSIBILITY_GAMEPLAY_DIFF_MULTIPLE_ENTITIES_BECAME_FROZEN	は凍結状態	
+ACCESSIBILITY_GAMEPLAY_DIFF_ENTITY_NO_LONGER_FROZEN	の凍結状態が解除	
+ACCESSIBILITY_GAMEPLAY_DIFF_MULTIPLE_ENTITIES_NO_LONGER_FROZEN	の凍結状態が解除	
+ACCESSIBILITY_GAMEPLAY_DIFF_ENTITY_BECAME_IMMUNE	は無敵状態	
+ACCESSIBILITY_GAMEPLAY_DIFF_MULTIPLE_ENTITIES_BECAME_IMMUNE	は無敵状態	
+ACCESSIBILITY_GAMEPLAY_DIFF_ENTITY_NO_LONGER_IMMUNE	の無敵状態が解除	
+ACCESSIBILITY_GAMEPLAY_DIFF_MULTIPLE_ENTITIES_NO_LONGER_IMMUNE	の無敵状態が解除	
+ACCESSIBILITY_GAMEPLAY_DIFF_ENTITY_BECAME_MAGNETIC	は超電磁状態	
+ACCESSIBILITY_GAMEPLAY_DIFF_MULTIPLE_ENTITIES_BECAME_MAGNETIC	は超電磁状態	
+ACCESSIBILITY_GAMEPLAY_DIFF_ENTITY_NO_LONGER_MAGNETIC	の超電磁状態が解除	
+ACCESSIBILITY_GAMEPLAY_DIFF_MULTIPLE_ENTITIES_NO_LONGER_MAGNETIC	の超電磁状態が解除	
+ACCESSIBILITY_GAMEPLAY_DIFF_ENTITY_BECAME_POISONOUS	は猛毒状態	
+ACCESSIBILITY_GAMEPLAY_DIFF_MULTIPLE_ENTITIES_BECAME_POISONOUS	は猛毒状態	
+ACCESSIBILITY_GAMEPLAY_DIFF_ENTITY_NO_LONGER_POISONOUS	の猛毒状態が解除	
+ACCESSIBILITY_GAMEPLAY_DIFF_MULTIPLE_ENTITIES_NO_LONGER_POISONOUS	の猛毒状態が解除	
+ACCESSIBILITY_GAMEPLAY_DIFF_ENTITY_BECAME_STEALTHED	は隠れ身状態	
+ACCESSIBILITY_GAMEPLAY_DIFF_MULTIPLE_ENTITIES_BECAME_STEALTHED	は隠れ身状態	
+ACCESSIBILITY_GAMEPLAY_DIFF_ENTITY_GAINED_STATS	は {0} を獲得	0=stats e.g. gained {taunt, 3 attack and 2 health}
+ACCESSIBILITY_GAMEPLAY_DIFF_MULTIPLE_ENTITIES_GAINED_STATS	は {0} を獲得	0=stats e.g. gained {taunt, 3 attack and 2 health}
+ACCESSIBILITY_GAMEPLAY_DIFF_ENTITY_LOST_STATS	は {0} を消失	0=stats e.g. lost {taunt, 3 attack and 2 health}
+ACCESSIBILITY_GAMEPLAY_DIFF_MULTIPLE_ENTITIES_LOST_STATS	は {0} を消失	0=stats e.g. lost {taunt, 3 attack and 2 health}
+
+ACCESSIBILITY_GAMEPLAY_DIFF_ENTITY_SPEECHES_FORMAT	{0} {1}	0=entities 1=effect e.g. {Your Hero and your Raid Leader} {took 3 damage}
+
+ACCESSIBILITY_GAMEPLAY_DIFF_PLAYER_ENTITY_FULL_NAME	自分の {0}	0=entity name e.g. Your {Raid Leader}
+ACCESSIBILITY_GAMEPLAY_DIFF_OPPONENT_ENTITY_FULL_NAME	相手の {0}	0=entity name e.g. Your opponent's {Raid Leader}
+ACCESSIBILITY_GAMEPLAY_DIFF_PLAYER_ENTITY_FULL_NAME_IN_LIST	自分の {0} {1}	0=ordinal number 1=entity name e.g. Your {second} {Raid Leader}
+ACCESSIBILITY_GAMEPLAY_DIFF_OPPONENT_ENTITY_FULL_NAME_IN_LIST	相手の {0} {1}	0=ordinal number 1=entity name e.g. Your opponent's {second} {Raid Leader}
+ACCESSIBILITY_GAMEPLAY_DIFF_MULTIPLE_ENTITIES	{0}枚の {1}	0=number of entities 1=entity name e.g. {2} {Raid Leader}
+
+ACCESSIBILITY_GAMEPLAY_DIFF_GROUP_EVERYONE	全員	e.g. {everyone} took 2 damage
+ACCESSIBILITY_GAMEPLAY_DIFF_GROUP_EVERYONE_ELSE	そのほか	e.g. {everyone else} took 2 damage
+ACCESSIBILITY_GAMEPLAY_DIFF_GROUP_ALL_MINIONS	全てのミニオン	e.g. {All minions} took 2 damage
+ACCESSIBILITY_GAMEPLAY_DIFF_GROUP_ALL_OTHER_MINIONS	ほかの全てのミニオン	e.g. {All other minions} took 2 damage
+ACCESSIBILITY_GAMEPLAY_DIFF_GROUP_BOTH_HEROES	お互いのヒーロー	e.g. {Both Heroes} took 2 damage
+ACCESSIBILITY_GAMEPLAY_DIFF_GROUP_ENEMIES	自分の敵	e.g. {Your enemies} took 2 damage
+ACCESSIBILITY_GAMEPLAY_DIFF_GROUP_OTHER_ENEMIES	ほかの自分の敵	e.g. {Your other enemies} took 2 damage
+ACCESSIBILITY_GAMEPLAY_DIFF_GROUP_FRIENDLY_CHARACTERS	自分の味方キャラクター	e.g. {Your friendly characters} took 2 damage
+ACCESSIBILITY_GAMEPLAY_DIFF_GROUP_OTHER_FRIENDLY_CHARACTERS	ほかの自分の味方キャラクター	e.g. {Your other friendly characters} took 2 damage
+ACCESSIBILITY_GAMEPLAY_DIFF_GROUP_OPPONENT_MINIONS	相手のミニオン	e.g. {Your opponent's minions} took 2 damage
+ACCESSIBILITY_GAMEPLAY_DIFF_GROUP_OTHER_OPPONENT_MINIONS	ほかの相手のミニオン	e.g. {Your other opponent's minions} took 2 damage
+ACCESSIBILITY_GAMEPLAY_DIFF_GROUP_FRIENDLY_MINIONS	自分のミニオン	e.g. {Your minions} took 2 damage
+ACCESSIBILITY_GAMEPLAY_DIFF_GROUP_OTHER_FRIENDLY_MINIONS	ほかの自分のミニオン	e.g. {Your other minions} took 2 damage
+ACCESSIBILITY_GAMEPLAY_DIFF_GROUP_FRIENDLY_SAME_NAME_ENTITIES	自分の {0}体の {1}	0=count 1=minion name e.g. Your {2} {Raid Leader}
+ACCESSIBILITY_GAMEPLAY_DIFF_GROUP_OPPONENT_SAME_NAME_ENTITIES	相手の{0}体の {1}	0=count 1=minion name e.g. Your opponent's {2} {Raid Leader}
+
+ACCESSIBILITY_GAMEPLAY_DIFF_MOVEMENT_PLAYER_EQUIPPED_WEAPON	自分のヒーローは 1 つの {0} を装備	0=weapon name e.g. your Hero equipped 1 {Fiery War Axe}
+ACCESSIBILITY_GAMEPLAY_DIFF_MOVEMENT_OPPONENT_EQUIPPED_WEAPON	相手のヒーローは 1 つの {0} を装備	0=weapon name e.g. your opponent's Hero equipped 1 {Fiery War Axe}
+ACCESSIBILITY_GAMEPLAY_DIFF_MOVEMENT_PLAYER_HERO_CHANGED	自分のヒーローが {0} に変化	0=hero name e.g. your Hero became {Lord Jaraxxus}
+ACCESSIBILITY_GAMEPLAY_DIFF_MOVEMENT_OPPONENT_HERO_CHANGED	相手のヒーローが {0} に変化	0=hero name e.g. your opponent's Hero became {Lord Jaraxxus}
+ACCESSIBILITY_GAMEPLAY_DIFF_MOVEMENT_PLAYER_HERO_POWER_CHANGED	自分のヒーローパワーが {0} に変化	0=hero power name e.g. your Hero Power became {Fireblast}
+ACCESSIBILITY_GAMEPLAY_DIFF_MOVEMENT_OPPONENT_HERO_POWER_CHANGED	相手のヒーローパワーが {0} に変化	0=hero power name e.g. your opponent's Hero Power became {Fireblast}
+ACCESSIBILITY_GAMEPLAY_DIFF_MOVEMENT_ENTITY_RETURNED_TO_PLAYER_HAND	が自分の手札に帰還	e.g. Your Bloodfen Raptor {returned to your hand}
+ACCESSIBILITY_GAMEPLAY_DIFF_MOVEMENT_MULTIPLE_ENTITIES_RETURNED_TO_PLAYER_HAND	が自分の手札に帰還	e.g. Your 2 Bloodfen Raptor {returned to your hand}
+ACCESSIBILITY_GAMEPLAY_DIFF_MOVEMENT_ENTITY_RETURNED_TO_OPPONENT_HAND	が相手の手札に帰還	e.g. Your Bloodfen Raptor {returned to your opponent's hand}
+ACCESSIBILITY_GAMEPLAY_DIFF_MOVEMENT_MULTIPLE_ENTITIES_RETURNED_TO_OPPONENT_HAND	が相手の手札に帰還	e.g. Your 2 Bloodfen Raptor {returned to your opponent's hand}
+ACCESSIBILITY_GAMEPLAY_DIFF_MOVEMENT_ENTITY_MOVED_FROM_ZONE_TO_ZONE	が {0} から {1} へ移動	0=from zone name 1=to zone name e.g. Your Bloodfen raptor moved from {your hand} to {your opponent's deck}
+ACCESSIBILITY_GAMEPLAY_DIFF_MOVEMENT_MULTIPLE_ENTITIES_MOVED_FROM_ZONE_TO_ZONE	が {0} から {1} へ移動	0=from zone name 1=to zone name e.g. Your 2 Bloodfen raptor moved from {your hand} to {your opponent's deck}
+ACCESSIBILITY_GAMEPLAY_DIFF_MOVEMENT_ENTITY_MOVED_TO_ZONE	が {0} に移動	0=zone name e.g. Your Bloodfen Raptor moved to {your opponent's deck}
+ACCESSIBILITY_GAMEPLAY_DIFF_MOVEMENT_MULTIPLE_ENTITIES_MOVED_TO_ZONE	が {0} に移動	0=zone name e.g. Your 2 Bloodfen Raptor moved to {your opponent's deck}
+ACCESSIBILITY_GAMEPLAY_DIFF_MOVEMENT_ENTITY_MOVED_ZONES_GENERIC	のゾーンが移動	e.g. Your Bloodfen Raptor {moved zones}
+ACCESSIBILITY_GAMEPLAY_DIFF_MOVEMENT_MULTIPLE_ENTITIES_MOVED_ZONES_GENERIC	のゾーンが移動	e.g. Your 2 Bloodfen Raptor {moved zones}
+
+ACCESSIBILITY_GAMEPLAY_DIFF_MOVEMENT_CARD_ADDED_TO_PLAYER_HAND	1 枚の {0} が自分の手札に追加	0=card name e.g. 1 {Murloc Raider} was added to your hand
+ACCESSIBILITY_GAMEPLAY_DIFF_MOVEMENT_CARDS_ADDED_TO_PLAYER_HAND	{0} が自分の手札に追加	0=card names e.g. {2 Murloc Raider} were added to your hand
+ACCESSIBILITY_GAMEPLAY_DIFF_MOVEMENT_CARD_ADDED_TO_OPPONENT_HAND	1 枚の {0} が相手の手札に追加	0=card name e.g. 1 {Murloc Raider} was added to your opponent's hand
+ACCESSIBILITY_GAMEPLAY_DIFF_MOVEMENT_CARDS_ADDED_TO_OPPONENT_HAND	{0} が相手の手札に追加	0=card names e.g. {2 Murloc Raider} were added to your opponent's hand
+ACCESSIBILITY_GAMEPLAY_DIFF_MOVEMENT_CARD_ADDED_TO_PLAYER_DECK	1 枚の {0} がシャッフルされて自分のデッキに追加	0=card name e.g. 1 {Fireball} was shuffled into your deck
+ACCESSIBILITY_GAMEPLAY_DIFF_MOVEMENT_CARDS_ADDED_TO_PLAYER_DECK	{0} がシャッフルされて自分のデッキに追加	0=card names e.g. {2 Fireball} were shuffled into your deck
+ACCESSIBILITY_GAMEPLAY_DIFF_MOVEMENT_CARD_ADDED_TO_OPPONENT_DECK	1 枚の {0} がシャッフルされて相手のデッキに追加	0=card name e.g. 1 {Fireball} was shuffled into your opponent's deck
+ACCESSIBILITY_GAMEPLAY_DIFF_MOVEMENT_CARDS_ADDED_TO_OPPONENT_DECK	{0} がシャッフルされて相手のデッキに追加	0=card names e.g. {2 Fireball} were shuffled into your opponent's deck
+ACCESSIBILITY_GAMEPLAY_DIFF_MOVEMENT_CARD_ADDED_TO_PLAYER_BATTLEFIELD	1 枚の {0} が自分のバトルフィールドに召喚	0=card name e.g. 1 {Murloc Raider} was summoned into your battlefield
+ACCESSIBILITY_GAMEPLAY_DIFF_MOVEMENT_CARDS_ADDED_TO_PLAYER_BATTLEFIELD	{0} が自分のバトルフィールドに召喚	0=card names e.g. {2 Murloc Raider} were summoned into your battlefield
+ACCESSIBILITY_GAMEPLAY_DIFF_MOVEMENT_CARD_ADDED_TO_OPPONENT_BATTLEFIELD	1 枚の {0} が相手のバトルフィールドに召喚	0=card name e.g. 1 {Murloc Raider} was summoned into your opponent's battlefield
+ACCESSIBILITY_GAMEPLAY_DIFF_MOVEMENT_CARDS_ADDED_TO_OPPONENT_BATTLEFIELD	{0} が相手のバトルフィールドに召喚	0=card names e.g. {2 Murloc Raider} were summoned into your opponent's battlefield
+ACCESSIBILITY_GAMEPLAY_DIFF_MOVEMENT_CARDS_TAKEN_CONTROL_BY_PLAYER	{0} のコントロールを奪取	0=card names
+ACCESSIBILITY_GAMEPLAY_DIFF_MOVEMENT_CARDS_TAKEN_CONTROL_BY_OPPONENT	相手は {0} のコントロールを奪取	0=card names
+
+ACCESSIBILITY_GAMEPLAY_DIFF_PLAYER_GAINED_SPELL_DAMAGE	{0} スペルダメージを獲得	0=spell damage
+ACCESSIBILITY_GAMEPLAY_DIFF_PLAYER_LOST_SPELL_DAMAGE	{0} スペルダメージを消失	0=spell damage
+ACCESSIBILITY_GAMEPLAY_DIFF_OPPONENT_GAINED_SPELL_DAMAGE	相手は {0} スペルダメージを獲得	0=spell damage
+ACCESSIBILITY_GAMEPLAY_DIFF_OPPONENT_LOST_SPELL_DAMAGE	相手は {0} スペルダメージを消失	0=spell damage
+
+ACCESSIBILITY_GAMEPLAY_DIFF_PLAYER_GAINED_MANA	{0} マナを獲得	0=amount
+ACCESSIBILITY_GAMEPLAY_DIFF_OPPONENT_GAINED_MANA	相手は {0} マナを獲得	0=amount
+ACCESSIBILITY_GAMEPLAY_DIFF_PLAYER_GAINED_MANA_AND_EMPTY_MANA_CRYSTALS	{0} マナと {1} 空のマナクリスタルを獲得	0=mana gained 1=empty mana crystals gained
+ACCESSIBILITY_GAMEPLAY_DIFF_OPPONENT_GAINED_MANA_AND_EMPTY_MANA_CRYSTALS	相手は {0} マナと {1} 空のマナクリスタルを獲得	0=mana gained 1=empty mana crystals gained
+ACCESSIBILITY_GAMEPLAY_DIFF_PLAYER_GAINED_EMPTY_MANA_CRYSTALS	{0} 空のマナクリスタルを獲得	0=amount
+ACCESSIBILITY_GAMEPLAY_DIFF_OPPONENT_GAINED_EMPTY_MANA_CRYSTALS	相手は {0} 空のマナクリスタルを獲得	0=amount
+
+ACCESSIBILITY_GAMEPLAY_SEE_PLAYER_HERO_HELP	{0} を押して自分のヒーローを確認します	0=v key
+ACCESSIBILITY_GAMEPLAY_SEE_OPPONENT_HERO_HELP	{0} を押して相手のヒーローを確認します	0=f key
+ACCESSIBILITY_GAMEPLAY_READ_CARDS_HELP	上下の矢印キーを使用してカードを読みます	
+ACCESSIBILITY_GAMEPLAY_CONFIRM_TO_ATTACK_TARGET	{0} を押してこの対象を攻撃します	0=Enter key
+ACCESSIBILITY_GAMEPLAY_PRESS_ENTER_TO_SUMMON_THIS_MINION	{0} を押してこのミニオンを召喚します	0=Enter key
+ACCESSIBILITY_GAMEPLAY_OPPONENT_TURN_VOICE	相手がプレイ中	
+ACCESSIBILITY_GAMEPLAY_CONFIRM_END_TURN_HELP	{0} または {1} を押して自分のターンを終了します。 キャンセルするには、別のキーを押します	0=enter key 1=e key
+ACCESSIBILITY_GAMEPLAY_SEE_VALID_OPTIONS	{0} を使用して、利用可能なオプション間を移動します	0=tab key
+ACCESSIBILITY_GAMEPLAY_SEE_PLAYER_HAND_HELP	{0} を押して自分の手札を確認します	0=c key
+ACCESSIBILITY_GAMEPLAY_COUNT_OPPONENT_HAND_HELP	{0} を押して相手の手札枚数を確認します	0=Shift+c keys
+ACCESSIBILITY_GAMEPLAY_SEE_PLAYER_MINIONS_HELP	{0} を押して自分が召喚したミニオンを確認します	0=b key
+ACCESSIBILITY_GAMEPLAY_SEE_OPPONENT_MINIONS_HELP	{0} を押して相手のミニオンを確認します	0=g key
+ACCESSIBILITY_GAMEPLAY_SEE_PLAYER_SECRETS_HELP	{0} を押して自分の秘策を確認します	0=s key
+ACCESSIBILITY_GAMEPLAY_COUNT_OPPONENT_SECRETS_HELP	{0} を押して相手の秘策を確認します	0=Shift+s keys
+ACCESSIBILITY_GAMEPLAY_READ_PLAYER_WEAPON_HELP	{0} を押して自分の武器を確認します	0=w key
+ACCESSIBILITY_GAMEPLAY_READ_OPPONENT_WEAPON_HELP	{0} を押して相手の武器を確認します	0=Shift+w keys
+ACCESSIBILITY_GAMEPLAY_READ_PLAYER_HERO_POWER_HELP	{0} を押して自分のヒーローパワーを確認します	0=r key
+ACCESSIBILITY_GAMEPLAY_READ_OPPONENT_HERO_POWER_HELP	{0} を押して相手のヒーローパワーを確認します	0=Shift+r keys
+ACCESSIBILITY_GAMEPLAY_COUNT_PLAYER_DECK_HELP	{0} を押して自分のデッキの残り枚数を確認します	0=d key
+ACCESSIBILITY_GAMEPLAY_COUNT_OPPONENT_DECK_HELP	{0} を押して相手のデッキの残り枚数を確認します	0=Shift+d keys
+ACCESSIBILITY_GAMEPLAY_READ_PLAYER_MANA_HELP	{0} を押して自分のマナを確認します	0=a key
+ACCESSIBILITY_GAMEPLAY_READ_OPPONENT_MANA_HELP	{0} を押して相手のマナを確認します	0=Shift+a key
+ACCESSIBILITY_GAMEPLAY_READ_CARD_HELP	上下の矢印キーを使用してこのカードを読みます	
+ACCESSIBILITY_GAMEPLAY_READ_CARD_TOOLTIP_HELP	{0} を押して、このカードのアビリティの説明を確認します	0=i key
+ACCESSIBILITY_GAMEPLAY_PLAY_CARD_HELP	{0} を押してこのカードをプレイします	0=Enter key
+ACCESSIBILITY_GAMEPLAY_TRADE_CARD_HELP	{0} を押してこのカードをトレードします	0=t key
+ACCESSIBILITY_GAMEPLAY_FORGE_CARD_HELP	{0} を押してこのカードを鍛造します	0=t key
+ACCESSIBILITY_GAMEPLAY_PREPARE_CARD_HELP	{0} を押してこのカードを準備します	0=t key
+ACCESSIBILITY_GAMEPLAY_SUMMON_MINION_HELP	{0} を押してこのミニオンを召喚します	0=Enter key
+ACCESSIBILITY_GAMEPLAY_POSITION_LOCATION_HELP	{0} を押してこの場所を配置します	0=Enter key
+ACCESSIBILITY_GAMEPLAY_CHOICE_MODE_HELP	矢印キーで選択肢を移動します。{0} を押して1つを選びます。{1} を押して盤面を確認します	0=Enter key 1=tab key
+ACCESSIBILITY_GAMEPLAY_HIDDEN_CHOICE_HELP	各ゾーンキーを使用してゲームボードの状態を確認します。 {0} を押して、選択に戻ります	0=tab key
+ACCESSIBILITY_GAMEPLAY_REWIND_MODE_HELP	ゾーンキーで盤面を確認できます。巻き戻すには {0} を、現在の状態を保つには {1} を押します。	0=U key 1=J key
+ACCESSIBILITY_GAMEPLAY_ASSEMBLE_PARTS_HELP	セミコロンキーで組み立て中のミニオンを確認します。矢印キーで、テキストを追加できるカードを確認します。左角かっこで選択中のカードの1行目を、右角かっこで2行目を追加します。	
+ACCESSIBILITY_GAMEPLAY_ASSEMBLE_TARGET_HELP	上下の矢印キーで組み立て中のミニオンを確認します。{0} を押すと組み立ての選択肢に戻ります。	0=backspace key
+ACCESSIBILITY_GAMEPLAY_ASSEMBLE_CONFIRM_HELP	ミニオンが決まったら、{0} を押して作成します。	=0enter key
+ACCESSIBILITY_GAMEPLAY_REROLL_CHOICE_HELP	{0} を押して引き直します	0=R key
+ACCESSIBILITY_GAMEPLAY_CHOOSE_TARGET_HELP	{0} またはゾーンキーを使用して対象間を移動します。 {1} を押してターゲットを選択します。 {2} でキャンセルします	0=Tab key 1=Enter key 2=Backspace key
+ACCESSIBILITY_GAMEPLAY_ATTACK_WITH_MINION_HELP	{0} を押して、このミニオンで攻撃します	0=Enter key
+ACCESSIBILITY_GAMEPLAY_ATTACK_WITH_HERO_HELP	{0} を押して、自分のヒーローで攻撃します	0=Enter key
+ACCESSIBILITY_GAMEPLAY_USE_HERO_POWER_HELP	{0} を押してヒーローパワーを使用します	0=Enter key
+ACCESSIBILITY_GAMEPLAY_READ_THROUGH_VALID_TARGETS	{0} を使用して有効な対象を確認します	0=Tab key
+ACCESSIBILITY_GAMEPLAY_ATTACK_THIS_MINION_HELP	{0} を押してこのミニオンを攻撃します	0=Enter key
+ACCESSIBILITY_GAMEPLAY_CANCEL_ATTACK_HELP	{0} を押して攻撃をキャンセルします	0=Backspace key
+ACCESSIBILITY_GAMEPLAY_CANCEL_HELP	{0} でキャンセルします	0=Backspace key
+ACCESSIBILITY_GAMEPLAY_SUMMONING_CHOOSE_POSITION_HELP	左右の矢印キーを使用して、このミニオンの位置を選択します	
+ACCESSIBILITY_GAMEPLAY_OPEN_HISTORY_LOG_HELP	{0} でプレイのログを開きます	0=y key
+ACCESSIBILITY_GAMEPLAY_READ_HISTORY_HELP	上下の矢印キーを使用してプレイ履歴を閲覧します。 {0} を押してログを閉じます	0=Backspace key
+ACCESSIBILITY_GAMEPLAY_END_TURN_HELP	{0} を押してターンを終了します	0=e key
+
+ACCESSIBILITY_GAMEPLAY_HISTORY_LOG_EMPTY	まだなにもプレイされていません	
+ACCESSIBILITY_GAMEPLAY_HISTORY_LOG_ENTRY_FORMAT	{2} ; {0}の{1}	0=current entry 1=number of entries 2=entry e.g. {5} of {7} {your Hero took 5 damage}
+ACCESSIBILITY_GAMEPLAY_HISTORY_LOG_CLOSE	履歴の閲覧を終了しました	
+
+ACCESSIBILITY_GAMEPLAY_SPECIAL_STARTING_PLAYER_BATTLEFIELD	自分のバトルフィールドに {0} がある状態で開始します	0=starting cards e.g. Your battlefield starts with {4 Gates of Theramore}
+ACCESSIBILITY_GAMEPLAY_SPECIAL_STARTING_OPPONENT_BATTLEFIELD	相手のバトルフィールドに {0} がある状態で開始します	0=starting cards e.g. Your opponent's battlefield starts with {1 Vicious Bear Trap}
+
+ACCESSIBILITY_BATTLEGROUNDS_PARTY_PLAYER_JOINED	{0} がパーティに加わりました。	0 is player name
+ACCESSIBILITY_BATTLEGROUNDS_PARTY_PLAYER_DECLINED_INVITE	{0} が招待を拒否しました。	0 is player name
+ACCESSIBILITY_BATTLEGROUNDS_PARTY_PLAYER_LEFT	{0} がパーティーを抜けました。	0 is player name
+ACCESSIBILITY_BATTLEGROUNDS_GAMEPLAY_READ_CARD_TIER	ティア {0}	0=card tier
+ACCESSIBILITY_BATTLEGROUNDS_GAMEPLAY_READ_CARD_COST	{0} ゴールド	0=card cost
+ACCESSIBILITY_BATTLEGROUNDS_GAMEPLAY_READ_CARD_CHRONUM_COST	{0} クロナム	0=card cost
+ACCESSIBILITY_BATTLEGROUNDS_GAMEPLAY_DARKMOON_TICKET	チケット	In the tavern view
+ACCESSIBILITY_BATTLEGROUNDS_GAMEPLAY_RECRUIT_PHASE_START_DESCRIBE	酒場 ティア {0} 、 {1} ゴールド	0=tavern tier 1=amount of gold when recruit phase starts e.g. Tavern tier 2 and 5 gold
+ACCESSIBILITY_BATTLEGROUNDS_GAMEPLAY_COMBAT_PHASE_START_DESCRIBE	ティア {0} の {1} と対戦します。 相手の体力は {2} 、 ミニオンの数は {3}	0=opponent's tavern tier 1=opponent's Hero 2=opponent's Hero health 3=number of opponent minions e.g. You face a tier 3 Chenvaala with 30 Health and 5 minions
+ACCESSIBILITY_BATTLEGROUNDS_GAMEPLAY_COMBAT_PHASE_START_DESCRIBE_INCLUDE_ARMOR	ティア {0} の {1} と対戦します。 相手の体力は {2} 、 装甲は {4} 、 ミニオンの数は {3}体	0=opponent's tavern tier 1=opponent's Hero 2=opponent's Hero health 3=number of opponent minions 4=opponent's armor e.g. You face a tier 3 Chenvaala with 30 Health, 2 armor and 5 minions
+ACCESSIBILITY_BATTLEGROUNDS_GAMEPLAY_COMBAT_PHASE_START_DESCRIBE_AGAINST_DEAD_PLAYER	{0} と対戦します	0=Kel'Thuzad i.e. dead player with 0 health e.g. You face {Kel'Thuzad}
+ACCESSIBILITY_BATTLEGROUNDS_GAMEPLAY_READ_PLAYER_GOLD_CURRENT_AND_TOTAL	ゴールドは {0} / {1}	0=current gold 1=total gold
+ACCESSIBILITY_BATTLEGROUNDS_GAMEPLAY_READ_PLAYER_GOLD	ゴールドは {0}	0=current and total gold
+ACCESSIBILITY_BATTLEGROUNDS_GAMEPLAY_READ_PLAYER_CHRONUM	クロナムを {0} 持っています	0=current and total chronum
+ACCESSIBILITY_BATTLEGROUNDS_GAMEPLAY_READ_REMAINING_GOLD	残り {0} ゴールド	0=amount e.g. {3} gold remaining
+ACCESSIBILITY_BATTLEGROUNDS_GAMEPLAY_ZONE_MINIONS_FOR_SALE	販売中のミニオン	Read when you press g in the recruit phase
+ACCESSIBILITY_BATTLEGROUNDS_GAMEPLAY_ZONE_PLAYER_TRINKETS	装飾品	Read when you press q
+ACCESSIBILITY_BATTLEGROUNDS_GAMEPLAY_ZONE_OPPONENT_TRINKETS	相手の装飾品	Read when you press shift+q
+ACCESSIBILITY_BATTLEGROUNDS_GAMEPLAY_SEE_ZONE_MINIONS_FOR_SALE_EMPTY	販売中のミニオンはいません	
+ACCESSIBILITY_BATTLEGROUNDS_GAMEPLAY_QUERY_BUY_MINION	{0} を買いますか？	0=minion name e.g. Buy Tarecgosa?
+ACCESSIBILITY_BATTLEGROUNDS_GAMEPLAY_QUERY_SELL_MINION	{0} を売りますか？	0=minion name e.g. Sell Tarecgosa?
+ACCESSIBILITY_BATTLEGROUNDS_GAMEPLAY_QUERY_FREEZE_TAVERN	酒場を凍結しますか？	
+ACCESSIBILITY_BATTLEGROUNDS_GAMEPLAY_QUERY_FREEZE_TAVERN_FOR_N_GOLD	{0} で酒場を凍結しますか？	0=amount e.g. Freeze tavern for 1 gold?
+ACCESSIBILITY_BATTLEGROUNDS_GAMEPLAY_QUERY_UNFREEZE_TAVERN	酒場を凍結解除しますか？	
+ACCESSIBILITY_BATTLEGROUNDS_GAMEPLAY_QUERY_REFRESH_TAVERN_FOR_N_GOLD	{0} ゴールドで酒場をリフレッシュしますか？	0=amount e.g. Refresh tavern for 1 gold?
+ACCESSIBILITY_BATTLEGROUNDS_GAMEPLAY_QUERY_UPGRADE_TAVERN_FOR_N_GOLD	{0} ゴールドで酒場をアップグレードしますか？	0=amount e.g. Upgrade tavern for 3 gold?
+ACCESSIBILITY_BATTLEGROUNDS_GAMEPLAY_QUERY_BUY_DARK_GIFT	闇の贈り物付きのミニオンを {0} ゴールドで購入しますか？	0=cost
+ACCESSIBILITY_BATTLEGROUNDS_GAMEPLAY_QUERY_REROLL_HERO	{0} トークンで別のヒーローに変更しますか？	0=amount e.g. Reroll for {1} token?
+ACCESSIBILITY_BATTLEGROUNDS_GAMEPLAY_READ_PLAYER_TOKENS	使えるトークンは {0}	0=amount e.g. You have 5 tokens
+ACCESSIBILITY_BATTLEGROUNDS_GAMEPLAY_BUY_TRINKET	装飾品を購入しよう！	
+
+ACCESSIBILITY_BATTLEGROUNDS_GAMEPLAY_READ_ANOMALY	アノマリー: {0}; {1}	0=Anomaly name 1=Anomaly text e.g. Anomaly: {Grapnel of the Titans}; {The first minion you buy each turn is free.}
+
+ACCESSIBILITY_BATTLEGROUNDS_GAMEPLAY_QUERY_MOVE_MINION_TO_LAST_POSITION	最後の位置に移動しますか？	
+ACCESSIBILITY_BATTLEGROUNDS_GAMEPLAY_QUERY_MOVE_MINION_TO_FIRST_POSITION	最初の位置に移動しますか？	
+ACCESSIBILITY_BATTLEGROUNDS_GAMEPLAY_QUERY_MOVE_MINION_BETWEEN	{0} と {1} の間に移動しますか？	Move between {Murloc Raider} and {Bloodfen Raptor}?
+
+ACCESSIBILITY_BATTLEGROUNDS_GAMEPLAY_LEADERBOARDS_PLAYER_STATS_DEALT_DAMAGE	{1} に {0} ダメージを与えた	0=damage dealt 1=opponent Hero e.g. Dealt {10} damage to {Millhouse Manastorm}
+ACCESSIBILITY_BATTLEGROUNDS_GAMEPLAY_LEADERBOARDS_PLAYER_STATS_TOOK_DAMAGE	{1} から {0} ダメージを受けた	0=damage taken 1=opponent Hero e.g. Took {10} damage from {Millhouse Manastorm}
+ACCESSIBILITY_BATTLEGROUNDS_GAMEPLAY_LEADERBOARDS_PLAYER_STATS_TIED	{0} と引き分けた	0=opponent Hero e.g. Tied with {Millhouse Manastorm}
+
+ACCESSIBILITY_BATTLEGROUNDS_GAMEPLAY_DIFF_MOVEMENT_CARD_ADDED_TO_TAVERN	1 枚の {0} がボブの酒場に加わりました	0=card name e.g. 1 {Murloc Raider} appeared in Bob's Tavern
+ACCESSIBILITY_BATTLEGROUNDS_GAMEPLAY_DIFF_MOVEMENT_CARDS_ADDED_TO_TAVERN	{0} がボブの酒場に加わりました	0=card name e.g. 1 {Murloc Raider} and 2 {Tarecgosa} appeared in Bob's Tavern
+ACCESSIBILITY_BATTLEGROUNDS_GAMEPLAY_DIFF_MOVEMENT_CARD_ADDED_TO_HAND	1 枚の {0} を獲得	0=card name e.g. You got 1 {Murloc Raider}
+ACCESSIBILITY_BATTLEGROUNDS_GAMEPLAY_DIFF_MOVEMENT_CARDS_ADDED_TO_HAND	{0} を獲得	0=card name e.g. You got 1 {Murloc Raider} and 1 {Tarecgosa}
+ACCESSIBILITY_BATTLEGROUNDS_GAMEPLAY_DIFF_BARTENDER_ENTITY_FULL_NAME	自分のバーテンダーの {0}	0=entity name e.g. Your bartender's {Raid Leader}
+ACCESSIBILITY_BATTLEGROUNDS_GAMEPLAY_DIFF_BARTENDER_ENTITY_FULL_NAME_IN_LIST	自分のバーテンダーの {0} {1}	0=ordinal number 1=entity name e.g. Your bartender's {second} {Raid Leader}
+ACCESSIBILITY_BATTLEGROUNDS_GAMEPLAY_DIFF_GROUP_BARTENDER_MINIONS	自分のバーテンダーのミニオン	e.g. {Your bartender's minions} took 2 damage
+ACCESSIBILITY_BATTLEGROUNDS_GAMEPLAY_DIFF_GROUP_OTHER_BARTENDER_MINIONS	ほかの自分のバーテンダーのミニオン	e.g. {Your other bartender's minions} took 2 damage
+ACCESSIBILITY_BATTLEGROUNDS_GAMEPLAY_DIFF_GROUP_BARTENDER_SAME_NAME_ENTITIES	自分のバーテンダーの {0} 枚の {1}	0=count 1=minion name e.g. Your bartender's {2} {Raid Leader}
+
+ACCESSIBILITY_BATTLEGROUNDS_GAMEPLAY_COMBAT_PHASE_ENDED_PLAYER_WON	自分の勝利、生き残ったミニオンは {0}体	e.g. You won with {2} surviving minions
+ACCESSIBILITY_BATTLEGROUNDS_GAMEPLAY_COMBAT_PHASE_ENDED_OPPONENT_WON	相手の勝利、生き残ったミニオンは {0}体	e.g. Your opponent won with {2} surviving minions
+ACCESSIBILITY_BATTLEGROUNDS_GAMEPLAY_COMBAT_PHASE_ENDED_N_PLAYERS_DIED	{0} 人のプレイヤーが死亡	e.g. {2} players died
+ACCESSIBILITY_BATTLEGROUNDS_GAMEPLAY_COMBAT_PHASE_ENDED_N_PLAYERS_REMAINING	残りのプレイヤー数は {0} 人	e.g. {2} players remaining
+ACCESSIBILITY_BATTLEGROUNDS_GAMEPLAY_READ_PLAYER_BUDDY_METER	バディメーター {0}%	0=buddy meter progress e.g. Buddy Meter {45}%
+ACCESSIBILITY_BATTLEGROUNDS_GAMEPLAY_ZONE_HERO_BUDDY	ヒーロー・バディ	
+
+ACCESSIBILITY_BATTLEGROUNDS_GAMEPLAY_READ_PLAYER_GOLD_HELP	{0} を押してゴールドを確認します	0=a key
+ACCESSIBILITY_BATTLEGROUNDS_GAMEPLAY_READ_TAVERN_INFORMATION_HELP	{0} を押して酒場の情報を確認します	0=t key
+ACCESSIBILITY_BATTLEGROUNDS_GAMEPLAY_READ_HERO_BUDDY_HELP	{0} を押して自分のヒーロー・バディを確認します	0=d key
+ACCESSIBILITY_BATTLEGROUNDS_GAMEPLAY_READ_PLAYER_TRINKETS_HELP	{0} を押して、自分の装飾品を読みます	0=q key
+ACCESSIBILITY_BATTLEGROUNDS_GAMEPLAY_READ_NEXT_OPPONENT_STATS_HELP	{0} を押して、次の相手のステータスを確認します	0=n key
+ACCESSIBILITY_BATTLEGROUNDS_GAMEPLAY_READ_LEADERBOARD_HELP	{0} を押してリーダーボードを読みます	0=l key
+ACCESSIBILITY_BATTLEGROUNDS_GAMEPLAY_READ_MY_STATS_HELP	{0} を押して自分のステータスを確認します	0=m key
+ACCESSIBILITY_BATTLEGROUNDS_GAMEPLAY_READ_RACES_IN_GAME_HELP	{0} を押してこのゲームでのレースを確認します	0=o key
+ACCESSIBILITY_BATTLEGROUNDS_GAMEPLAY_HERO_REROLL_HELP	{0} で現在のヒーローを別のヒーローに変更します	0=R key
+
+ACCESSIBILITY_BATTLEGROUNDS_TIMEWARPED_TAVERN_HELP	{0} と矢印キーで販売中のミニオンを確認します。{1} を押すとミニオンを購入します。この酒場のミニオンはゴールドではなくクロナムで購入します。{2} を押すと残りのクロナムを確認できます。続けるにはクロナムをすべて使う必要があります。	0=G key 1=Enter key 2=A key
+
+ACCESSIBILITY_BATTLEGROUNDS_DUOS_GAMEPLAY_QUERY_PASS_CARD	{0} をパスしますか？	0=card name e.g. Pass {Tarecgosa}?
+ACCESSIBILITY_BATTLEGROUNDS_DUOS_GAMEPLAY_SWITCH_TO_TEAMMATES_BOARD	チームメイトのボード	Spoken when you switch to viewing your teammate's board in Duos
+ACCESSIBILITY_BATTLEGROUNDS_DUOS_GAMEPLAY_SWITCH_TO_PLAYERS_BOARD	自分のボード	Spoken when you switch to viewing your board in Duos
+ACCESSIBILITY_BATTLEGROUNDS_DUOS_GAMEPLAY_TEAMMATE_CHOSE_HERO	チームメイトは {0} を選択	0=hero name e.g. Your teammate chose {Al'Akir}
+
+ACCESSIBILITY_BATTLEGROUNDS_DUOS_GAMEPLAY_NO_PING	ピンが立っているカードはありません	
+ACCESSIBILITY_BATTLEGROUNDS_DUOS_GAMEPLAY_ENTITY_PINGED	{0} には {1} のピンが立っています	0=pinged card 1=ping type e.g. {Your teammate's Tarecgosa} is pinged with {Question mark}
+ACCESSIBILITY_BATTLEGROUNDS_GAMEPLAY_CARD_PINGED_LINE	{0} のピン	0=ping type e.g. Pinged with {Question mark}
+ACCESSIBILITY_BATTLEGROUNDS_DUOS_GAMEPLAY_TEAMMATES_ENTITY_FULL_NAME	チームメイトの {0}	0= card name e.g. Your teammate's Tarecgosa
+ACCESSIBILITY_BATTLEGROUNDS_DUOS_GAMEPLAY_PING_EXCLAMATION	びっくりマーク	
+ACCESSIBILITY_BATTLEGROUNDS_DUOS_GAMEPLAY_PING_CHECK	チェックマーク	
+ACCESSIBILITY_BATTLEGROUNDS_DUOS_GAMEPLAY_PING_CROSS	赤いバツ	
+ACCESSIBILITY_BATTLEGROUNDS_DUOS_GAMEPLAY_PING_WARP	ポータル	
+ACCESSIBILITY_BATTLEGROUNDS_DUOS_GAMEPLAY_PING_QUESTION	はてなマーク	
+
+ACCESSIBILITY_UI_POPUP	ポップアップ	
+ACCESSIBILITY_UI_REWARDS_TITLE	報酬	
+ACCESSIBILITY_UI_UNKNOWN_POPUP	このポップアップはまだアクセシブルになっていません。サポートを依頼してください	
+ACCESSIBILITY_UI_UNKNOWN_DIALOG	このダイアログはまだアクセシブルになっていません。サポートを依頼してください	
+
+ACCESSIBILITY_UI_ALERT_POPUP_TITLE	アラート・ポップアップ	
+
+ACCESSIBILITY_UI_REWARD_SCROLL_HELP	矢印キーを使用して報酬を確認します	
+
+ACCESSIBILITY_UI_QUEST_NOTIFICATION_POPUP_HELP	矢印キーを使用してクエストを確認します	
+
+ACCESSIBILITY_UI_WELCOME_QUESTS_HELP	矢印キーを使用してクエストを確認します	
+
+ACCESSIBILITY_UI_REWARD_TITLE	報酬を獲得！	
+ACCESSIBILITY_UI_REWARD_HELP	矢印キーを使用して報酬を確認します	
+
+ACCESSIBILITY_UI_RANKED_INTRO_POPUP	新しいランクドシステムはこちらです！ 詳細はオンラインで	
+
+ACCESSIBILITY_UI_RANKED_BONUS_STARS_POPUP	最後のシーズンでのランクド・パフォーマンスで {0} スターボーナスを獲得！	0=star bonus amount
+
+ACCESSIBILITY_UI_RECONNECT_HELPER_DIALOG_TITLE	再接続ダイアログ	
+
+ACCESSIBILITY_UI_SEASON_END_DIALOG_RANK_EARNED	{0} が終了しました。 {1} のランクを達成しました	0=season name 1=rank name e.g. {July 2021 season} has ended. You achieved the rank of {Diamond 1}
+ACCESSIBILITY_UI_SEASON_END_DIALOG_CHEST_EARNED	報酬チェストを獲得	
+ACCESSIBILITY_UI_SEASON_END_DIALOG_CHEST_EARNED_HELP	{0} を押して開きます	0=Enter key
+ACCESSIBILITY_UI_SEASON_END_DIALOG_SEASON_WELCOME	{0} が始まりました！	0=season name e.g. The {August 2021 season} has begun!
+ACCESSIBILITY_UI_SEASON_END_DIALOG_REDUCED_WELCOME	新しいシーズンが始まりました！	
+ACCESSIBILITY_UI_SEASON_END_DIALOG_REMINDER_CHEST	このシーズンで {0} 回勝利してチェストを獲得	0=number of games
+ACCESSIBILITY_UI_SEASON_END_DIALOG_REMINDER_CARDBACK	このシーズンで {0} 回勝利してシーズンカードバックを獲得	0=number of games
+
+ACCESSIBILITY_UI_CARD_LIST_POPUP_HELP	矢印キーを使用してカードを読みます	
+
+ACCESSIBILITY_UI_CHEST_REWARD_DISPLAY_TITLE	報酬チェストポップアップ	
+ACCESSIBILITY_UI_CHEST_REWARD_DISPLAY_HELP	{0} を押して報酬チェストを開きます	0=Enter key
+
+ACCESSIBILITY_UI_REWARD_BOXES_DISPLAY_TITLE	{0} つの報酬パッケージを獲得！	
+ACCESSIBILITY_UI_REWARD_BOXES_DISPLAY_HELP	矢印キーと {0} で報酬を開きます	0=Enter key
+
+ACCESSIBILITY_UI_QUEST_NO_NAME_XP_ONLY	{0} XPのクエスト	0=xp rewarded by quest. Note: these quests don't have a name
+ACCESSIBILITY_UI_QUEST_REWARD_DESCRIPTION	報酬は {0}	0=rewards e.g. Rewards {2 cards and 1 card pack from recent expansions}
+ACCESSIBILITY_UI_QUEST_REWARD_CHOOSE_ONE_DESCRIPTION	報酬は {0} の中から1つ選択	0=possible rewards e.g. Rewards 1 of {2 card packs from recent expansions, 2 cards and 2 hero skins}
+
+ACCESSIBILITY_UI_QUEST_LOG_NO_QUESTS	クエストがありません	
+ACCESSIBILITY_UI_QUEST_LOG_ABANDON_QUEST	{0} で中断	0=a key
+ACCESSIBILITY_UI_QUEST_LOG_REROLL_QUEST	{0} で別のクエストに変更	0=r key
+
+ACCESSIBILITY_UI_TRACK_REWARD_LEVEL_UP	レベル {0} に到達	0=track reward level e.g. You've reached level {3}
+ACCESSIBILITY_UI_TRACK_REWARD_XP_GAIN	{0} XPを獲得	0=XP gained e.g. You've gained {50} XP
+ACCESSIBILITY_UI_TRACK_REWARD_XP_GAIN_FROM_QUEST	クエスト完了、 {0} XPを獲得	0=xp rewarded by quest e.g. You've gained {1500} XP for completing a quest
+
+ACCESSIBILITY_UI_RANK_CHANGE_UI_CURRENT_RANK	現在 {0}	0=rank name e.g. You are currently Bronze 10
+ACCESSIBILITY_UI_RANK_CHANGE_UI_NEW_RANK	現在 {0} になりました	0=rank name e.g. You are now Diamond 1
+ACCESSIBILITY_UI_RANK_CHANGE_UI_CURRENT_STARS	{0} / {1} スター	0=current stars 1=star slots e.g. You have {1} out of {3} stars
+ACCESSIBILITY_UI_RANK_CHANGE_UI_EARNED_STARS	{0} スターを獲得	0=number of stars earned e.g. You've earned {1} star
+ACCESSIBILITY_UI_RANK_CHANGE_UI_LOST_STARS	{0} スターが剥奪	0=number of stars lost e.g. You've lost {1} star
+ACCESSIBILITY_UI_RANK_CHANGE_UI_STAR_BONUS_MULT	スターボーナス! {0} 倍	0=star bonus e.g. Star bonus! Times {4}
+ACCESSIBILITY_UI_RANK_CHANGE_UI_WIN_STREAK_MULT	連勝ボーナス！ {0} 倍	0=win streak bonus e.g. Win Streak bonus! Times {2}
+
+ACCESSIBILITY_UI_BATTLEGROUNDS_RATING_CHANGE_INCREASED	レーティングが {0} 上昇しました	0=rating increase e.g. Your rating increased by 50
+ACCESSIBILITY_UI_BATTLEGROUNDS_RATING_CHANGE_DECREASED	レーティングが {0} 減少しました	0=rating decrease e.g. Your rating decreased by 50
+ACCESSIBILITY_UI_BATTLEGROUNDS_RATING_CHANGE_NEW_RATING	レーティングが {0} になりました	0=new rating e.g. Your rating is now 1337
+ACCESSIBILITY_UI_BATTLEGROUNDS_RATING_NO_CHANGE	レーティングはまだ {0} です	0=rating e.g. Your rating is still 1337
+ACCESSIBILITY_UI_BATTLEGROUNDS_MULLIGAN_PLAYERS_READY	{1} 人中 {0} が準備完了	0=number of players ready 1=total number of players e.g. {5} out of {8} players ready
+
+ACCESSIBILITY_UI_REWARD_TYPE_REWARD_PACKAGE	報酬パッケージ	
+ACCESSIBILITY_UI_REWARD_TYPE_ONE_CARD_PACK	1 つのカードパック	
+ACCESSIBILITY_UI_REWARD_TYPE_ONE_CARD	1 枚のカード	
+ACCESSIBILITY_UI_REWARD_TYPE_ONE_CARD_BACK	1 つのカードバック	
+ACCESSIBILITY_UI_REWARD_TYPE_ONE_MOUNT	1 つのマウント	
+ACCESSIBILITY_UI_REWARD_TYPE_ONE_MINI_SET	1 つのミニセット	
+ACCESSIBILITY_UI_REWARD_TYPE_UNKNOWN	1 つの不明な報酬	
+ACCESSIBILITY_UI_REWARD_N_TICKETS	{0} 枚のチケット	0=number of tickets
+ACCESSIBILITY_UI_REWARD_MINI_SET_WITH_N_CARDS	{0} 枚のカードの入ったミニセット	0=number of cards
+ACCESSIBILITY_UI_REWARD_N_ARCANE_ORBS	{0} つのアーケインオーブ	0=amount
+ACCESSIBILITY_UI_REWARD_N_ARCANE_DUST	{0} 魔素	0=amount
+ACCESSIBILITY_UI_REWARD_N_CARD_PACKS	{0} つのカードパック	0=amount
+ACCESSIBILITY_UI_REWARD_N_GOLD	{0} ゴールド	0=amount
+ACCESSIBILITY_UI_REWARD_CARD_FROM_CLASS	{0} 枚の {1} カード	0=number of copies 1=class e.g. {2} copies of 1 {mage} card
+ACCESSIBILITY_UI_REWARD_CORE_CARD_FROM_CLASS	{0} 枚の {1} コアカード	0=number of copies 1=class e.g. {2} copies of 1 core {mage} card
+ACCESSIBILITY_UI_REWARD_GOLDEN_HERO	ゴールデン {0}	0=Hero name e.g. Golden Jaina Proudmoore
+ACCESSIBILITY_UI_REWARD_CLASS_HERO	{0} ヒーロー	0=class e.g. Mage Hero
+ACCESSIBILITY_UI_REWARD_CLASS_UNLOCK_PROGRESS	{0} / {1} のヒーローをアンロック済み	0=number of unlocked Heroes 1=total number of Heroes
+ACCESSIBILITY_UI_REWARD_CARD	{0} 枚	0=number of copies
+ACCESSIBILITY_UI_REWARD_N_HERO_SKINS	{0} つのヒーロースキン	0=amount
+ACCESSIBILITY_UI_REWARD_N_CARD_BACKS	{0} つのカードバック	0=amount
+ACCESSIBILITY_UI_REWARD_N_ARENA_TICKETS	{0} 枚の闘技場チケット	0=amount
+ACCESSIBILITY_UI_REWARD_N_RUNESTONES	{0} ルーンストーン	0=amount
+ACCESSIBILITY_UI_REWARD_N_ADVENTURES	{0} つのアドベンチャー	0=amount
+ACCESSIBILITY_UI_REWARD_N_TAVERN_BRAWL_TICKETS	{0} 枚の酒場の喧嘩チケット	0=amount
+ACCESSIBILITY_UI_REWARD_N_CUSTOM_COINS	{0} 枚のカスタムコイン	0=amount
+ACCESSIBILITY_UI_REWARD_XP_BOOST	{0}% XPブースト	0=amount
+ACCESSIBILITY_UI_REWARD_N_MINI_SETS	{0} つのミニセット	0=amount
+ACCESSIBILITY_UI_REWARD_N_BATTLEGROUNDS_HERO_SKINS	{0} つのバトルグラウンド・ヒーロースキン	0=amount
+ACCESSIBILITY_UI_REWARD_N_BATTLEGROUNDS_GUIDE_SKINS	{0} つのバトルグラウンド・ガイド・スキン	0=amount
+ACCESSIBILITY_UI_REWARD_N_BATTLEGROUNDS_EMOTES	バトルグラウンドのエモート {0} 個	0=amount
+ACCESSIBILITY_UI_REWARD_N_BATTLEGROUNDS_STRIKES	バトルグラウンドのストライク {0} 個	0=amount
+ACCESSIBILITY_UI_REWARD_DECK	Hearthstone デッキ	
+ACCESSIBILITY_UI_REWARD_LOANER_DECKS	借りたデッキが開放されました！	
+ACCESSIBILITY_UI_REWARD_GAME_MODE	新しいモードが解放されました！	
+ACCESSIBILITY_UI_REWARD_NEW_CLASS_STRENGTHS	有利: {0}	0=list of strengths of the class
+ACCESSIBILITY_UI_REWARD_NEW_CLASS_WEAKNESSES	不利: {0}	0=list of weaknesses of the class
+ACCESSIBILITY_UI_REWARD_N_BATTLEGROUNDS_TOKENS	{0} バトルグラウンド・トークン	0=amount of tokens e.g. {4} Battlegrounds tokens
+
+ACCESSIBILITY_UI_SOCIAL_MENU_NAME	ソーシャルメニュー	
+ACCESSIBILITY_UI_SOCIAL_BATTLETAG_COPIED_TO_CLIPBOARD	バトルタグをクリップボードにコピーしました	
+ACCESSIBILITY_UI_SOCIAL_CHAT_MESSAGE_RECEIVED	{0} からのメッセージ: {1}	0=sender name 1=message e.g. Message from {Player}: {Hello}
+ACCESSIBILITY_UI_SOCIAL_CHAT_MESSAGE_SENT	{0} へのメッセージ: {1}	0=receiver name 1=message e.g. Message to {Player}: {Hello}
+ACCESSIBILITY_UI_SOCIAL_CHAT_TYPE_MESSAGE_PROMPT	メッセージを入力してください	
+ACCESSIBILITY_UI_SOCIAL_CHAT_SEND_MESSAGE	メッセージを送信	
+ACCESSIBILITY_UI_SOCIAL_INVITE_FRIEND_TO_BG	バトルグラウンドのパーティーに招待	
+ACCESSIBILITY_UI_SOCIAL_INVITE_TO_BRAWL	酒場の喧嘩に招待	
+ACCESSIBILITY_UI_SOCIAL_FRIEND_NO_CHALLENGE	現在 {0} には挑戦できません。	
+
+ACCESSIBILITY_UI_REPORTING_POPUP_NO_SUBCOMPLAINTS_SELECTED	少なくとも1つの項目を選択してください	
+
+ACCESSIBILITY_UI_REWARDS_TRACK_READ_LEVEL	現在のレベルを確認	
+ACCESSIBILITY_UI_REWARDS_TRACK_XP_PROGRESS	次のレベルまで {0} / {1} Xp	
+ACCESSIBILITY_UI_REWARDS_TRACK_CLAIM_REWARDS	{0} つの報酬を交換	0=number of rewards e.g. Claim {5} rewards
+ACCESSIBILITY_UI_REWARDS_TRACK_CLAIM_REWARDS_NO_REWARDS	このレベルでの報酬を全て交換しました	
+ACCESSIBILITY_UI_REWARDS_TRACK_DECK_CHOICE_CONFIRMATION_PROMPT	このデッキを選択しますか？ {0} で確定、 {1} でキャンセル	0=enter key 1=backspace key
+ACCESSIBILITY_UI_REWARDS_TRACK_BROWSE_DECK_HELP	矢印キーを使用して、デッキ内のカードを閲覧します。 {0} で選択し、 {1} でデッキ一覧に戻ります	0=enter key 1=backspace key
+
+ACCESSIBILITY_UI_SHOP_READ_GOLD	ゴールドを確認	
+ACCESSIBILITY_UI_SHOP_READ_RUNESTONES	ルーンストーンを確認	
+ACCESSIBILITY_UI_SHOP_READ_ARCANE_ORBS	アーケインオーブを読む	China only
+ACCESSIBILITY_UI_SHOP_BUY_PACKS	パックを購入	
+ACCESSIBILITY_UI_SHOP_BUY_MINI_SETS	ミニセットを購入	
+ACCESSIBILITY_UI_SHOP_BUY_HERO_SKINS	ヒーロースキンを購入	
+ACCESSIBILITY_UI_SHOP_BUY_BUNDLES	バンドルを購入	
+ACCESSIBILITY_UI_SHOP_BUY_OTHERS	その他の購入	
+ACCESSIBILITY_UI_SHOP_ITEM_READ_DESCRIPTION	説明を読む	
+ACCESSIBILITY_UI_SHOP_ITEM_BUY_FOR_N_GOLD	{0} ゴールドで購入	0=amount e.g. Buy for {100} gold
+ACCESSIBILITY_UI_SHOP_ITEM_BUY_FOR_N_RUNESTONES	{0} ルーンストーンで購入	0=amount e.g. Buy for {100} rrunestones
+ACCESSIBILITY_UI_SHOP_ITEM_BUY_FOR_N_ARCANE_ORBS	{0} アーケインオーブで購入	China only, 0=amount e.g. Buy for {100} arcane orbs
+ACCESSIBILITY_UI_SHOP_ITEM_GET_FOR_FREE	無料でゲット	Some items in the shop are free
+ACCESSIBILITY_UI_SHOP_READ_CARDS	カードを読む	
+ACCESSIBILITY_UI_SHOP_READ_CARDS_HELP	矢印キーを使用してカードを読みます	
+ACCESSIBILITY_UI_SHOP_PURCHASE_COMPLETE_GOLD_REMAINING	残り {0} ゴールド	0=amount e.g. {150} gold remaining
+ACCESSIBILITY_UI_SHOP_PURCHASE_COMPLETE_RUNESTONES_REMAINING	残り {0} ルーンストーン	0=amount e.g. {150} runestones remaining
+ACCESSIBILITY_UI_SHOP_PURCHASE_COMPLETE_ARCANE_ORBS_REMAINING	残り {0} アーケインオーブ	0=amount e.g. {150} arcane orbs remaining
+ACCESSIBILITY_UI_SHOP_NOT_ENOUGH_RUNESTONES	ルーンストーンが足りません	
+ACCESSIBILITY_UI_SHOP_NOT_ENOUGH_ARCANE_ORBS	アーケインオーブが足りません	China only
+ACCESSIBILITY_UI_SHOP_CURRENCY_CONVERSION_PAGE_HELP	左右の矢印キーで、変換するルーンストーンの数を調整します	China only
+ACCESSIBILITY_UI_SHOP_CURRENCY_CONVERSION_PAGE_MAX_AMOUNT	最大 {0} ルーンストーンをアーケインオーブに変換できます。ルーンストーン1個は10アーケインオーブです	China only. 0=Max amount
+
+ACCESSIBILITY_SCREEN_GO_BACK	戻る	
+
+ACCESSIBILITY_SCREEN_FATAL_ERROR_SCREEN_TITLE	重大なエラー画面	
+
+ACCESSIBILITY_SCREEN_END_GAME_SCREEN_HERO_LEVEL_UP	自分のヒーローがレベル {0} になりました	0=level
+
+ACCESSIBILITY_SCREEN_CHOOSE_ADVENTURER_SCREEN_TITLE	アドベンチャラー浅学画面	
+ACCESSIBILITY_SCREEN_CHOOSE_MISSION_TITLE	プレイするミッションを選んでください	
+ACCESSIBILITY_SCREEN_CHOOSE_MISSION_OPTION	ミッション {0}, {1}	0 = mission number, 1 = completion status
+ACCESSIBILITY_SCREEN_PLAYING_LOCKED_MISSION	このミッションは、現在ロックされています。	
+ACCESSIBILITY_SCREEN_MISSION_LOCKED	ロック中	
+ACCESSIBILITY_SCREEN_MISSION_AVAILABLE	プレイ可能	
+ACCESSIBILITY_SCREEN_MISSION_COMPLETED	完了	
+ACCESSIBILITY_SCREEN_CHOOSE_ADVENTURER_SCREEN_HERO_CHOSEN_HELP	{0} を押して開始するか、 {1} を押してメインメニューに戻ります	0=Enter key 1=Backspace key
+
+ACCESSIBILITY_SCREEN_ADVENTURE_SCREEN_TITLE	アドベンチャー画面	
+ACCESSIBILITY_SCREEN_ADVENTURE_SCREEN_ADVENTURE_MENU_TITLE	アドベンチャーメニュー	
+ACCESSIBILITY_SCREEN_ADVENTURE_SCREEN_ADVENTURE_MENU_PLAY_OPTION	プレイ	
+ACCESSIBILITY_SCREEN_ADVENTURE_SCREEN_ADVENTURE_MENU_READ_DECK_OPTION	デッキを確認	
+ACCESSIBILITY_SCREEN_ADVENTURE_SCREEN_ADVENTURE_MENU_RETIRE_OPTION	リタイア	
+ACCESSIBILITY_SCREEN_ADVENTURE_SCREEN_WAITING_FOR_VO_HELP	ボイスオーバーの終了を待っています	
+ACCESSIBILITY_SCREEN_ADVENTURE_SCREEN_READING_DECK_HELP	矢印キーを使用してカードを読みます	
+ACCESSIBILITY_SCREEN_ADVENTURE_SCREEN_CANT_READ_DECK	このアドベンチャーではデッキを確認できません	
+ACCESSIBILITY_SCREEN_ADVENTURE_SCREEN_ADVENTURE_COMPLETE	アドベンチャー完了	
+ACCESSIBILITY_SCREEN_ADVENTURE_SCREEN_PROGRESS_MESSAGE	{1} 人中 {0} 人目の対戦相手	0=current opponent number 1=number of opponents
+
+ACCESSIBILITY_SCREEN_CHOOSE_ADVENTURE_SCREEN_MENU_TITLE	アドベンチャーを選択	
+ACCESSIBILITY_SCREEN_CHOOSE_ADVENTURE_SCREEN_MENU_BOOK_OF_HEROES_OPTION	英雄の書	
+ACCESSIBILITY_SCREEN_CHOOSE_ADVENTURE_SCREEN_MENU_BOOK_OF_MERCENARIES_OPTION	傭兵の書	
+ACCESSIBILITY_SCREEN_CHOOSE_ADVENTURE_SCREEN_MENU_ASHES_PROLOGUE_OPTION	灰に舞う降魔の狩人: プロローグ	
+ACCESSIBILITY_SCREEN_CHOOSE_ADVENTURE_SCREEN_MENU_DEATH_KNIGHT_PROLOGUE_OPTION	デスナイト: プロローグ	
+ACCESSIBILITY_SCREEN_CHOOSE_ADVENTURE_SCREEN_PRACTICE_CHOOSE_DIFFICULTY_MENU_TITLE	対戦相手の難易度を選択	
+ACCESSIBILITY_SCREEN_CHOOSE_ADVENTURE_SCREEN_PRACTICE_CHOOSE_DIFFICULTY_MENU_NORMAL_OPTION	ノーマル	
+ACCESSIBILITY_SCREEN_CHOOSE_ADVENTURE_SCREEN_PRACTICE_CHOOSE_DIFFICULTY_MENU_EXPERT_OPTION	エキスパート	
+ACCESSIBILITY_SCREEN_CHOOSE_ADVENTURE_SCREEN_PRACTICE_CHOOSE_EXPERT_LOCKED	全ての「ノーマル」対戦相手をアンロックしなければなりません	
+
+ACCESSIBILITY_SCREEN_CHOOSE_OPPONENT_MENU_UNDEFEATED_OPPONENT_LABEL	まだ倒していません	
+
+ACCESSIBILITY_SCREEN_COLLECTION_MANAGER_BROWSE_COLLECTION	コレクションを閲覧	
+ACCESSIBILITY_SCREEN_COLLECTION_MANAGER_EDIT_DECK	デッキを編集	
+ACCESSIBILITY_SCREEN_COLLECTION_MANAGER_DELETE_DECK	デッキを削除	
+ACCESSIBILITY_SCREEN_COLLECTION_MANAGER_RECIPE_OWNED_CARDS_COUNT	{1} 枚中 {0} 枚のカードを所有	0=number of owned cards in deck recipe 1=number of cards in deck e.g. {20} of {30} cards owned
+ACCESSIBILITY_SCREEN_COLLECTION_MANAGER_RECIPE_CHOOSE_HELP	{0} を押して、このレシピから新しいデッキを作成します。または、 {1} を押して別のものを選びます	0=Enter key 1=Backspace key
+ACCESSIBILITY_SCREEN_COLLECTION_MANAGER_CUSTOM_DECK_CHOOSE_HELP	{0} でカスタムデッキを作成します。または、 {1} を押してレシピを選びます	0=Enter key 1=Backspace key
+ACCESSIBILITY_SCREEN_COLLECTION_MANAGER_EDIT_DECK_MENU_ADD_CARDS_OPTION	カードを追加	
+ACCESSIBILITY_SCREEN_COLLECTION_MANAGER_EDIT_DECK_MENU_SEE_DECK_OPTION	デッキを見る	
+ACCESSIBILITY_SCREEN_COLLECTION_MANAGER_EDIT_DECK_MENU_SEE_SIDEBOARD_OPTION	サイドボードを見る	
+ACCESSIBILITY_SCREEN_COLLECTION_MANAGER_EDIT_DECK_MENU_LOAD_SAVED_VERSION_OPTION	保存されたバージョンを読み込む	
+ACCESSIBILITY_SCREEN_COLLECTION_MANAGER_EDIT_DECK_MENU_BACK_TO_DECK_OPTION	デッキに戻る	Used when editing a sideboard
+ACCESSIBILITY_SCREEN_COLLECTION_MANAGER_EDIT_DECK_MENU_SEE_DECK_OPTION_EMPTY_DECK	デッキは空です	
+ACCESSIBILITY_SCREEN_COLLECTION_MANAGER_EDIT_DECK_MENU_SEE_DECK_OPTION_EMPTY_SIDEBOARD	サイドボードは空です	
+ACCESSIBILITY_SCREEN_COLLECTION_MANAGER_EDIT_DECK_CARDS_IN_DECK	デッキのカードは {0} / {1} 枚	0=number of cards in deck 1=max number of cards in deck e.g. {10} of {30} cards in deck
+ACCESSIBILITY_SCREEN_COLLECTION_MANAGER_EDIT_DECK_COST_OF_MINIONS_IN_DECK	ミニオンのコスト: {1} マナ中 {0}	Spoken when Vyranoth is in the current deck. 0=current cost of minions 1=target cost for Vyranoth's effect to trigger e.g. Cost of minions: {10} of {100} mana
+ACCESSIBILITY_SCREEN_COLLECTION_MANAGER_EDIT_DECK_CARDS_IN_SIDEBOARD	サイドボードのカードは {0} / {1} 枚	0=number of cards in sideboard 1=max number of cards in sideboard e.g. {10} of {30} cards in sideboard
+ACCESSIBILITY_SCREEN_COLLECTION_MANAGER_EDIT_DECK_INVALID_CARD	不正	
+ACCESSIBILITY_SCREEN_COLLECTION_MANAGER_EDIT_DECK_SIDEBOARD	サイドボード	Used in place of the deck name when editing a sideboard
+ACCESSIBILITY_SCREEN_COLLECTION_MANAGER_EDIT_DECK_FORMAT_CHANGED	フォーマットを変更しました	
+ACCESSIBILITY_SCREEN_COLLECTION_MANAGER_READ_COLLECTION_HELP	矢印キーを使用してカードを閲覧します。 {0} でクラス間を移動します	0=Tab key
+ACCESSIBILITY_SCREEN_COLLECTION_MANAGER_READ_COLLECTION_FILTERS_HELP	数字キーを使用して、マナでカードを絞り込みます。 {0} でコレクションを検索します	0=ctrl+f
+ACCESSIBILITY_SCREEN_COLLECTION_MANAGER_READ_COINS_HELP	矢印キーと {0} を使用して、全ての利用可能なコインを読みます。	0=Enter key
+ACCESSIBILITY_SCREEN_COLLECTION_MANAGER_READ_CARD_BACKS_HELP	矢印キーと {0} を使用して、 全ての利用可能なカードバックを読みます	0=Enter key
+ACCESSIBILITY_SCREEN_COLLECTION_MANAGER_READ_HERO_SKINS_HELP	矢印キーと {0} を使用して、全ての利用可能なヒーロースキンを読みます.	0=Enter key
+ACCESSIBILITY_SCREEN_COLLECTION_MANAGER_READ_BATTLEGROUNDS_HERO_SKINS_HELP	矢印キーと {0} で利用できるヒーロースキンを確認します。{1} を押すと、所有しているスキンとすべてのスキンを切り替えます。	0=Enter key 1=Tab key
+ACCESSIBILITY_SCREEN_COLLECTION_MANAGER_EDIT_DECK_ADD_CARD_HELP	{0} でカードをデッキに加えます	0=Enter key
+ACCESSIBILITY_SCREEN_COLLECTION_MANAGER_EDIT_DECK_REMOVE_CARD_HELP	{0} でカードをデッキから抜きます	0=Enter key
+ACCESSIBILITY_SCREEN_COLLECTION_MANAGER_EDIT_DECK_CRAFT_CARD_HELP	{0} を使用して、デッキ内のカードを合成または分解します	0=Shift+Enter
+ACCESSIBILITY_SCREEN_COLLECTION_MANAGER_EDIT_DECK_RENAME_DECK_PROMPT	新しいデッキ名を入力してください	
+ACCESSIBILITY_SCREEN_COLLECTION_MANAGER_SEARCH_PROMPT	検索語句を入力してください	
+ACCESSIBILITY_SCREEN_COLLECTION_MANAGER_MANA_FILTER_ON	{0} マナフィルター オン	{0} mana crystal filter e.g. {7+} mana filter on
+ACCESSIBILITY_SCREEN_COLLECTION_MANAGER_MANA_FILTER_OFF	マナフィルター オフ	
+ACCESSIBILITY_SCREEN_COLLECTION_MANAGER_CHANGE_SET	セットを変更	Used for changing between standard cards, wild cards, united in stormwind, etc.
+ACCESSIBILITY_SCREEN_COLLECTION_MANAGER_FAVORITE_HERO_SKIN_SET	お気に入りのヒーロースキンを設定しました	Spoken after setting a new favorite Hero Skin
+ACCESSIBILITY_SCREEN_COLLECTION_MANAGER_FAVORITE_BATTLEGROUNDS_GUIDE_SKIN_SET	お気に入りのバーテンダーを設定しました	Spoken after setting a new favorite bartender in Battlegrounds
+ACCESSIBILITY_SCREEN_COLLECTION_MANAGER_FAVORITE_BATTLEGROUNDS_FINISHER_SET	お気に入りのストライクを設定しました	Spoken after setting a new favorite strike in Battlegrounds
+ACCESSIBILITY_SCREEN_COLLECTION_MANAGER_FAVORITE_CARD_BACK_SET	お気に入りのカードバックを設定しました	Spoken after setting a new favorite Card Back
+ACCESSIBILITY_SCREEN_COLLECTION_MANAGER_FAVORITE_COIN_SET	お気に入りのコインを設定しました	Spoken after setting a new favorite Coin
+
+ACCESSIBILITY_SCREEN_COLLECTION_MANAGER_CRAFTING_CRAFT_CARDS	カードを合成	
+ACCESSIBILITY_SCREEN_COLLECTION_MANAGER_CRAFTING_READ_DUST	魔素を確認	
+ACCESSIBILITY_SCREEN_COLLECTION_MANAGER_CRAFTING_MASS_DISENCHANT_FOR_N_DUST	{0} 枚の余分なカードを分解して、 {1} 魔素を獲得	0=number of extra cards 1=amount of dust e.g. Disenchant 5 extra cards for {100} Arcane Dust
+ACCESSIBILITY_SCREEN_COLLECTION_MANAGER_CRAFTING_READ_CARD	カードを読む	
+ACCESSIBILITY_SCREEN_COLLECTION_MANAGER_CRAFTING_READ_RELATED_CARDS	関連するカードを読む	
+ACCESSIBILITY_SCREEN_COLLECTION_MANAGER_CRAFTING_READ_FLAVOR	フレーバーを読む	
+ACCESSIBILITY_SCREEN_COLLECTION_MANAGER_CRAFTING_CRAFT_CARD_FOR_N_DUST	{0} 魔素で合成	0=amount of dust e.g. Craft for {100} Arcane Dust
+ACCESSIBILITY_SCREEN_COLLECTION_MANAGER_CRAFTING_DISENCHANT_CARD_FOR_N_DUST	{0} 魔素で分解	0=amount of dust e.g. Disenchant to gain {100} Arcane Dust
+ACCESSIBILITY_SCREEN_COLLECTION_MANAGER_CRAFTING_CRAFT_CARD_ERROR_NOT_ENOUGH_DUST	魔素が足りません	
+ACCESSIBILITY_SCREEN_COLLECTION_MANAGER_CRAFTING_CRAFT_CARD_ERROR_CARD_LIMIT_REACHED	このカードはこれ以上合成できません	
+ACCESSIBILITY_SCREEN_COLLECTION_MANAGER_CRAFTING_CRAFT_CARD_DONE	カードを合成しました	
+ACCESSIBILITY_SCREEN_COLLECTION_MANAGER_CRAFTING_DISENCHANT_DONE	分解しました	
+
+ACCESSIBILITY_SCREEN_COLLECTION_MANAGER_BATTLEGROUNDS_BROWSE_HERO_SKINS	ヒーロースキンを閲覧	
+ACCESSIBILITY_SCREEN_COLLECTION_MANAGER_BATTLEGROUNDS_BROWSE_GUIDE_SKINS	バーテンダーを閲覧	
+ACCESSIBILITY_SCREEN_COLLECTION_MANAGER_BATTLEGROUNDS_BROWSE_FINISHERS	ストライクを閲覧	
+ACCESSIBILITY_SCREEN_COLLECTION_MANAGER_BATTLEGROUNDS_HERO_SKIN_FILTER_MODE_OWNED	所有しているヒーロースキン:	Spoken when the battlegrounds collection is filtered to show only owned hero skins
+ACCESSIBILITY_SCREEN_COLLECTION_MANAGER_BATTLEGROUNDS_HERO_SKIN_FILTER_MODE_ALL	全てのヒーロースキン:	Spoken when the battlegrounds collection is filtered to show all hero skins
+
+ACCESSIBILITY_SCREEN_PACK_OPENING_OPEN_CARDS_HELP	矢印キーと {0} を使用してカードを開きます	0=Enter key
+ACCESSIBILITY_SCREEN_PACK_OPENING_MASS_PACK_OPENING_HELP	矢印キーと {0} を使用して、カードを1つずつ開きます。 {1} で、現在のページの全てのカードを開きます	0=enter key 1=space key
+ACCESSIBILITY_SCREEN_PACK_OPENING_CATCHUP_PACK_OPENING_HELP	矢印キーを使用して、新しいカードを閲覧します。 {0} で続行します	0=enter key
+ACCESSIBILITY_SCREEN_PACK_OPENING_NO_CARD_PACKS	カードパックを持っていません	
+
+ACCESSIBILITY_MASS_PACK_OPENING_QUANTITY_PROMPT	いくつのパックを開封しますか? {0} から {1} の数字を入力してください	0=minimum value 1=maximum value
+ACCESSIBILITY_MASS_PACK_OPENING_QUANTITY_PROMPT_ERROR	個数の指定が間違っています: 開封できるのは {0} から {1} つのパックです	0=minimum quantity 1=maximum quantity
+
+ACCESSIBILITY_MASS_PACK_OPENING_SUMMARY_LEGENDARY_COUNT	{0} 枚のレジェンドカード	0=number of cards
+ACCESSIBILITY_MASS_PACK_OPENING_SUMMARY_EPIC_COUNT	{0} 枚のエピックカード	0=number of cards
+ACCESSIBILITY_MASS_PACK_OPENING_SUMMARY_RARE_COUNT	{0} 枚のレアカード	0=number of cards
+ACCESSIBILITY_MASS_PACK_OPENING_SUMMARY_COMMON_COUNT	{0} 枚のコモンカード	0=number of cards
+ACCESSIBILITY_MASS_PACK_OPENING_SUMMARY_CLASS_COUNT	{0} {1}	0=number of cards 1=class name
+ACCESSIBILITY_MASS_PACK_OPENING_SUMMARY_HELP	矢印キーを使用して、 獲得したカードの要約を閲覧します。 確認したら {0} を押します	0=enter key
+
+ACCESSIBILITY_SCREEN_DECK_PICKER_TRAY_DISPLAY_LOANER_DECK	{0} までローン中	
+
+ACCESSIBILITY_SCREEN_HEARTHSTONE_PLAY_HEARTHSTONE	Hearthstone をプレイ	
+ACCESSIBILITY_SCREEN_HEARTHSTONE_RANKED_READ_RANK	現在のランクを確認	
+ACCESSIBILITY_SCREEN_HEARTHSTONE_RANKED_READ_RANK_CURRENT_STARS	{0} / {1} スター	0=current stars 1=star slots e.g. {1} out of {3} stars
+ACCESSIBILITY_SCREEN_HEARTHSTONE_RANKED_READ_RANK_CURRENT_STAR_BONUS	{0} スターボーナス	0=current star bonus e.g. {2} star bonus
+
+ACCESSIBILITY_SCREEN_BATTLEGROUNDS_SEE_PARTY	パーティーを見る	
+ACCESSIBILITY_SCREEN_BATTLEGROUNDS_READ_STATS	ステータスを確認	
+ACCESSIBILITY_SCREEN_BATTLEGROUNDS_OPTIONS_NARRATE_ATTACKS	戦闘フェイズで攻撃内容を読み上げ	
+ACCESSIBILITY_SCREEN_BATTLEGROUNDS_SWITCH_TO_DUOS	デュオに切り替え	
+ACCESSIBILITY_SCREEN_BATTLEGROUNDS_SWITCH_TO_SOLO	ソロに切り替え	
+
+ACCESSIBILITY_SCREEN_BATTLEGROUNDS_PARTY_MEMBER_WAITING	招待済み	
+ACCESSIBILITY_SCREEN_BATTLEGROUNDS_PARTY_MEMBER_READY	準備完了	
+ACCESSIBILITY_SCREEN_BATTLEGROUNDS_PARTY_MEMBER_LEADER	リーダー	
+ACCESSIBILITY_SCREEN_BATTLEGROUNDS_PARTY_MEMBER_NOT_READY	準備が整っていません	
+ACCESSIBILITY_SCREEN_BATTLEGROUNDS_PARTY_MEMBER_SPECTATE	プレイ中	
+
+ACCESSIBILITY_TOAST_QUEST_PROGRESS_TOAST_TITLE	クエスト進捗トースト	
+ACCESSIBILITY_TOAST_QUEST_PROGRESS_TOAST_PROGRESS	現在の進捗は {0} / {1}	0=current progress 1=total
+
+ACCESSIBILITY_TOAST_QUEST_TOAST_TITLE	クエストを完了しました	
+
+ACCESSIBILITY_TUTORIAL_LOADING_TUTORIAL	チュートリアルを読み込み中	
+ACCESSIBILITY_TUTORIAL_WELCOME_BACK	おかえりなさい	
+
+ACCESSIBILITY_TUTORIAL_NARRATOR_INTRO	6つのチュートリアルレベルをプレイする方法を説明します	
+ACCESSIBILITY_TUTORIAL_NARRATOR_HELP_KEYS	操作がわからなくなったら、 {0} を押してください。 チュートリアルが終わった後や、メニューを移動している間も、ヘルプが必要な時にはいつでも {0} を使えます	0=F1 key
+ACCESSIBILITY_TUTORIAL_NARRATOR_INTRO_END	それでは、早速試してみましょう	
+ACCESSIBILITY_TUTORIAL_FREE_STARTING_PACK	メイジのスターターカードパックから始めましょう。 {0} で開けてみてください	0=Enter key
+ACCESSIBILITY_TUTORIAL_NICE_WORK	よくできました	
+ACCESSIBILITY_TUTORIAL_NICE_JOB	その調子	
+ACCESSIBILITY_TUTORIAL_NICE_ONE	いいね	
+ACCESSIBILITY_TUTORIAL_GOOD_JOB	やったね	
+ACCESSIBILITY_TUTORIAL_YOU_GOT_IT	よくやった！	
+ACCESSIBILITY_TUTORIAL_REMEMBER_HOW_TO_DO_IT	やり方は覚えましたか？	
+ACCESSIBILITY_TUTORIAL_REMEMBER_HOW_TO_DO_THAT	やり方は大丈夫ですね？	
+ACCESSIBILITY_TUTORIAL_TRY_IT_OUT	試してみましょう！	
+ACCESSIBILITY_TUTORIAL_ALL_RIGHT	よし！	
+ACCESSIBILITY_TUTORIAL_LETS_LEARN_HOW	どうやるか学びましょう	
+ACCESSIBILITY_TUTORIAL_CAN_YOU_DO_IT	できますか？	
+ACCESSIBILITY_TUTORIAL_THINK_YOU_CAN_DO_IT	できそうですか？	
+ACCESSIBILITY_TUTORIAL_GOT_IT	やったね	
+ACCESSIBILITY_TUTORIAL_NO_ENDTURN_HP	まだです！ ヒーローパワーを使いましょう。 {0} を押して選択します	0=r key
+
+ACCESSIBILITY_TUTORIAL_HOGGER_START	最初の対戦相手は、ホガーという名を持つノールです。 自分は、力をもいつメイジ、ジーナ・プラウドムーアとしてプレイします	
+ACCESSIBILITY_TUTORIAL_HOGGER_FORCE_CARD_READ	最初に、上下の矢印キーでこのカードを読んでください	
+ACCESSIBILITY_TUTORIAL_HOGGER_SUMMON_MINION_FIRST	最初に引いたミニオンを召喚してみてください	
+ACCESSIBILITY_TUTORIAL_HOGGER_FORCE_LOOK_AT_OPPONENT_MINIONS_FIRST	まず、 {0} と矢印キーで相手のミニオンを確認してください	0=g key
+ACCESSIBILITY_TUTORIAL_HOGGER_2_0	ターンが始まるとき、必ず最初にカードを1枚引きます。今引いたカードを見てみましょう	
+ACCESSIBILITY_TUTORIAL_HOGGER_2_1	{0} を押して、自分の手札を確認しましょう	0=c key
+ACCESSIBILITY_TUTORIAL_HOGGER_2_2	OK。このカードは、『マーロックの襲撃兵』というミニオンです	
+ACCESSIBILITY_TUTORIAL_HOGGER_2_2B	ミニオンは、バトルフィールドに召喚でき、自分のヒーローのために戦ってくれる生物です	
+ACCESSIBILITY_TUTORIAL_HOGGER_2_2D	このミニオンは、召喚するために1マナを必要とします。 攻撃力は 2 で、体力は 1 です	
+ACCESSIBILITY_TUTORIAL_HOGGER_2_3	手始めに、このミニオンを召喚してみましょう	
+ACCESSIBILITY_TUTORIAL_HOGGER_2_4	{0} で召喚します	0=Enter key
+ACCESSIBILITY_TUTORIAL_HOGGER_2_5	{0} で決定するか、 {1} でキャンセルします	0=Enter key 1=Backspace key
+ACCESSIBILITY_TUTORIAL_HOGGER_2_6	ミニオンは、攻撃できるまでに1ターン待たなければいけませんので、このターンでできることはありません	
+ACCESSIBILITY_TUTORIAL_HOGGER_3_0	相手のミニオンが自分のヒーローを攻撃して、ダメージを受けました	
+ACCESSIBILITY_TUTORIAL_HOGGER_3_1	どれぐらいの体力が残っているか確認してみましょう	
+ACCESSIBILITY_TUTORIAL_HOGGER_3_2	上下の矢印キーで、自分のヒーローカードを読みます	
+ACCESSIBILITY_TUTORIAL_HOGGER_3_2_HELP	{0} と矢印キーで、自分のヒーローの残り体力を確認してみましょう	0=v key
+ACCESSIBILITY_TUTORIAL_HOGGER_3_3	自分のヒーローの体力がなくなると負けになります。 まだ28も残っているので、大丈夫ですけどね	
+ACCESSIBILITY_TUTORIAL_HOGGER_3_4	相手のヒーローも見てみましょう。 {0} を押してください	0=f key
+ACCESSIBILITY_TUTORIAL_HOGGER_3_5	どれぐらいの体力が残っているかわかりますか？	
+ACCESSIBILITY_TUTORIAL_HOGGER_3_5_HELP	上下の矢印キーで、相手のヒーローカードを読みます	
+ACCESSIBILITY_TUTORIAL_HOGGER_3_6	相手のヒーローの体力を削りきることができれば、勝ちになります	
+ACCESSIBILITY_TUTORIAL_HOGGER_3_7	続けていきましょう	
+ACCESSIBILITY_TUTORIAL_HOGGER_4_1	もう 1 体のミニオンを引きましたね。召喚できますか？	
+ACCESSIBILITY_TUTORIAL_HOGGER_4_1_HELP	{0} と {1} でミニオンを召喚します	0=c key 1=Enter key
+ACCESSIBILITY_TUTORIAL_HOGGER_4_2	すでにミニオンがバトルフィールドにいるとき、左右の矢印キーでミニオンの召喚場所を選べます	
+ACCESSIBILITY_TUTORIAL_HOGGER_4_4	自分のバトルフィールドのミニオンが 2 体になりました。今召喚したミニオンは、攻撃できるまでに1ターン待たなければいけません	
+ACCESSIBILITY_TUTORIAL_HOGGER_4_5	バトルフィールドを見る方法を学んでいきましょう	
+ACCESSIBILITY_TUTORIAL_HOGGER_4_6	左右の矢印キーで自分のミニオンを確認します	
+ACCESSIBILITY_TUTORIAL_HOGGER_4_6_HELP	{0} と矢印キーで、自分の召喚したミニオンを確認します	0=b key
+ACCESSIBILITY_TUTORIAL_HOGGER_4_8	相手のミニオンも確認してみましょう。 {0} を押してください	0=g key
+ACCESSIBILITY_TUTORIAL_HOGGER_4_9	このミニオンはどうですか？	
+ACCESSIBILITY_TUTORIAL_HOGGER_4_9_HELP	上下の矢印キーで、相手のミニオンの情報を読みます	
+ACCESSIBILITY_TUTORIAL_HOGGER_4_10	このミニオンを攻撃してみましょう	
+ACCESSIBILITY_TUTORIAL_HOGGER_4_11	最後に召喚した『マーロックの襲撃兵』を選びましょう	
+ACCESSIBILITY_TUTORIAL_HOGGER_4_11_HELP	{0} で自分のミニオンに移動して、 {1} で攻撃を指示します	0=b key 1=Enter key
+ACCESSIBILITY_TUTORIAL_HOGGER_4_12	{0} を押すと、このミニオンで攻撃します	0=Enter key
+ACCESSIBILITY_TUTORIAL_HOGGER_4_13	相手のミニオンを攻撃できますか？	
+ACCESSIBILITY_TUTORIAL_HOGGER_4_13_HELP	{0} と {1} で相手のミニオンを攻撃します	0=g key 1=Enter key
+ACCESSIBILITY_TUTORIAL_HOGGER_4_16	両方のミニオンは、攻撃力が 2 、体力が 1 だったので、お互いに破壊されました	
+ACCESSIBILITY_TUTORIAL_HOGGER_4_17	自分のもう 1 体のミニオンは、まだ召喚酔いを起こしているので、このターンでできることはもうありません。どうやってターンを終了するか覚えていますか？	
+ACCESSIBILITY_TUTORIAL_HOGGER_6_1	もう 1 体のミニオンを引きましたね	
+ACCESSIBILITY_TUTORIAL_HOGGER_6_2	今とれる選択肢は2つあります	
+ACCESSIBILITY_TUTORIAL_HOGGER_6_3	今引いたミニオンを召喚するか、フィールドにいるミニオンで攻撃するかです	
+ACCESSIBILITY_TUTORIAL_HOGGER_6_4	一つのやり方は、 {0} で手札を選ぶか、 {1} で自分の召喚したミニオンを選ぶことです	0=c key 1=b key
+ACCESSIBILITY_TUTORIAL_HOGGER_6_5	でも、もっと簡単な方法があります。	
+ACCESSIBILITY_TUTORIAL_HOGGER_6_6	{0} を押してみてください	0=Tab key
+ACCESSIBILITY_TUTORIAL_HOGGER_6_7	最初の選択肢、先ほど引いたミニオンに移動しました。このミニオンを召喚できます	
+ACCESSIBILITY_TUTORIAL_HOGGER_6_8	もう一度 {0} を押してみましょう	0=Tab key
+ACCESSIBILITY_TUTORIAL_HOGGER_6_9	次の選択肢、前のターンで召喚したミニオンが選ばれました。このミニオンで攻撃できます	
+ACCESSIBILITY_TUTORIAL_HOGGER_6_10	{0} を使って、今打てる手をいつでも選ぶことができます。このコマンドを覚えておきましょう！	0=key
+ACCESSIBILITY_TUTORIAL_HOGGER_6_12	それでは、今引いたミニオンを召喚しましょう	
+ACCESSIBILITY_TUTORIAL_HOGGER_6_12_HELP	{0} または {1} を押して、 そのあと {2} でミニオンを召喚しましょう	0=Tab key 1=c key 2=Enter key
+ACCESSIBILITY_TUTORIAL_HOGGER_6_13	自分のほかのミニオンでも攻撃してみましょう	
+ACCESSIBILITY_TUTORIAL_HOGGER_6_13_HELP	{0} または {1} で自分のミニオンを見つけて、 {2} で攻撃を指示します	0=Tab key 1=b key 2=Enter key
+ACCESSIBILITY_TUTORIAL_HOGGER_6_14	またいくつかの選択肢が出てきました。 相手のミニオンのどれかを攻撃するか、相手のヒーロー自身を攻撃するかです	
+ACCESSIBILITY_TUTORIAL_HOGGER_6_15	{0} を使って選択可能な対象を移動するか、 {1} や {2} を使って直接大賞を選びます	0=Tab key 1=g key 2=f key
+ACCESSIBILITY_TUTORIAL_HOGGER_6_16	攻撃する対象を選びましょう	
+ACCESSIBILITY_TUTORIAL_HOGGER_6_16_HELP	{0} と {1} で攻撃を指示します	0=Tab key 1=Enter key
+ACCESSIBILITY_TUTORIAL_HOGGER_6_21	ターンを終了して大丈夫です！	
+ACCESSIBILITY_TUTORIAL_HOGGER_8_1	この先は、自分でプレイしてみましょう。なにか困ったことがあったら教えてください！	
+
+ACCESSIBILITY_TUTORIAL_MILLHOUSE_SEE_MANA_HELP	{0} で、どれぐらいのマナが残っているかをいつでも確認できます	0=a key
+
+ACCESSIBILITY_TUTORIAL_CHO_1	この『ヴードゥーの呪術医』が、相手のヒーローを回復させました	
+ACCESSIBILITY_TUTORIAL06_HELP_02	ミニオン同士が戦うとき、お互いが体力を消耗します	
+
+ACCESSIBILITY_TUTORIAL_MUKLA_START	このゲームから、今までには出てこなかったアビリティを持つカードが登場します	
+ACCESSIBILITY_TUTORIAL_MUKLA_START_B	カードを読んだとき、『突撃』や『挑発』のような初めてのアビリティを見つけたら、 {0} を押して詳細を確認できます	0=i key
+ACCESSIBILITY_TUTORIAL_MUKLA_START_C	準備ができたら、 {0} を押してください	0=Enter key
+ACCESSIBILITY_TUTORIAL_MUKLA_TAUNT_HELP	今相手が召喚したゴリラには、『挑発』というアビリティがあります。	
+ACCESSIBILITY_TUTORIAL_MUKLA_TAUNT_HELP_B	『挑発』のアビリティを持つミニオンは、ほかの対象を攻撃する前に破壊しなければいけません	
+ACCESSIBILITY_TUTORIAL_MUKLA_TAUNT_HELP_C	自分のヒーローを守る盾になるので、『挑発』はとても重要なアビリティです。	
+
+ACCESSIBILITY_TUTORIAL_HEMET_HERO_POWER_HELP	これからは、自分と相手のヒーローは、通常通りヒーローパワーを使えます	
+ACCESSIBILITY_TUTORIAL_HEMET_HERO_POWER_HELP_B	それぞれのヒーローには固有のヒーローパワーがあって、 1 ターンに 1 度だけ使うことができます	
+ACCESSIBILITY_TUTORIAL_HEMET_HERO_POWER_HELP_C	いつでも {0} で自分のヒーローパワー、 {1} で相手のヒーローパワーを選べます	0=hero power key 1=opponent hero power key
+
+ACCESSIBILITY_TUTORIAL05_HELP_03	この戦いは全くもってフェアではありません。文句はダメダメゲームデザイナーにお願いします	
+ACCESSIBILITY_TUTORIAL05_HELP_04	自分の『挑発』アビリティのミニオンは、攻撃から守ってくれます！	
+ACCESSIBILITY_TUTORIAL_ILLIDAN_WEAPON_EQUIPPED_HELP	相手は武器を装備したようです	
+ACCESSIBILITY_TUTORIAL_ILLIDAN_WEAPON_EQUIPPED_HELP_B	武器は、ヒーローに装備できる特別なカードです	
+ACCESSIBILITY_TUTORIAL_ILLIDAN_WEAPON_EQUIPPED_HELP_C	武器には、攻撃力と耐久力があります	
+ACCESSIBILITY_TUTORIAL_ILLIDAN_WEAPON_EQUIPPED_HELP_D	武器を装備すると、そのターン、ヒーロー自身がほかのキャラクターを攻撃できるようになります	
+ACCESSIBILITY_TUTORIAL_ILLIDAN_WEAPON_EQUIPPED_HELP_E	相手は、『アズィノスのウォーグレイヴ』を装備しました。 攻撃力は 2 で、耐久力は 2 です	
+ACCESSIBILITY_TUTORIAL_ILLIDAN_WEAPON_EQUIPPED_HELP_F	つまり、相手のターンでは、彼自身が 2 の攻撃力を持っていて、キャラクターに攻撃することが可能です	
+ACCESSIBILITY_TUTORIAL_ILLIDAN_WEAPON_EQUIPPED_HELP_G	メイジはあまり武器を使うことがありませんが、ほかのクラスを解放すれば、いくつか試せるようになるでしょう	
+ACCESSIBILITY_TUTORIAL_ILLIDAN_WEAPON_EQUIPPED_HELP_H	いつでも {0} で自分の武器、 {1} で相手の武器を見られます	0=weapon key 1=opponent weapon key
+ACCESSIBILITY_TUTORIAL_ILLIDAN_WEAPON_DURABILITY_HELP	今の音がわかりましたか？ 武器の耐久力は、ヒーローが攻撃するたびに減っていきます	
+ACCESSIBILITY_TUTORIAL_ILLIDAN_WEAPON_DURABILITY_HELP_B	武器の耐久力が 0 になったら、その武器は破壊されて、ヒーローが攻撃することはできなくなります	
+
+ACCESSIBILITY_IN_GAME_TUTORIAL_MULLIGAN_FIRST_TIME	全ての通常ゲームは、マリガンフェイズから始まります	
+ACCESSIBILITY_IN_GAME_TUTORIAL_MULLIGAN_FIRST_TIME_B	このフェイズで、お互いのプレイヤーは、最初の手札をデッキ内のランダムな別のカードに入れ替えることができます	
+ACCESSIBILITY_IN_GAME_TUTORIAL_MULLIGAN_FIRST_TIME_C	矢印キー または {0} を使用して最初の手札を確認します	0=Tab key
+ACCESSIBILITY_IN_GAME_TUTORIAL_MULLIGAN_FIRST_TIME_D	気に入らないカードがあれば、 {0} を押してそのカードに交換マークを付けます	0=Spacebar key
+ACCESSIBILITY_IN_GAME_TUTORIAL_MULLIGAN_FIRST_TIME_E	交換したいカードにマークを付け終わったら、 {0} を押して新しいカードを引き直し、ゲームを開始します	0=Enter key
+
+ACCESSIBILITY_SCREEN_COLLECTION_MANAGER_ETC_TUTORIAL	サイドボードを編集するには、デッキ編集モードに切り替え、このカードにフォーカスしてから、スペースキーを押します。	
+
+ACCESSIBILITY_BATTLEGROUNDS_TUTORIAL_DRAGBUY_TUTORIAL_OVERRIDE	{0} と {1} を使用してミニオンを買います。	0=g key 1=Enter key
+ACCESSIBILITY_BATTLEGROUNDS_TUTORIAL_DRAGBUY_BODY_TUTORIAL_OVERRIDE	{0} と {1} を使用して、 3 ゴールドでミニオンを買います。 相手を倒すために、ミニオン軍団を組織しましょう！	0=g key 1=Enter key
+ACCESSIBILITY_BATTLEGROUNDS_TUTORIAL_DRAGSELL_TUTORIAL_OVERRIDE	{0} と {1} を使用してミニオンを売ります	0=b key 1=Enter key
+ACCESSIBILITY_BATTLEGROUNDS_TUTORIAL_DRAGSELL_BODY_TUTORIAL_OVERRIDE	{0} と {1} を使用して、バーテンダーにミニオンを売ります。 ミニオンを売るとスペースが解放され、 1 ゴールドを得ます！	0=b key 1=Enter key
+ACCESSIBILITY_BATTLEGROUNDS_TUTORIAL_MINION_MOVE_TUTORIAL_OVERRIDE	{0} と {1} を使用してミニオンを並べ替えます	0=b key 1=Space key
+ACCESSIBILITY_BATTLEGROUNDS_TUTORIAL_MINION_UPGRADE_TAVERN_TUTORIAL_OVERRIDE	{0} と {1} を使用して、酒場をアップグレードします	0=u key 1=Enter key
+ACCESSIBILITY_BATTLEGROUNDS_TUTORIAL_REFRESH_TUTORIAL_OVERRIDE	{0} と {1} を使用して酒場をリフレッシュして、新しいrecruitを確認します	0=r key 1=Enter key
+ACCESSIBILITY_BATTLEGROUNDS_TUTORIAL_FREEZE_TUTORIAL_OVERRIDE	{0} と {1} を使用してミニオンを凍結させて、次のターンで再び見えるようにします	0=f key 1=Enter key
+ACCESSIBILITY_BATTLEGROUNDS_TUTORIAL_READ_TIME_REMAINING	{0} を使用して、プレイに残された時間を確認します！	e key
+ACCESSIBILITY_BATTLEGROUNDS_TUTORIAL_SUMMON_MINION_HELP	{0} と {1} を使用してミニオンを召喚します。	0=c key 1=Enter key
+
+ACCESSIBILITY_INPUT_KEY_OVERRIDE_Return	エンター	Optional. Overrides the Return key to be read as Enter by TTS
+
+ACCESSIBILITY_ARENA_DRAFT_SWITCH_HELP	{0} を押して、現在のデッキとカード追加のビューを切り替えます。	
+ACCESSIBILITY_ARENA_WINS_LOSSES	勝利: {0}, 敗北: {1}	0 is wins, 1 is losses
+ACCESSIBILITY_MODES_ARENA	闘技場	For use in the modes menu
+ACCESSIBILITY_ARENA_RATING	レーティング: {0}	0 is arena rating pulled from datamodel
+ACCESSIBILITY_ARENA_TICKETS_COUNT	チケットは {0} 枚。	0 is number of tickets.
+ACCESSIBILITY_ARENA_BEGIN_NEW_NORMAL_RUN	通常の闘技場を新しく始める。	Button to start a new standard arena run.
+ACCESSIBILITY_ARENA_BEGIN_NEW_UNDERGROUND_RUN	地下闘技場を新しく始める。	Button to start a new underground arena run.
+ACCESSIBILITY_ARENA_RETIRE_BUTTON	リタイア。	Retire button.
+ACCESSIBILITY_ARENA_HELP_DRAFTING_HERO	ヒーローを選択したら、同じヒーローで {0} を押して確定します。確定前に変更したい場合は、別のヒーローを選択するか、{1} を押してキャンセルします。	Help for hero drafting.
+ACCESSIBILITY_ARENA_HERO_SELECTED_PROMPT	このヒーローで続けるには {0} を、別のヒーローを選ぶには {1} を押します。	0 is confirm 1 is back.
+ACCESSIBILITY_ARENA_HELP_DRAFTING_HERO_POWER	ヒーローパワーを選択したら、同じヒーローで {0} を押して確定します。確定前に変更したい場合は、別のヒーローパワーを選択するか、{1} を押します。これが実際の対戦で使うヒーローパワーです。ヒーローの選択は、選べるカードにのみ影響します。	Help for hero power drafting.
+ACCESSIBILITY_ARENA_HERO_POWER_SELECTED_PROMPT	このヒーローパワーで続けるには {0} を、別のものを選ぶには {1} を押します。	0 is confirm 1 is back.
+ACCESSIBILITY_ARENA_MENU_TITLE_WELCOME	闘技場へようこそ！	No run title for arena.
+ACCESSIBILITY_ARENA_MENU_TITLE_WELCOME_BACK	闘技場へおかえりなさい！	Run in progress title for arena.
+ACCESSIBILITY_ARENA_MENU_TITLE_RUN_COMPLETE	闘技場終了！	Run is over menu.
+ACCESSIBILITY_ARENA_CLAIM_REWARDS	報酬 {0} 件を受け取る！	Claim arena run rewards, 0 is number of packages.
+ACCESSIBILITY_ARENA_CHANGE_TO_NORMAL_MODE	通常の闘技場に切り替える。	Switch to normal mode button.
+ACCESSIBILITY_ARENA_CHANGE_TO_UNDERGROUND_MODE	地下闘技場に切り替える。	Switch to underground mode button.
+ACCESSIBILITY_ARENA_DRAFT_PACKAGE_HELP	左右の矢印キーでメニューを移動し、上下の矢印キーで選択肢を読みます。これは、選ぶとすべてのカードが手に入るパッケージです。{0} を押してこのパッケージを選ぶか、{1} を押して戻り、別のものを選びます。	Package selection help in arena, 0 is confirm and 1 is back.
+ACCESSIBILITY_ARENA_EMPTY_DECK	まだカードを選んでいません。	No deck to view.
+
+ACCESSIBILITY_ARENA_VIEW_DECK_BUTTON	デッキを見る。	View deck button in arena menu.
+ACCESSIBILITY_ARENA_REDRAFT_ALREADY_DRAGGING_FROM_SLOT	スロットからデッキへカードを移動中です。カードで {0} を押して入れ替えを確定するか、{1} を押して中止します。	0 is confirm 1 is back
+ACCESSIBILITY_ARENA_REDRAFT_ALREADY_DRAGGING_FROM_DECK	デッキからスロットへカードを移動中です。カードで {0} を押して入れ替えを確定するか、{1} を押して中止します。	0 is confirm 1 is back
+ACCESSIBILITY_ARENA_REDRAFT_EMPTY_SLOT	スロット {0} は空です。	0 is slot number
+ACCESSIBILITY_ARENA_REDRAFT_SLOT_EMPTY_ERROR	そのスロットは空です。デッキで選択中のカードと入れ替えるには、カードのあるスロットを選んでください。	Trying to drag card to empty slot error
+ACCESSIBILITY_ARENA_REDRAFT_PROMPT_SWAP_SLOT	デッキで選択中のカードと入れ替えたいカードで {0} を押してください。	0 is confirm
+ACCESSIBILITY_ARENA_REDRAFT_PROMPT_SWAP_DECK	スロットで選択中のカードと入れ替えたいカードで {0} を押してください。	0 is confirm
+ACCESSIBILITY_ARENA_REDRAFT_DRAG_CANCELLED	入れ替えをキャンセルしました。	Cancel redraft card swap
+ACCESSIBILITY_ARENA_EXIT_EDIT_DECK_CONFIRM	再ドラフトを確定しようとしています。続けるには {0} か {1} を、キャンセルするにはその他のキーを押してください。	0 is confirm 1 is e.
+ACCESSIBILITY_ARENA_REDRAFT_DECK_HELP	カードで {0} を押すと、空いている再ドラフトのスロットに移します。カードで {1} を押すと、選択して再ドラフトのスロットに移動します。カードのあるスロットで {2} を押すと、2枚を入れ替えます。{3} を押すと、進行中の入れ替えをキャンセルします。	0 is confirm, 1 is space, 2 is confirm, 3 is back
+ACCESSIBILITY_ARENA_REDRAFT_SLOT_HELP	カードのあるスロットで {0} を押すと、作成中のデッキに移します。カードのあるスロットで {1} を押すと、選択してデッキに移動します。デッキのカードで {2} を押すと、2枚を入れ替えます。{3} を押すと、進行中の入れ替えをキャンセルします。	0 is confirm, 1 is space, 2 is confirm, 3 is back
+ACCESSIBILITY_ARENA_REDRAFT_GENERAL_HELP	{0} を押すと、作成中のデッキの枚数を読みます。{1} を押すと、ドラフトの終了を確認します。	General help for all redraft views.
+ACCESSIBILITY_ARENA_REDRAFT_DECK_COUNT	作成中のデッキのカードは {0} 枚です。	0 is number of cards in deck
+
+ACCESSIBILITY_ACHIEVEMENT_CATEGORY_TITLE	カテゴリを選んでください:	
+ACCESSIBILITY_ACHIEVEMENT_CATEGORY_RECENT	最近完了:	
+ACCESSIBILITY_ACHIEVEMENT_CATEGORY_ITEM	{0}: {2} 中 {1} 合計実績ポイント ({3}), {5} 個中 {4} 個の実績を達成	should be self explanatory, {0} is the category or subcategory name.
+ACCESSIBILITY_ACHIEVEMENT_CLAIMABLE	交換可能:	
+ACCESSIBILITY_ACHIEVEMENT_VIEW_TIER	ティア: {0} / {1}	0 is current tier, 1 is highest tier
+ACCESSIBILITY_ACHIEVEMENT_VIEW_PROGRESS	進捗: {1} 中 {0}	0 is current, 1 is how much is needed
+ACCESSIBILITY_ACHIEVEMENT_VIEW_CLAIM	実績を交換	
+ACCESSIBILITY_ACHIEVEMENT_VIEW_EARN	{0} 実績ポイントを獲得	0 is number of points
+ACCESSIBILITY_ACHIEVEMENT_COULD_NOT_CLAIM	実績を交換できませんでした。	
+ACCESSIBILITY_ACHIEVEMENT_LIST_HELP	左右の矢印キーで実績の一覧を、上下の矢印キーで選択中の実績の情報を確認します。{0} を押すと受け取り可能な実績を受け取ります。{1} を押すと前のメニューに戻ります。{2} を押すと、すべての実績と未達成の実績を切り替えます。	
+ACCESSIBILITY_ACHIEVEMENT_SHOWING_INCOMPLETE	未達成の実績 {1} 件中 {0} 件	
+ACCESSIBILITY_CHOOSE_DECK_COLLECTION_AVAILABLE	C を押してコレクションを閲覧できます	Available in some choose deck menus
+ACCESSIBILITY_JOURNAL_EVENT_REWARD_TRACK_PREVIEW	レベル {0}: {1} 経験値が必要	0 is the level number
+ACCESSIBILITY_JOURNAL_EVENT_REWARD_TRACK_DESC	, 報酬: {0}	0 is text description of rewards. This is appended to the previous item.
+
+ACCESSIBILITY_TAVERN_GUIDE_QUEST_COMPLETED	完了	
+ACCESSIBILITY_TAVERN_GUIDE_QUEST_UNLOCK_REQUIREMENT	{0} が必要	0=unlock requirement e.g. Requires Apprentice Level 9.
+ACCESSIBILITY_TAVERN_GUIDE_QUEST_SET_LABEL	{0}: {1}	0= quest set name 1=quest set description
+ACCESSIBILITY_TAVERN_GUIDE_QUEST_RECOMMENDED_CLASSES	お勧めのクラス: {0}	0=classes
+ACCESSIBILITY_TAVERN_GUIDE_NEW	新規！	Spoken when the tavern guide has a new quest or reward
+ACCESSIBILITY_TAVERN_GUIDE_CLAIM_REWARD	報酬を獲得！	Spoken when a tavern guide quest set has been completed and a reward can be claimed
+
+ACCESSIBILITY_APPRENTICE_REWARD_REMINDER	報酬を獲得しました！ 「日誌」画面から交換できます	
+
+ACCESSIBILITY_DUELS_CHOOSE_HERO_POWER_HELP	矢印キーを使用してヒーローパワーを閲覧し、 {0} を押して選択します。	{0} enter key
+ACCESSIBILITY_DUELS_CHOOSE_STARTER_TREASURE_HELP	矢印キーを使用してスタータートレジャーを確認し、 {0} を押して選択します。	{0} enter key
+ACCESSIBILITY_DUELS_CHOOSE_TREASURE_REWARD_HELP	矢印キーを利用してトレジャーを確認し、 {0} を押して1つを選択します。 {1} で自分のデッキを確認します。	{0} is enter, {1} is D key
+ACCESSIBILITY_DUELS_CHOOSE_LOOT_HELP	{0} と {1} を使用して戦利品クレート間を移動して, 矢印キーを使用してクレートの中身を読みます。 {2} を押してでクレートを選択します。 {3} で自分のデッキを確認します。	{0} Tab {1} Shift+Tab {2} Enter {3} D key
+
+ACCESSIBILITY_GAMEPLAY_TRY_AGAIN	やり直してください	
+
+ACCESSIBILITY_NEW_TUTORIAL_NARRATOR_INTRO	3つのチュートリアル・レベルを通して、プレイ方法を説明します	
+
+ACCESSIBILITY_NEW_TUTORIAL_REXXAR_START	最初の対戦相手は、レクサーというハンターです。貴方は、力を持つメイジ、ジェイナ・プラウドムーアとしてプレイします	
+ACCESSIBILITY_NEW_TUTORIAL_REXXAR_2_2	Ok。さて...このカードは、「マナ・ワーム」というミニオンカードです	
+ACCESSIBILITY_NEW_TUTORIAL_REXXAR_2_2D	このカードは、攻撃力が1で、体力が1です	
+ACCESSIBILITY_NEW_TUTORIAL_REXXAR_3_0	相手がミニオンを召喚してきました！	
+ACCESSIBILITY_NEW_TUTORIAL_REXXAR_3_2	{0} で、相手のミニオンを確認します	0=g
+ACCESSIBILITY_NEW_TUTORIAL_REXXAR_3_4	今度は、自分のミニオンも確認してみましょう。 {0} を使います	0=b
+ACCESSIBILITY_NEW_TUTORIAL_REXXAR_3_5	複数のミニオンが場に出ているときは、左右の矢印キーでミニオンの間を移動できます	
+ACCESSIBILITY_NEW_TUTORIAL_REXXAR_4_0	新しいカードを引きましたね！どんなカードか確認できるでしょうか？	
+ACCESSIBILITY_NEW_TUTORIAL_REXXAR_4_1	このスペルは、「ハファー」を除去するのにぴったりのカードです! {0} でカードをプレイします	0=Enter key
+ACCESSIBILITY_NEW_TUTORIAL_REXXAR_4_2	敵のミニオンを選んで、 {0} で標的を決定します	0=Enter key
+ACCESSIBILITY_NEW_TUTORIAL_REXXAR_4_2_HELP	{0} で敵のミニオンを選んで、 {1} で標的を決定します	0=G 1=Enter key
+ACCESSIBILITY_NEW_TUTORIAL_REXXAR_4_3	さて、自分の体力を確認する方法を学んでいきましょう	
+ACCESSIBILITY_NEW_TUTORIAL_REXXAR_4_5	体力がなくなると、貴方の敗北になります	
+ACCESSIBILITY_NEW_TUTORIAL_REXXAR_4_9	貴方の「マナ・ワーム」 は、このターンで攻撃することができます。 選択してから、 {0} を押してください	0=Enter key
+ACCESSIBILITY_NEW_TUTORIAL_REXXAR_4_10	相手のヒーローを攻撃できるでしょうか？	
+ACCESSIBILITY_NEW_TUTORIAL_REXXAR_4_10_HELP	{0} を押してから {1} で相手のヒーローを攻撃します	0=F 1=Enter
+ACCESSIBILITY_NEW_TUTORIAL_REXXAR_4_11	ターンを終了する方法は？	
+ACCESSIBILITY_NEW_TUTORIAL_REXXAR_6_3	先ほど引いたミニオンを召喚することも、すでにフィールドにいるミニオンで攻撃することもできます	
+ACCESSIBILITY_NEW_TUTORIAL_REXXAR_6_9	2番目の選択肢である、フィールドのミニオンでの攻撃を選択しています	
+ACCESSIBILITY_NEW_TUTORIAL_REXXAR_7_0	「突撃」効果を持っているミニオンは、場に出したターンから攻撃できます！	
+
+ACCESSIBILITY_NEW_TUTORIAL_GARROSH_TAUNT_HELP	相手が今召喚した「ブラッドフーフの勇士」には、「挑発」という効果があります	
+
+ACCESSIBILITY_NEW_TUTORIAL_LICH_KING_WEAPON_EQUIPPED_HELP_E	相手は「フロストモーン」という武器を装備しました。これは、攻撃力が 3 で、耐久力が 5 あります	
+ACCESSIBILITY_NEW_TUTORIAL_LICH_KING_WEAPON_EQUIPPED_HELP_F	これにより、相手のヒーローは、ターン中に 3 の攻撃力を持ち、攻撃を行うことができます	
+
+ACCESSIBILITY_NEW_TUTORIAL_DEFEATED_REXXAR	レクサーに勝利しました	
+ACCESSIBILITY_NEW_TUTORIAL_DEFEATED_GARROSH	ガロッシュ・ヘルスクリームに勝利しました	
+ACCESSIBILITY_NEW_TUTORIAL_DEFEATED_LICH_KING	リッチキングに勝利しました！	
+ACCESSIBILITY_NEW_TUTORIAL_NEXT_REXXAR	次の対戦相手は、レクサーです	
+ACCESSIBILITY_NEW_TUTORIAL_NEXT_GARROSH	次の対戦相手は、ガロッシュ・ヘルスクリームです	
+ACCESSIBILITY_NEW_TUTORIAL_NEXT_LICH_KING	最後の対戦相手は、リッチキングです	
+
+ACCESSIBILITY_REWRITE_LOADED	Hearthstone Maccess {0} を読み込みました	
+ACCESSIBILITY_REWRITE_NEW_NAME	MODの名前が変わりました: Hearthstone Maccess	
+ACCESSIBILITY_REWRITE_UNSUPPORTED	Hearthstone Maccessはまだこの画面を読めません ({0})	
+ACCESSIBILITY_REWRITE_MATCH_UNAVAILABLE	このバージョンのゲームでは対戦の読み上げを利用できません。不足: {0}	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_MARKED	{0}、マーク付き	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_LIMIT_REMOVED	ダメージ上限が解除されました	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_DAMAGE_LIMIT	ダメージ上限 {0}	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_PLAYER_FIRST	{0} が先に戦います	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_FIRST_IN_TEAM	あなたが先に戦います	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_HELP_LEADERBOARD	左右の矢印キーで順位表を、上下の矢印キーで詳細を確認します。{0} を押すと閉じます	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_PARTNER_FIGHTS	{0} が戦闘中、ミニオン {1} 体	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_YOU_FIGHT	あなたが戦闘中、ミニオン {0} 体	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_KNOCKED_OUT	{0} チームが脱落。残り {1} チーム	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_TEAMMATE_CHRONUM	チームメイトのクロナムは {0}	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_TEAMMATE_GOLD_OF	チームメイトのゴールドは {1} 中 {0}	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_TEAMMATE_GOLD	チームメイトのゴールドは {0}	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_CANT_SWITCH_BOARDS	今は盤面を切り替えられません	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_OPPONENT_NO_TRINKETS	相手は装飾品を持っていません。	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_DEITY	神: {0}	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_OPPONENT_NO_QUEST_REWARD	相手はクエスト報酬を持っていません。	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_MARKED_NOT_SOLD	{0} はマーク付きのため売却できません。{1} を押すとマークを外します。	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_NOW_UNMARKED	マークを外しました	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_NOW_MARKED	マークしました	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_DUOS_PASSED_CARD	チームメイトに {0} を渡しました。	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_EMOTE	{0}: {1}	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_TRIPLE_CREATED	トリプル達成	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_QUEST_FINISHED	クエスト達成	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_BUDDY_RECEIVED	ヒーロー・バディを獲得	
+ACCESSIBILITY_REWRITE_DUOS_REFRESH_COST	チームメイトは {0} ゴールドでリフレッシュできます	
+ACCESSIBILITY_REWRITE_DUOS_TAVERN_FROZEN	チームメイトの酒場は凍結中です	
+ACCESSIBILITY_REWRITE_DUOS_TAVERN_THAWED	チームメイトの酒場は凍結していません	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_CANT_UPGRADE_TAVERN	あなたの酒場はアップグレードできません	
+ACCESSIBILITY_REWRITE_DUOS_UPGRADE_UNAVAILABLE	チームメイトは酒場をアップグレードできません	
+ACCESSIBILITY_REWRITE_DUOS_UPGRADE_COST	チームメイトは {0} ゴールドでアップグレードできます	
+ACCESSIBILITY_REWRITE_DUOS_DARK_GIFT_COST	チームメイトは {0} ゴールドで闇の贈り物を購入できます	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_MOVE_COUNT	{1} 中 {0}	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_UNLOCK_COST	{0} トークンでこのヒーローをアンロックしますか？	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_PARTNER_SELECTED	チームメイトが {0} を選択しました	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_PARTNER_CONFIRMING	チームメイトが {0} を確定しようとしています	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_HELP_TEAMMATES_TIMEWARP	チームメイトは時間のゆがみの中にいます。{0} と矢印キーで購入できるものを確認します。{1} を押すとチームメイトのクロナムを読みます	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_HELP_TEAMMATES_BOARD	チームメイトの盤面です。{0} で手札、{1} でミニオン、{2} で酒場、{3} でゴールドを確認します	
+ACCESSIBILITY_REWRITE_DUOS_HELP_TAVERN	{0} でアップグレードの価格、{1} でリフレッシュの価格、{2} で凍結の状態、{3} で闇の贈り物の価格を確認します	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_HELP_BACK_TO_YOUR_BOARD	{0} を押して自分の盤面に戻ります	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_HELP_QUEST_KEYS	{0} で自分の、{1} で相手のクエスト報酬を確認します。ヒーローパワーの位置にある報酬は {2} や {3} でも確認できます。	
+ACCESSIBILITY_REWRITE_GUIDE_OPEN	{0} を押すと、このゲームのミニオンと酒場の呪文のガイドを開きます	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_TURN_HELP	{0} を押してターン数または戦闘数を確認します	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_HELP_THEIR_BUDDY	{0} を押して相手のバディを確認します	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_HELP_OPPONENT_HERO_POWER	{0} を押して次の相手のヒーローパワーを確認します	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_HELP_OPPONENT_TRINKETS	{0} を押して次の相手の装飾品を確認します	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_HELP_TYPE_FILTER	{0} を押して、ボブの酒場に表示するミニオンの種族を選びます。この一覧では、スペースで種族を選択または解除し、Enterで適用し、Backspaceで変更せずに戻ります。デュオでは、自分とチームメイトがそれぞれ自分の酒場のフィルターを持ちます。一覧ではTabとShift+Tabで切り替えます。	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_HELP_PAUSE_FILTER	{0} を押すと種族フィルターを一時的にオフにし、もう一度押すとオンに戻します。	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_HELP_ACTIVATE	自分のミニオンで {0} か {1} を押すと、その能力を発動します。	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_HELP_MARK	自分のミニオンで {0} を押すとマークし、もう一度押すと外します。マーク付きのミニオンは売却できません。	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_OPPONENT_NO_BUDDY	相手はバディを持っていません。	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_FILTER_NOTHING_MATCHES	ボブの酒場にフィルターに合うものはありません	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_FILTER_CHECKED	チェック	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_FILTER_NOT_CHECKED	チェックなし	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_FILTER_YOURS	自分のフィルター	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_FILTER_TEAMMATES	チームメイトのフィルター	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_FILTER_TITLE	ボブの酒場に表示	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_FILTER_TITLE_DUOS	{0}。ボブの酒場に表示	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_FILTER_SHOW_EVERYTHING	すべて表示	
+ACCESSIBILITY_REWRITE_GLOBAL_DONE	完了	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_FILTER_UNCHANGED	種族フィルターは変更されていません。	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_FILTERS_UNCHANGED	種族フィルターは変更されていません。	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_FILTER_NONE_SET	種族フィルターは未設定です。{0} で種族を選びます。	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_FILTER_OFF	種族フィルターはオフです。ボブの酒場はすべて表示します。	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_FILTERS_OFF	種族フィルターはオフです。ボブの酒場はすべて表示します。	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_FILTER_ON	種族フィルターはオンです。非表示: {0}。	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_FILTER_HIDDEN_AMALGAMS	アマルガム	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_FILTER_HIDDEN_NEUTRAL	中立ミニオン	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_FILTER_HIDDEN_SPELLS	酒場の呪文	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_FILTER_AMALGAMS	アマルガム、{0}	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_FILTER_NEUTRAL	中立ミニオン、{0}	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_FILTER_SPELLS	酒場の呪文、{0}	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_FILTER_PART_OFF	{0}: オフ。	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_FILTER_PART_ON	{0}: {1} を非表示。	
+ACCESSIBILITY_REWRITE_BG_LOBBY_READY_COUNT	{1} 人中 {0} 人が準備完了	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_RATING_SOLOS	ソロ	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_RATING_DUOS	デュオ	
+ACCESSIBILITY_REWRITE_BG_RULE_BUY	酒場のミニオンで {0} を押します。3ゴールドかかります	
+ACCESSIBILITY_REWRITE_BG_RULE_SELL	味方のミニオンで {0} を2回押すと1ゴールドを得ます	
+ACCESSIBILITY_REWRITE_BG_RULE_MOVE	自分のミニオンで {0} を押し、矢印で場所を選んで {1} を押します	
+ACCESSIBILITY_REWRITE_BG_RULE_PORTAL	{0} を押すと、自分とチームメイトの盤面を切り替えます	
+ACCESSIBILITY_REWRITE_BG_RULE_PASS	手札のカードで {0} を2回押します。1ゴールドかかります	
+ACCESSIBILITY_REWRITE_BG_RULE_PING	{0} でチェックマーク、{1} でバツ、{2} でポータル、{3} で疑問符を送ります	
+ACCESSIBILITY_REWRITE_BG_RULE_SWAP	リーダーは、3人以上のとき、パーティーリストで {0} を使ってチームを組み替えられます	
+ACCESSIBILITY_REWRITE_BG_HISTORY_PARTNER	チームメイト {0}	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_LOCKED_CHOICE	{0}。{1} を押してアンロックします	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_FACING_NEXT	{0}、次の相手	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_FACING	{0}、対戦相手	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_ELIMINATION	{0}。相手が脱落	
+ACCESSIBILITY_REWRITE_GUIDE_NAME	ガイド	
+ACCESSIBILITY_REWRITE_GUIDE_ANY	すべて	
+ACCESSIBILITY_REWRITE_GUIDE_CARD_KEYS	左右でカードを切り替え、上下でカードを読みます。{0} で検索、{1} でフィルターに戻り、{2} でガイドを閉じます。	
+ACCESSIBILITY_REWRITE_GUIDE_FILTER_KEYS	上下でフィルターを選びます。Enterでカードを開くかタブを切り替えます。左右でグレードや種族を変更します。TabとShift + Tabは、どのフィルターからでも種族を変更します。{0} ですべてのカードを検索します。{1} か {2} でガイドを閉じます。	
+ACCESSIBILITY_REWRITE_GUIDE_ALL_TYPES	すべての種族	
+ACCESSIBILITY_REWRITE_GUIDE_CLOSED	ガイドを閉じました	
+ACCESSIBILITY_REWRITE_GUIDE_COUNT	カード、{0}	
+ACCESSIBILITY_REWRITE_GUIDE_TAB	タブ、{0}	
+ACCESSIBILITY_REWRITE_GUIDE_TIER	グレード、{0}	
+ACCESSIBILITY_REWRITE_GUIDE_TYPE	種族、{0}	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_POOL_BANNED	{0}、このゲームでは除外	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_PARTY_SWAP	別のプレイヤーと入れ替え	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_PARTY_SWAP_LEADER_ONLY	チームを変更できるのはパーティーのリーダーだけです	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_PARTY_SWAP_ONE_TEAM	入れ替えられる別のチームがありません	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_PARTY_SWAP_MOVE_TO	チーム {0} に移動	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_PARTY_SWAP_WITH	{0} と入れ替える相手	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_PARTY_SWAP_FAILED	チームは変わりませんでした	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_PARTY_SWAP_MOVE_TO_HELP	チーム {0} に移る人を選びます	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_PARTY_SWAP_HELP	{0} と場所を入れ替える人を選びます	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_PARTY_HELP_SWAP	{0} を押すと、選択中のプレイヤーを別のチームのプレイヤーと入れ替えます	
+ACCESSIBILITY_REWRITE_BG_UNREADY	{0} が準備完了を取り消しました	
+ACCESSIBILITY_REWRITE_BG_READY	{0} は準備完了です	
+ACCESSIBILITY_REWRITE_BG_ALL_READY	全員が準備完了です	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_PARTY_EMPTY_PLACE	空き、チーム {0}	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_PARTY_MEMBER	{0}、チーム {1}	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_PARTY_TEAMS_CHANGED	チームが変わりました	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_PARTY_TEAMMATE	チームメイトは {0} になりました	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_PARTY_NO_TEAMMATE	今はチームメイトがいません	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_PARTY_TEAM	チーム {0}: {1}	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_QUEST_REWARD_NOT_YET	クエスト報酬、未獲得	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_QUEST_REWARD_EARNED	クエスト報酬、獲得済み	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_HAS_SEVERAL	{0}、{1} 個	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_NOT_EARNED_YET	{0}、未獲得	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_COSTS	コスト {0}	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_CARDS_COST	{0} のコストは {1}	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_CARD_COSTS	{0} のコストは {1}	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_TEAMMATE_TIER	チームメイトの酒場がグレード {0} になりました	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_TEAMMATE_BOUGHT	チームメイトが {0} を購入	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_TEAMMATE_PLAYED	チームメイトが {0} をプレイ	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_TEAMMATE_SOLD	チームメイトが {0} を売却	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_TEAMMATE_GOT	チームメイトが {0} を獲得	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_TEAMMATE_REFRESHED	チームメイトがリフレッシュ。{0}	
+ACCESSIBILITY_REWRITE_QUESTS_PLACE_DUOS	バトルグラウンド・デュオ	
+ACCESSIBILITY_REWRITE_QUESTS_PLACE_CLOSED	今は開けません	
+ACCESSIBILITY_REWRITE_STORY_PART_FINISHED	{0}、完了	
+ACCESSIBILITY_REWRITE_UPDATE_UNFINISHED_EARLIER_GLACIER	Hearthstone Maccessの更新が完了していません。Hearthstoneに以前のバージョンのゲームファイルが残っているため、一部の機能が動作しません。Hearthstoneを終了してGlacierを開き、ライブラリのHearthstone MaccessでRepair Hearthstone Maccessを選んでください。	
+ACCESSIBILITY_REWRITE_UPDATE_UNFINISHED_GLACIER	Hearthstone Maccessの更新が完了していません。Hearthstoneにバージョン {0} のゲームファイルが残っているため、一部の機能が動作しません。Hearthstoneを終了してGlacierを開き、ライブラリのHearthstone MaccessでRepair Hearthstone Maccessを選んでください。	
+ACCESSIBILITY_REWRITE_UPDATE_UNFINISHED_EARLIER	Hearthstone Maccessの更新が完了していません。Hearthstoneに以前のバージョンのゲームファイルが残っているため、一部の機能が動作しません。F3を押して「Hearthstone Maccessを修復」を選んでください。	
+ACCESSIBILITY_REWRITE_UPDATE_UNFINISHED	Hearthstone Maccessの更新が完了していません。Hearthstoneにバージョン {0} のゲームファイルが残っているため、一部の機能が動作しません。F3を押して「Hearthstone Maccessを修復」を選んでください。	
+ACCESSIBILITY_REWRITE_GAME_MISMATCH	Hearthstone Maccessの一部がこのバージョンのHearthstoneにまだ対応していないため、動作しない機能があるかもしれません。F3のMODオプションで新しいバージョンを確認してください	
+ACCESSIBILITY_REWRITE_GAMEPLAY_NOT_ACCEPTED	ゲームが受け付けませんでした。もう一度お試しください。	
+ACCESSIBILITY_REWRITE_PET_XP_GAIN	{0} が {1} の経験値を獲得	
+ACCESSIBILITY_REWRITE_MERCENARIES_EXPERIENCE_GAINED	獲得した経験値	
+ACCESSIBILITY_REWRITE_BRAWL_REWARDS_ADDED	酒場の喧嘩の報酬がコレクションに追加されました。	
+ACCESSIBILITY_REWRITE_ASSEMBLE_BOARD	{0} を押すと、盤面を確認するか選択肢に戻ります	
+ACCESSIBILITY_REWRITE_BOARD_HELP_CLICK	{0} を押してクリックします。	
+ACCESSIBILITY_REWRITE_BOARD_CHOOSE_OF_MANY	数字キーで最初の10個から選びます。1が左端、0が10番目です。	
+ACCESSIBILITY_REWRITE_BOARD_CHOOSE	1から {0} の数字キーで選びます。1が左端です。	
+ACCESSIBILITY_REWRITE_BOARD_HOLD	{0} を押し続けると、つかんだままになります。	
+ACCESSIBILITY_REWRITE_BOARD_PLACES	{0}、{1} か所	
+ACCESSIBILITY_REWRITE_BOARD_TOP_LEFT_CORNER	左上の角	
+ACCESSIBILITY_REWRITE_BOARD_TOP_RIGHT_CORNER	右上の角	
+ACCESSIBILITY_REWRITE_BOARD_BOTTOM_LEFT_CORNER	左下の角	
+ACCESSIBILITY_REWRITE_BOARD_BOTTOM_RIGHT_CORNER	右下の角	
+ACCESSIBILITY_REWRITE_BOARD_NOT_READY	まだ準備ができていません。	
+ACCESSIBILITY_REWRITE_BOARD	ゲームボード	
+ACCESSIBILITY_REWRITE_BOARD_EMPTY	このボードにはクリックできるものがありません。	
+ACCESSIBILITY_REWRITE_BOARD_HELP	左右の矢印キーでボード上のものを、上下の矢印キーで詳細を確認します。{0} {1} か {2} を押すと角を移動します。{3} か {4} を押すとゲームボードを閉じます。	
+ACCESSIBILITY_REWRITE_BOARD_CLOSED	ゲームボードを閉じました。	
+ACCESSIBILITY_REWRITE_BOARD_GONE	もうできることはありません。	
+ACCESSIBILITY_REWRITE_BOARD_TOP_LEFT	左上	
+ACCESSIBILITY_REWRITE_BOARD_TOP_RIGHT	右上	
+ACCESSIBILITY_REWRITE_BOARD_BOTTOM_LEFT	左下	
+ACCESSIBILITY_REWRITE_BOARD_BOTTOM_RIGHT	右下	
+ACCESSIBILITY_REWRITE_BOARD_IS_OFF	{0}、オフ	
+ACCESSIBILITY_REWRITE_BOARD_IS_ON	{0}、オン	
+ACCESSIBILITY_REWRITE_BOARD_CARRY	{0} を {1} へ	
+ACCESSIBILITY_REWRITE_BOARD_HUMAN_JUDGE	人間の審判	
+ACCESSIBILITY_REWRITE_BOARD_ORC_JUDGE	オークの審判	
+ACCESSIBILITY_REWRITE_BOARD_KNIGHT_JUDGE	騎士の審判	
+ACCESSIBILITY_REWRITE_BOARD_DUMMY	標的人形	
+ACCESSIBILITY_REWRITE_BOARD_DUMMY_SHIELD	標的人形の盾	
+ACCESSIBILITY_REWRITE_BOARD_DUMMY_SWORD	標的人形の剣	
+ACCESSIBILITY_REWRITE_BOARD_ARCHERY	弓の的	
+ACCESSIBILITY_REWRITE_BOARD_GUN_LEVER	レーザー砲のレバー	
+ACCESSIBILITY_REWRITE_BOARD_BULLSEYE	命中！	
+ACCESSIBILITY_REWRITE_BOARD_LEVER	レバー	
+ACCESSIBILITY_REWRITE_BOARD_KNOB	つまみ	
+ACCESSIBILITY_REWRITE_BOARD_RUNE_MATCHES	{0}、ルーンが床のものと一致しています	
+ACCESSIBILITY_REWRITE_BOARD_LEFT_PAGE	本の左ページ	
+ACCESSIBILITY_REWRITE_BOARD_RIGHT_PAGE	本の右ページ	
+ACCESSIBILITY_REWRITE_BOARD_FLOOR_RUNE	床のルーン	
+ACCESSIBILITY_REWRITE_BOARD_FLOOR_RUNE_MATCHES	床のルーン、ページと一致しています	
+ACCESSIBILITY_REWRITE_BOARD_CLICKED	クリックしました	
+ACCESSIBILITY_REWRITE_BOARD_OPENS	開きます	
+ACCESSIBILITY_REWRITE_BOARD_CLOSES	閉じます	
+ACCESSIBILITY_REWRITE_BOARD_BREAKS	壊れます	
+ACCESSIBILITY_REWRITE_BOARD_FALLS	落ちます	
+ACCESSIBILITY_REWRITE_BOARD_ON	オン	
+ACCESSIBILITY_REWRITE_BOARD_OFF	オフ	
+ACCESSIBILITY_REWRITE_BOARD_LAUNCHES	発射します	
+ACCESSIBILITY_REWRITE_BOARD_BURSTS	はじけます	
+ACCESSIBILITY_REWRITE_BOARD_SHAKES	揺れます	
+ACCESSIBILITY_REWRITE_BOARD_GLOWS	光ります	
+ACCESSIBILITY_REWRITE_GAMEPLAY_BURNING_STAGE	燃焼中、3段階中 {0}	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_TEAMMATE_HERO	チームメイトのヒーロー	
+ACCESSIBILITY_REWRITE_GAMEPLAY_POWER_DISABLED	{0}、無効	
+ACCESSIBILITY_REWRITE_CARD_SPELL_SCHOOL	{0} {1}	
+ACCESSIBILITY_REWRITE_CARD_ABILITY_LOCKED	{0}、ロック中	
+ACCESSIBILITY_REWRITE_GAMEPLAY_COST_OPPOSING_HEALTH	相手の体力 {0}	
+ACCESSIBILITY_REWRITE_MERCENARIES_ABILITY_CHOSEN	{0}、選択済み	
+ACCESSIBILITY_REWRITE_MERCENARIES_ABILITY_ON_COOLDOWN	{0}、クールダウン残り {1} ターン	
+ACCESSIBILITY_REWRITE_MERCENARIES_ABILITY_CANT_USE_NOW	{0}、今は使えません	
+ACCESSIBILITY_REWRITE_MERCENARIES_SPEED	速度 {0}	
+ACCESSIBILITY_REWRITE_MERCENARIES_COOLDOWN	クールダウン {0} ターン	
+ACCESSIBILITY_REWRITE_MERCENARIES_NO_ABILITY_CHOSEN	能力が選択されていません	
+ACCESSIBILITY_REWRITE_OPTIONS_MATCH_CUES_FULL	対戦の読み上げ、全文	
+ACCESSIBILITY_REWRITE_OPTIONS_MATCH_CUES_NO_PREVIEW	対戦の読み上げ、簡潔、攻撃の予測なし	
+ACCESSIBILITY_REWRITE_OPTIONS_MATCH_CUES_BRIEF	対戦の読み上げ、簡潔	
+ACCESSIBILITY_REWRITE_GAMEPLAY_POWER_USED	{0}、使用済み	
+ACCESSIBILITY_REWRITE_GAMEPLAY_POWER_ALREADY_USED	{0} はすでに使用済みです	
+ACCESSIBILITY_REWRITE_GAMEPLAY_MINION_ASLEEP	睡眠中	
+ACCESSIBILITY_REWRITE_GAMEPLAY_MINION_CANNOT_ATTACK_YET	このミニオンはまだ攻撃できません	
+ACCESSIBILITY_REWRITE_GAMEPLAY_CHOOSING	相手が選択中、カード {0} 枚	
+ACCESSIBILITY_REWRITE_GAMEPLAY_CHOOSING_FULL	相手が {0} 枚のカードから選択中です	
+ACCESSIBILITY_REWRITE_GAMEPLAY_QUEST_PROGRESS	{0} の進行状況、{1}	
+ACCESSIBILITY_REWRITE_GAMEPLAY_DEFENDER_DIES	死亡します	
+ACCESSIBILITY_REWRITE_GAMEPLAY_DEFENDER_DIES_FULL	この攻撃で {0} が死亡します	
+ACCESSIBILITY_REWRITE_GAMEPLAY_ATTACKER_DIES	攻撃側が死亡します	
+ACCESSIBILITY_REWRITE_GAMEPLAY_ATTACKER_DIES_FULL	攻撃側の {0} が死亡します	
+ACCESSIBILITY_REWRITE_GAMEPLAY_TURN_ELAPSED	このターンの経過時間 {0} 秒	
+ACCESSIBILITY_REWRITE_GAMEPLAY_TURN_ESTIMATE	残り約 {0} 秒	
+ACCESSIBILITY_REWRITE_GAMEPLAY_HELP_BOARD	{0} を押すとゲームボードに移り、ペットと遊んだり、角にあるものをクリックしたりできます	
+ACCESSIBILITY_REWRITE_GAMEPLAY_HELP_BOARD_NO_PETS	{0} を押すとゲームボードに移り、角にあるものをクリックできます	
+ACCESSIBILITY_REWRITE_GAMEPLAY_AUTO_ATTACK_STOPPED	自動攻撃を停止しました。	
+ACCESSIBILITY_REWRITE_GAMEPLAY_FRIENDLY_POSITION	自分側、{1} か所中 {0}	
+ACCESSIBILITY_REWRITE_GAMEPLAY_OPPOSING_POSITION	相手側、{1} か所中 {0}	
+ACCESSIBILITY_REWRITE_GAMEPLAY_POSITION_BETWEEN	{0} と {1} の間	
+ACCESSIBILITY_REWRITE_GAMEPLAY_POSITION_AFTER	{0} の後	
+ACCESSIBILITY_REWRITE_GAMEPLAY_POSITION_BEFORE	{0} の前	
+ACCESSIBILITY_REWRITE_GAMEPLAY_NO_TARGET_SELECTED	対象が選択されていません	
+ACCESSIBILITY_REWRITE_GAMEPLAY_2V2_QUERY_CANCEL_END_TURN	味方を待っています。もう一度 {0} を押すとターン終了を取り消します。	
+ACCESSIBILITY_REWRITE_GAMEPLAY_2V2_WAITING_FOR_ALLY	味方を待っています。	
+ACCESSIBILITY_REWRITE_GAMEPLAY_2V2_END_TURN_CANCELLED	ターン終了を取り消しました。	
+ACCESSIBILITY_REWRITE_GAMEPLAY_2V2_ALLY_DONE	味方が完了しました。	
+ACCESSIBILITY_REWRITE_GAMEPLAY_2V2_PASSED_CARD	味方に {0} を渡しました。	
+ACCESSIBILITY_REWRITE_GAMEPLAY_2V2_CANT_PASS	今は {0} を渡せません。	
+ACCESSIBILITY_REWRITE_GAMEPLAY_2V2_SPECTATOR_SWITCH	観戦中です。盤面は観戦しているプレイヤーに合わせて切り替わります	
+ACCESSIBILITY_REWRITE_GAMEPLAY_2V2_ALLYS_BOARD	味方の盤面	
+ACCESSIBILITY_REWRITE_GAMEPLAY_2V2_SPECTATED_BOARD	{0} の盤面	
+ACCESSIBILITY_REWRITE_GAMEPLAY_2V2_ON_ALLYS_BOARD	味方の盤面です。{0} を押すと自分の盤面に戻ります。	
+ACCESSIBILITY_REWRITE_GAMEPLAY_SPECTATOR_CANT_CHOOSE	選べるのは観戦しているプレイヤーだけです	
+ACCESSIBILITY_REWRITE_MATCH_UNSELECTED	未選択	
+ACCESSIBILITY_REWRITE_MATCH_SELECTED	選択済み	
+ACCESSIBILITY_REWRITE_MATCH_MINIMUM	カードを {0} 枚以上選んでください	
+ACCESSIBILITY_REWRITE_MATCH_MAXIMUM	カードを {0} 枚まで選んでください	
+ACCESSIBILITY_REWRITE_GAMEPLAY_MARKS_OF_EVIL	悪の印 {0} 個	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_MOVE_HELP	{0} と {1} で移動します。{2} か {3} でミニオンを置き、{4} でキャンセルします。	
+ACCESSIBILITY_REWRITE_GAMEPLAY_REPEAT_POSITION_HELP	{0} を押すと位置と隣のカードを読みます	
+ACCESSIBILITY_REWRITE_MATCH_GROUP_HELP	矢印キーで選択肢を読みます。{0} でカードを選択または解除し、{1} で確定し、{2} で盤面を確認します	
+ACCESSIBILITY_REWRITE_GAMEPLAY_NO_SQUELCH	この相手はミュートできません。	
+ACCESSIBILITY_REWRITE_MERCENARIES_CHOOSE_ABILITY_WITH_KEY	{0}、{1} で能力を選んでください	
+ACCESSIBILITY_REWRITE_MERCENARIES_CHOOSE_ABILITY	{0}、能力を選んでください	
+ACCESSIBILITY_REWRITE_MERCENARIES_ABILITY_CANCELLED	{0} をキャンセルしました	
+ACCESSIBILITY_REWRITE_MERCENARIES_TAB_FOR_BOARD	{0} を押して盤面を確認します	
+ACCESSIBILITY_REWRITE_MERCENARIES_CANCEL_ABILITY_HELP	{0} を押してこの選択を取り消します	
+ACCESSIBILITY_REWRITE_MERCENARIES_ALL_READY	すべての傭兵が準備完了です。{0} を押して戦闘を開始します。	
+ACCESSIBILITY_REWRITE_MERCENARIES_ABILITIES_OF	{0} の能力	
+ACCESSIBILITY_REWRITE_MERCENARIES_NO_ABILITIES_NOW	開いている能力はありません	
+ACCESSIBILITY_REWRITE_MERCENARIES_NO_ABILITIES_OPEN	開いている能力はありません。{0} で傭兵を選び、Enterを押してください。	
+ACCESSIBILITY_REWRITE_MERCENARIES_CHOOSE_FROM_BENCH	{1} でベンチから傭兵を {0} 人選んでください	
+ACCESSIBILITY_REWRITE_MERCENARIES_BENCH_DONE	傭兵を選びました。準備ができたら {0} を押してください。	
+ACCESSIBILITY_REWRITE_MERCENARIES_ZONE_BENCH	ベンチ	
+ACCESSIBILITY_REWRITE_MERCENARIES_ZONE_MERCENARIES	傭兵	
+ACCESSIBILITY_REWRITE_MERCENARIES_ZONE_OPPONENT_MERCENARIES	相手の傭兵	
+ACCESSIBILITY_REWRITE_MERCENARIES_BENCH_EMPTY	ベンチは空です	
+ACCESSIBILITY_REWRITE_MERCENARIES_NONE_IN_PLAY	場に傭兵がいません	
+ACCESSIBILITY_REWRITE_MERCENARIES_OPPONENT_NONE_IN_PLAY	相手の場に傭兵がいません	
+ACCESSIBILITY_REWRITE_MERCENARIES_OPPONENT_BENCH	相手のベンチ。傭兵 {0} 人	
+ACCESSIBILITY_REWRITE_MERCENARIES_QUERY_END_TURN_BENCH	まだベンチから傭兵を出せます。よろしいですか？	
+ACCESSIBILITY_REWRITE_MERCENARIES_QUERY_END_TURN_ABILITIES	能力を選んでいない傭兵がいます。よろしいですか？	
+ACCESSIBILITY_REWRITE_MERCENARIES_QUERY_END_TURN_NAMED	{0} の能力が選ばれていません。よろしいですか？	
+ACCESSIBILITY_REWRITE_MERCENARIES_FIGHT_HELP	{0} を押して戦闘を開始します	
+ACCESSIBILITY_REWRITE_MERCENARIES_READY_HELP	準備ができたら {0} を押してください	
+ACCESSIBILITY_REWRITE_MERCENARIES_BACK_TO_MERCENARY_HELP	{0} を押して {1} に戻ります	
+ACCESSIBILITY_REWRITE_MERCENARIES_LOOK_AT_ABILITIES_HELP	{0} を押して能力を確認します	
+ACCESSIBILITY_REWRITE_MERCENARIES_CHOOSE_ABILITY_HELP	{0} を押してこの能力を選びます	
+ACCESSIBILITY_REWRITE_MERCENARIES_PLAY_MERCENARY_HELP	{0} を押してこの傭兵を出します	
+ACCESSIBILITY_REWRITE_MERCENARIES_OPEN_ABILITIES_HELP	{0} を押して能力を選びます	
+ACCESSIBILITY_REWRITE_MERCENARIES_SEE_BENCH_HELP	{0} を押して自分のベンチを確認します	
+ACCESSIBILITY_REWRITE_MERCENARIES_SEE_MERCENARIES_HELP	{0} を押して自分の傭兵を確認します	
+ACCESSIBILITY_REWRITE_MERCENARIES_SEE_ABILITIES_HELP	{0} を押して開いている能力に移動します	
+ACCESSIBILITY_REWRITE_MERCENARIES_SEE_OPPONENT_MERCENARIES_HELP	{0} を押して相手の傭兵を確認します	
+ACCESSIBILITY_REWRITE_MERCENARIES_COUNT_OPPONENT_BENCH_HELP	{0} を押して相手のベンチの人数を確認します	
+ACCESSIBILITY_REWRITE_PLAY_HAND_REPLACEMENT	手札の {0} が {1} になりました	
+ACCESSIBILITY_REWRITE_GAMEPLAY_OPPONENT_EXTRA_HERO_POWER	相手が別のヒーローパワー {0} を得ました	
+ACCESSIBILITY_REWRITE_GAMEPLAY_PLAYER_EXTRA_HERO_POWER	あなたは別のヒーローパワー {0} を得ました	
+ACCESSIBILITY_REWRITE_MERCENARIES_YOUR_BENCH	自分のベンチ	
+ACCESSIBILITY_REWRITE_MERCENARIES_OPPONENTS_BENCH	相手のベンチ	
+ACCESSIBILITY_REWRITE_MERCENARIES_ON_YOUR_BENCH	自分のベンチ: {0}	
+ACCESSIBILITY_REWRITE_MATCH_THEIR_CRYSTALS_LOST	相手がマナクリスタルを {0} 個失いました	
+ACCESSIBILITY_REWRITE_MATCH_CRYSTALS_LOST	マナクリスタルを {0} 個失いました	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_NOW_COSTS	コストが {0} になりました	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_NOW_COST	コストが {0} になりました	
+ACCESSIBILITY_REWRITE_GAMEPLAY_MULLIGAN_FIRST	1枚目	
+ACCESSIBILITY_REWRITE_GAMEPLAY_MULLIGAN_SECOND	2枚目	
+ACCESSIBILITY_REWRITE_GAMEPLAY_MULLIGAN_THIRD	3枚目	
+ACCESSIBILITY_REWRITE_GAMEPLAY_MULLIGAN_FOURTH	4枚目	
+ACCESSIBILITY_REWRITE_GAMEPLAY_MULLIGAN_FIFTH	5枚目	
+ACCESSIBILITY_REWRITE_GAMEPLAY_MULLIGAN_SIXTH	6枚目	
+ACCESSIBILITY_REWRITE_GAMEPLAY_MULLIGAN_SEVENTH	7枚目	
+ACCESSIBILITY_REWRITE_GAMEPLAY_MULLIGAN_EIGHTH	8枚目	
+ACCESSIBILITY_REWRITE_GAMEPLAY_MULLIGAN_NINTH	9枚目	
+ACCESSIBILITY_REWRITE_GAMEPLAY_MULLIGAN_TENTH	10枚目	
+ACCESSIBILITY_REWRITE_GAMEPLAY_MULLIGAN_OPPONENT_KEPT_ALL	相手は {0} 枚すべてを残しました。	
+ACCESSIBILITY_REWRITE_GAMEPLAY_MULLIGAN_OPPONENT_KEPT_CARD	相手はカードを残しました。	
+ACCESSIBILITY_REWRITE_GAMEPLAY_MULLIGAN_OPPONENT_REPLACED_ALL	相手は {0} 枚すべてを交換しました。	
+ACCESSIBILITY_REWRITE_GAMEPLAY_MULLIGAN_OPPONENT_REPLACED_CARD	相手はカードを交換しました。	
+ACCESSIBILITY_REWRITE_GAMEPLAY_MULLIGAN_OPPONENT_KEPT_SOME	相手が残したカード: {0}。	
+ACCESSIBILITY_REWRITE_GAMEPLAY_MULLIGAN_OPPONENT_KEPT_ONE	相手が残したカード: {0}。	
+ACCESSIBILITY_REWRITE_PET_HELP_POKE	{0} を押してつつきます。	
+ACCESSIBILITY_REWRITE_PET_HELP_PET	{0} を押してなでます。続けて押すとなで続けます。	
+ACCESSIBILITY_REWRITE_PET_OPPONENTS	相手のペット、{0}	
+ACCESSIBILITY_REWRITE_PET_TEAMMATES	チームメイトのペット、{0}	
+ACCESSIBILITY_REWRITE_PET_YOURS	自分のペット、{0}	
+ACCESSIBILITY_REWRITE_PET_WAITING	{0}、レベルアップできます	
+ACCESSIBILITY_REWRITE_PET_PETTING	{0} をなでています。	
+ACCESSIBILITY_REWRITE_PET_ANGRY	{0} が怒っています。	
+ACCESSIBILITY_REWRITE_PET_HELP_TREAT	{0} を押して {1} にあげます。	
+ACCESSIBILITY_REWRITE_PET_TREAT_GONE	{0}、今はありません	
+ACCESSIBILITY_REWRITE_PET_NO_TREAT	今はおやつがありません。	
+ACCESSIBILITY_REWRITE_PET_TREAT_BERRY	スペースベリー	
+ACCESSIBILITY_REWRITE_PET_TREAT_BONE	骨	
+ACCESSIBILITY_REWRITE_PET_TREAT_FRUIT	果物	
+ACCESSIBILITY_REWRITE_PET_TREAT_RIBS	あばら肉	
+ACCESSIBILITY_REWRITE_PET_TREAT_MAGGOT	ウジ虫	
+ACCESSIBILITY_REWRITE_PET_TREAT_FISH	魚	
+ACCESSIBILITY_REWRITE_PET_TREAT_RARE_FISH	ンゾスの魚	
+ACCESSIBILITY_REWRITE_PET_TREAT_MURLOC	マーロック	
+ACCESSIBILITY_REWRITE_PET_EATS	{0} が食べます。	
+ACCESSIBILITY_REWRITE_PET_DRAINS	{0} が吸い尽くします。	
+ACCESSIBILITY_REWRITE_PET_HELP_TOY_CLICK	{0} を押して一緒に遊びます。	
+ACCESSIBILITY_REWRITE_PET_HELP_TOY	{0} を押して一緒に遊びます。{0} を押し続けると、つかんだままになります。	
+ACCESSIBILITY_REWRITE_PET_LEVEL_UP_READY	{0} がレベルアップできます。	
+ACCESSIBILITY_REWRITE_PET_LEVEL_UP_HOW	{0} を押してから {1} を押します。	
+ACCESSIBILITY_REWRITE_PET_NEW_SKIN	新しいスキン: {0}。	
+ACCESSIBILITY_REWRITE_PET_TOY_PLUSH	ぬいぐるみ	
+ACCESSIBILITY_REWRITE_PET_TOY_DAGGER	短剣	
+ACCESSIBILITY_REWRITE_PET_TOY_SWORD	剣	
+ACCESSIBILITY_REWRITE_PET_TOY_XAVIUS	ザヴィウスのぬいぐるみ	
+ACCESSIBILITY_REWRITE_PET_TOY_ARALON	アラロンのぬいぐるみ	
+ACCESSIBILITY_REWRITE_PET_TOY_DUMMY	訓練用人形	
+ACCESSIBILITY_REWRITE_PET_TOY_BAG	おもちゃの袋	
+ACCESSIBILITY_REWRITE_PET_TOY_GATE	レイドの門	
+ACCESSIBILITY_REWRITE_PET_TOY_WINGED	翼のあるぬいぐるみ	
+ACCESSIBILITY_REWRITE_PET_TOY_YARN	毛糸玉	
+ACCESSIBILITY_REWRITE_PET_TOY_FISHING	釣りざお	
+ACCESSIBILITY_REWRITE_PET_HEALTH	{0} の体力は {1} です。	
+ACCESSIBILITY_REWRITE_PET_HANGS_ON	{0} がしがみつきます。	
+ACCESSIBILITY_REWRITE_PET_FLIES_AFTER	{0} が飛んで追いかけます。	
+ACCESSIBILITY_REWRITE_PET_BAG_PLUSH	アレクストラーザのぬいぐるみを取り出しました。	
+ACCESSIBILITY_REWRITE_PET_BAG_DYNAMITE	ダイナマイトを取り出しました。	
+ACCESSIBILITY_REWRITE_PET_BAG_NZOTH	ンゾスを取り出しました。	
+ACCESSIBILITY_REWRITE_PET_BAG_TOY	おもちゃを取り出しました。	
+ACCESSIBILITY_REWRITE_PET_PRIZE_PUZZLE_BOX	パズルボックス	
+ACCESSIBILITY_REWRITE_PET_PRIZE_BRAIN	脳	
+ACCESSIBILITY_REWRITE_PET_PRIZE_EYE	目	
+ACCESSIBILITY_REWRITE_PET_PRIZE_TABLET	石板	
+ACCESSIBILITY_REWRITE_PET_PRIZE_ORANGE_BIG	大きなオレンジ色の魚	
+ACCESSIBILITY_REWRITE_PET_PRIZE_ORANGE	オレンジ色の魚	
+ACCESSIBILITY_REWRITE_PET_PRIZE_ORANGE_SMALL	小さなオレンジ色の魚	
+ACCESSIBILITY_REWRITE_PET_PRIZE_CORRUPTED_BIG	大きな堕落した魚	
+ACCESSIBILITY_REWRITE_PET_PRIZE_CORRUPTED	堕落した魚	
+ACCESSIBILITY_REWRITE_PET_PRIZE_CORRUPTED_SMALL	小さな堕落した魚	
+ACCESSIBILITY_REWRITE_PET_PRIZE_BLUE_BIG	大きな青い魚	
+ACCESSIBILITY_REWRITE_PET_PRIZE_BLUE	青い魚	
+ACCESSIBILITY_REWRITE_PET_PRIZE_BLUE_SMALL	小さな青い魚	
+ACCESSIBILITY_REWRITE_PET_PRIZE_EGG	卵	
+ACCESSIBILITY_REWRITE_PET_PRIZE_CRATE	木箱	
+ACCESSIBILITY_REWRITE_PET_PRIZE_BOOT	堕落したブーツ	
+ACCESSIBILITY_REWRITE_PET_PRIZE_BOTTLE	瓶	
+ACCESSIBILITY_REWRITE_PET_CATCHES	{0} がキャッチします。	
+ACCESSIBILITY_REWRITE_PET_BREAKS	{0} が壊します。	
+ACCESSIBILITY_REWRITE_PET_HITS	{0} がたたきます。	
+ACCESSIBILITY_REWRITE_PET_THROW	投げました。	
+ACCESSIBILITY_REWRITE_PET_FETCHES	{0} が持って帰ってきます。	
+ACCESSIBILITY_REWRITE_PET_CAST	釣り糸を垂らしています。食いついたら {0} を押してください。	
+ACCESSIBILITY_REWRITE_PET_BITE	食いつきました！	
+ACCESSIBILITY_REWRITE_PET_CAUGHT_SOMETHING	何か釣れました。	
+ACCESSIBILITY_REWRITE_PET_CAUGHT	{0} が釣れました。	
+ACCESSIBILITY_REWRITE_PET_GOT_AWAY	逃げられました。	
+ACCESSIBILITY_REWRITE_PET_TOO_EARLY	早すぎます。	
+ACCESSIBILITY_REWRITE_PET_RAID	レイドパーティーが突撃してきます。{0} を何度も押して撃退してください。	
+ACCESSIBILITY_REWRITE_PET_FURIOUS	{0} が激怒しています。{1} を押し続けてください！	
+ACCESSIBILITY_REWRITE_PET_RAID_LOST	レイドを撃退しました。	
+ACCESSIBILITY_REWRITE_PET_TANTRUM	{0} がかんしゃくを起こします。	
+ACCESSIBILITY_REWRITE_PET_TEAR	涙が落ち、花が咲きます。	
+ACCESSIBILITY_REWRITE_PET_DIGS	{0} が掘り進んで食べます。	
+ACCESSIBILITY_REWRITE_PET_COMES_BACK	戻ってきます。	
+ACCESSIBILITY_REWRITE_PET_BITES	{0} がかみつきます。	
+ACCESSIBILITY_REWRITE_PET_LASER	{0} がレーザーを撃ちます。	
+ACCESSIBILITY_REWRITE_PET_PLAYS	{0} が遊んでいます。	
+ACCESSIBILITY_REWRITE_HISTORY_SAVE_FAILED	バトルログの保存中にエラーが発生しました。{0} {1}	
+ACCESSIBILITY_REWRITE_HISTORY_NAVIGATION_HELP	{0} で進み、{1} で戻り、{2} で選択を動かさずに最後まで読みます	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_THEIR_ACTIVATION	相手が {0} を発動	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_ACTIVATE	{0} を発動	
+ACCESSIBILITY_REWRITE_PLAY_TRANSFORMED	{0} になりました	
+ACCESSIBILITY_REWRITE_GAMEPLAY_OPPONENT_DREW_FROM_YOUR_DECK_BURNED	相手があなたのデッキから {0} を引きましたが、燃えました	
+ACCESSIBILITY_REWRITE_GAMEPLAY_DREW_FROM_OPPONENTS_DECK_BURNED	相手のデッキから {0} を引きましたが、燃えました	
+ACCESSIBILITY_REWRITE_CARD_ABILITY	能力: {0}	
+ACCESSIBILITY_REWRITE_MERCENARIES_EQUIPMENT	装備: {0}	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_POOL_RELATED_CARD	関連カード: {0}	
+ACCESSIBILITY_REWRITE_MERCENARIES_USED_ON	{0} が {2} に {1} を使用	
+ACCESSIBILITY_REWRITE_MERCENARIES_USED	{0} が {1} を使用	
+ACCESSIBILITY_REWRITE_MERCENARIES_ATTACKED_WITH	{0} が {2} で {1} を攻撃	
+ACCESSIBILITY_REWRITE_MERCENARIES_DEALING_DAMAGE	{0}、{1} ダメージ	
+ACCESSIBILITY_REWRITE_MERCENARIES_RESTORING_HEALTH	{0}、体力を {1} 回復	
+ACCESSIBILITY_REWRITE_MERCENARIES_CRAFTED	{0} を作成しました	
+ACCESSIBILITY_REWRITE_MERCENARIES_UPGRADED_TO_TIER	グレード {0} にアップグレードしました	
+ACCESSIBILITY_REWRITE_MERCENARIES_UNKNOWN_NAME	傭兵	
+ACCESSIBILITY_REWRITE_MERCENARIES_NEW	新規	
+ACCESSIBILITY_REWRITE_MERCENARIES_LEVEL	レベル {0}	
+ACCESSIBILITY_REWRITE_MERCENARIES_MAX_LEVEL	最大レベル {0}	
+ACCESSIBILITY_REWRITE_MERCENARIES_ATTACK_HEALTH	攻撃力 {0}、体力 {1}	
+ACCESSIBILITY_REWRITE_MERCENARIES_COINS	コイン {0} 枚	
+ACCESSIBILITY_REWRITE_MERCENARIES_UPGRADE_AVAILABLE	アップグレード可能	
+ACCESSIBILITY_REWRITE_MERCENARIES_EQUIPPED_STATUS	装備中	
+ACCESSIBILITY_REWRITE_MERCENARIES_NOT_OWNED	未所有	
+ACCESSIBILITY_REWRITE_MERCENARIES_ABILITY_UNLOCKS_AT_LEVEL	レベル {0} でアンロック	
+ACCESSIBILITY_REWRITE_MERCENARIES_ABILITY_TIER	グレード {1} 中 {0}	
+ACCESSIBILITY_REWRITE_MERCENARIES_ABILITY_SPEED	速度 {0}	
+ACCESSIBILITY_REWRITE_MERCENARIES_ABILITY_COOLDOWN	クールダウン {0} ターン	
+ACCESSIBILITY_REWRITE_MERCENARIES_NEXT_TIER	次のグレード、{0}	
+ACCESSIBILITY_REWRITE_MERCENARIES_ABILITY_NEXT_UPGRADE	次のアップグレードはコイン {0} 枚	
+ACCESSIBILITY_REWRITE_MERCENARIES_ABILITY_UPGRADE_AVAILABLE	コイン {0} 枚でアップグレード可能	
+ACCESSIBILITY_REWRITE_MERCENARIES_MYTHIC_EFFECT	神話の賞金首では、{0}	
+ACCESSIBILITY_REWRITE_MERCENARIES_NEXT_IN_TUTORIAL	{0}、チュートリアルの次の手順	
+ACCESSIBILITY_REWRITE_MERCENARIES_TAVERN	酒場	
+ACCESSIBILITY_REWRITE_MERCENARIES_YOUR_TEAMS	自分のパーティー	
+ACCESSIBILITY_REWRITE_MERCENARIES_CRAFTING_READY	{0}、{1} 件準備完了	
+ACCESSIBILITY_REWRITE_MERCENARIES_BACK_TO_VILLAGE	村に戻る	
+ACCESSIBILITY_REWRITE_MERCENARIES_TUTORIAL	チュートリアル: {0}	
+ACCESSIBILITY_REWRITE_MERCENARIES_MAXED_GROUP	最大	
+ACCESSIBILITY_REWRITE_MERCENARIES_EQUIPPED_VALUES	装備込みで、攻撃力 {0}、体力 {1}	
+ACCESSIBILITY_REWRITE_MERCENARIES_MYTHIC_VALUES	神話レベル {0}、攻撃力 {1}、体力 {2}	
+ACCESSIBILITY_REWRITE_MERCENARIES_TUTORIAL_UPGRADE	チュートリアル: {0} をアップグレード	
+ACCESSIBILITY_REWRITE_MERCENARIES_REMOVE_ITEM	{0} を外す	
+ACCESSIBILITY_REWRITE_MERCENARIES_CANT_UPGRADE_LOCKED	レベル {0} でアンロック	
+ACCESSIBILITY_REWRITE_MERCENARIES_NEEDS_COINS	コインが {0} 枚必要です。所持数は {1} 枚です	
+ACCESSIBILITY_REWRITE_MERCENARIES_CONFIRM_UPGRADE	コイン {2} 枚で {0} をグレード {1} にアップグレードしますか？もう一度Enterを押すと確定します。	
+ACCESSIBILITY_REWRITE_MERCENARIES_UPGRADING	アップグレード中	
+ACCESSIBILITY_REWRITE_MERCENARIES_NOT_OWNED_YET	まだ所有していません	
+ACCESSIBILITY_REWRITE_MERCENARIES_EQUIPPED_NOT_IN_PARTIES	装備しました。もう一度Enterを押すと {0} でも使用します。	
+ACCESSIBILITY_REWRITE_MERCENARIES_EQUIPPED	装備しました	
+ACCESSIBILITY_REWRITE_MERCENARIES_EQUIPPED_IN_PARTIES	{0} で装備中	
+ACCESSIBILITY_REWRITE_MERCENARIES_PORTRAIT_ART	アート {0}	
+ACCESSIBILITY_REWRITE_MERCENARIES_PORTRAIT	{0}: {1}	
+ACCESSIBILITY_REWRITE_MERCENARIES_NEW_COUNT	新規 {0} 件	
+ACCESSIBILITY_REWRITE_MERCENARIES_LOCKED	ロック中	
+ACCESSIBILITY_REWRITE_MERCENARIES_LOCKED_REASON	ロック中。{0}	
+ACCESSIBILITY_REWRITE_MERCENARIES_EDIT_PARTY	パーティーを編集	
+ACCESSIBILITY_REWRITE_MERCENARIES_DELETE_PARTY	パーティーを削除	
+ACCESSIBILITY_REWRITE_MERCENARIES_CREATE_TEAM	新しいパーティーを作成	
+ACCESSIBILITY_REWRITE_MERCENARIES_TOO_MANY_PARTIES	パーティーは {0} 個で、上限に達しています	
+ACCESSIBILITY_REWRITE_MERCENARIES_EDITING_TEAM	{0} を編集中、傭兵 {2} 人中 {1} 人	
+ACCESSIBILITY_REWRITE_MERCENARIES_ADD_MERCENARY	傭兵を追加	
+ACCESSIBILITY_REWRITE_MERCENARIES_SEE_PARTY	パーティーを見る	
+ACCESSIBILITY_REWRITE_MERCENARIES_PARTY_COUNT	傭兵 {1} 人中 {0} 人	
+ACCESSIBILITY_REWRITE_MERCENARIES_PARTY_MEMBER_HELP	傭兵で {0} を押すと、装備やポートレートを変更します	
+ACCESSIBILITY_REWRITE_MERCENARIES_REMOVE_FROM_TEAM	{0} を外す	
+ACCESSIBILITY_REWRITE_MERCENARIES_COULDNT_ADD	その傭兵を追加できませんでした	
+ACCESSIBILITY_REWRITE_MERCENARIES_ADDED_TO_TEAM	{0} を追加しました	
+ACCESSIBILITY_REWRITE_MERCENARIES_REMOVED_FROM_TEAM	{0} を外しました	
+ACCESSIBILITY_REWRITE_MERCENARIES_COINS_OF	コイン {1} 枚中 {0} 枚	
+ACCESSIBILITY_REWRITE_MERCENARIES_READY_TO_CRAFT	作成可能	
+ACCESSIBILITY_REWRITE_MERCENARIES_CONFIRM_CRAFT	この傭兵のコイン {1} 枚で {0} を作成しますか？もう一度Enterを押すと確定します。	
+ACCESSIBILITY_REWRITE_MERCENARIES_CRAFTING_MERCENARY	{0} を作成中	
+ACCESSIBILITY_REWRITE_MERCENARIES_MYTHIC_LEVEL	名声レベル {0}	
+ACCESSIBILITY_REWRITE_MERCENARIES_MYTHIC_PRICE	次のレベルは名声 {0}	
+ACCESSIBILITY_REWRITE_MERCENARIES_MYTHIC_TREASURE	秘宝、{0}、{1}	
+ACCESSIBILITY_REWRITE_MERCENARIES_FULLY_UPGRADED	アップグレード完了	
+ACCESSIBILITY_REWRITE_MERCENARIES_MYTHIC_BALANCE	名声が {0} 必要です。所持数は {1} です	
+ACCESSIBILITY_REWRITE_MERCENARIES_MYTHIC_BUY	名声 {2} で {0} を名声レベル {1} にアップグレードしますか？所持数は {3} です	
+ACCESSIBILITY_REWRITE_MERCENARIES_MYTHIC_CONFIRM	もう一度Enterを押すと確定します	
+ACCESSIBILITY_REWRITE_MERCENARIES_UPGRADE_FAILED	アップグレードは確定されませんでした	
+ACCESSIBILITY_REWRITE_MERCENARIES_ITEM_REMOVED	{0} を外しました	
+ACCESSIBILITY_REWRITE_MERCENARIES_NO_TEAMS	パーティーはまだありません	
+ACCESSIBILITY_REWRITE_MERCENARIES_EDIT_TEAMS	パーティーを編集	
+ACCESSIBILITY_REWRITE_MERCENARIES_TEAM_CANT_PLAY	このパーティーではプレイできません。先にパーティーを編集してください。	
+ACCESSIBILITY_REWRITE_MERCENARIES_CONFIRM_FIND_GAME	もう一度Enterを押すと対戦を探します	
+ACCESSIBILITY_REWRITE_MERCENARIES_PIT_RATING	レーティング {0}	
+ACCESSIBILITY_REWRITE_MERCENARIES_PIT_CHEST	宝箱、{1} 勝中 {0} 勝	
+ACCESSIBILITY_REWRITE_MERCENARIES_PVP_SEASON_REWARDS	シーズン報酬	
+ACCESSIBILITY_REWRITE_MERCENARIES_PVP_REWARD_NOT_YET	レーティング {0}: 未獲得	
+ACCESSIBILITY_REWRITE_MERCENARIES_PVP_REWARD_EARNED	レーティング {0}: 獲得済み	
+ACCESSIBILITY_REWRITE_MERCENARIES_CONFIRM_LOCK_IN	もう一度Enterを押すとこのパーティーで確定します	
+ACCESSIBILITY_REWRITE_MERCENARIES_FRIENDLY_CHALLENGE	傭兵のフレンド対戦	
+ACCESSIBILITY_REWRITE_MERCENARIES_FRIENDS_PARTIES	{0} のパーティー	
+ACCESSIBILITY_REWRITE_MERCENARIES_NO_PARTIES_TO_BORROW	{0} には借りられるパーティーがありません	
+ACCESSIBILITY_REWRITE_MERCENARIES_RUN_TURNS	今回の冒険のターン数、{0}	
+ACCESSIBILITY_REWRITE_MERCENARIES_RUN_BEST	最少ターン数、{0}	
+ACCESSIBILITY_REWRITE_MERCENARIES_NODE_CANT_PLAY	このノードは今はプレイできません。	
+ACCESSIBILITY_REWRITE_MERCENARIES_NEW_ANOMALY	新しい変則: {0}	
+ACCESSIBILITY_REWRITE_MERCENARIES_NODE	ノード	
+ACCESSIBILITY_REWRITE_MERCENARIES_ENEMIES	敵: {0}	
+ACCESSIBILITY_REWRITE_MERCENARIES_MAP_POSITION	{0}、{1}	
+ACCESSIBILITY_REWRITE_MERCENARIES_MAP_PATHS	{0} に続きます	
+ACCESSIBILITY_REWRITE_MERCENARIES_BOUNTY_MAP	賞金首マップ	
+ACCESSIBILITY_REWRITE_MERCENARIES_NOTHING_TO_PLAY	今はプレイできるものがありません	
+ACCESSIBILITY_REWRITE_MERCENARIES_ANOMALY	変則: {0}	
+ACCESSIBILITY_REWRITE_MERCENARIES_READ_WHOLE_MAP	マップ全体を読む	
+ACCESSIBILITY_REWRITE_MERCENARIES_READ_TEAM	パーティーを読む	
+ACCESSIBILITY_REWRITE_MERCENARIES_MAP_PRIZES	最終ボスの報酬	
+ACCESSIBILITY_REWRITE_MERCENARIES_MAP_STEP	ステップ {0}: {1}	
+ACCESSIBILITY_REWRITE_MERCENARIES_TREASURE_CHOICE_FOR	{0} を {1} に	
+ACCESSIBILITY_REWRITE_MERCENARIES_CURRENT_TREASURE	現在の秘宝: {0}	
+ACCESSIBILITY_REWRITE_MERCENARIES_KEEP_TREASURE	{0} を残す	
+ACCESSIBILITY_REWRITE_MERCENARIES_CONFIRM_MAP_CHOICE	{0}。もう一度Enterを押すと確定します	
+ACCESSIBILITY_REWRITE_MERCENARIES_VISITOR_TASK	タスク: {0}	
+ACCESSIBILITY_REWRITE_MERCENARIES_BOUNTY_FAILED	賞金首失敗	
+ACCESSIBILITY_REWRITE_MERCENARIES_BOUNTY_COMPLETE	賞金首達成	
+ACCESSIBILITY_REWRITE_GLOBAL_CONTINUE	続ける	
+ACCESSIBILITY_REWRITE_MERCENARIES_CYCLE_HELP	{0} か {1} で一覧を移動します。端まで行くと反対側に戻ります	
+ACCESSIBILITY_REWRITE_MERCENARIES_BY_ROLE_TAB_HELP	左右の矢印キーで傭兵を切り替え、上下の矢印キーで選択中の傭兵を読みます。{0} で役割を変更します。{1} で検索します。{2} で選択します。{3} で戻ります	
+ACCESSIBILITY_REWRITE_MERCENARIES_BY_DIFFICULTY_HELP	左右の矢印キーでゾーンを切り替え、上下の矢印キーで選択中のゾーンを読みます。{0} か {3} で難易度を変更し、可能なら同じゾーンを保ちます。{1} で選択します。{2} で戻ります	
+ACCESSIBILITY_REWRITE_MERCENARIES_RENAME_PROMPT	パーティーの新しい名前を入力してください	
+ACCESSIBILITY_REWRITE_MERCENARIES_PARTY_COPIED	パーティーをコピーしました！	
+ACCESSIBILITY_REWRITE_MERCENARIES_DELETED	{0} を削除しました	
+ACCESSIBILITY_REWRITE_MERCENARIES_OTHER_TAB_HELP	{0} を押して {1} に移動します	
+ACCESSIBILITY_REWRITE_MERCENARIES_BUILDING_NEXT_IN_TUTORIAL	チュートリアルの次の手順	
+ACCESSIBILITY_REWRITE_MERCENARIES_TASKS_TO_CLAIM	受け取れるタスク {0} 件	
+ACCESSIBILITY_REWRITE_MERCENARIES_NO_TASKS	タスクはありません	
+ACCESSIBILITY_REWRITE_MERCENARIES_SEARCH_HELP	{0} を押して検索します	
+ACCESSIBILITY_REWRITE_MERCENARIES_CLAIM_HELP	完了したタスクでは、{0} で報酬を受け取り、{1} で詳細を開きます	
+ACCESSIBILITY_REWRITE_MERCENARIES_TASK_REWARD	報酬: {0}	
+ACCESSIBILITY_REWRITE_MERCENARIES_TASK_DONE	完了	
+ACCESSIBILITY_REWRITE_MERCENARIES_TASK_COMPLETE	達成、報酬を受け取れます	
+ACCESSIBILITY_REWRITE_MERCENARIES_TASK_IN_PROGRESS	進行中	
+ACCESSIBILITY_REWRITE_MERCENARIES_PROGRESS	{1} 中 {0}	
+ACCESSIBILITY_REWRITE_MERCENARIES_CLAIMING	受け取り中	
+ACCESSIBILITY_REWRITE_MERCENARIES_TASK_NEEDS_TRAVEL_POINT	賞金首はトラベルポイントから始まりますが、まだ建設されていません。作業場で建設してください。	
+ACCESSIBILITY_REWRITE_MERCENARIES_TAKE_OFFER_FOR	名声 {0} で交換、所持数は {1}	
+ACCESSIBILITY_REWRITE_MERCENARIES_NEXT_TASK	連続タスクの次のタスク、{1} 中 {0}	
+ACCESSIBILITY_REWRITE_MERCENARIES_PREVIOUS_TASK	連続タスクの前のタスク、{1} 中 {0}	
+ACCESSIBILITY_REWRITE_GLOBAL_CLOSE	閉じる	
+ACCESSIBILITY_REWRITE_MERCENARIES_REWARD_TIMES	{0}、{1} 回	
+ACCESSIBILITY_REWRITE_MERCENARIES_TRAINING_HALL	訓練場	
+ACCESSIBILITY_REWRITE_MERCENARIES_SLOT	スロット {0}	
+ACCESSIBILITY_REWRITE_MERCENARIES_SLOT_LOCKED	{0}: ロック中	
+ACCESSIBILITY_REWRITE_MERCENARIES_SLOT_EMPTY	{0}: 空き、訓練する傭兵を選んでください	
+ACCESSIBILITY_REWRITE_MERCENARIES_SLOT_TRAINING	{0}: {1}、レベル {2}	
+ACCESSIBILITY_REWRITE_MERCENARIES_MAX_LEVEL_ITEM	最大レベル	
+ACCESSIBILITY_REWRITE_MERCENARIES_SLOT_TAKE_OUT	取り出す	
+ACCESSIBILITY_REWRITE_MERCENARIES_SLOT_PREPARING	準備中、{0}	
+ACCESSIBILITY_REWRITE_MERCENARIES_SLOT_EXPERIENCE	経験値 {1} 中 {0}	
+ACCESSIBILITY_REWRITE_MERCENARIES_SLOT_EXPERIENCE_FULL	経験値 {0}、上限	
+ACCESSIBILITY_REWRITE_MERCENARIES_SLOT_COLLECT	経験値を受け取る	
+ACCESSIBILITY_REWRITE_MERCENARIES_SLOT_ENTER_TO	Enterで{0}	
+ACCESSIBILITY_REWRITE_MERCENARIES_TRAIN_IN_SLOT	スロット {0} で訓練	
+ACCESSIBILITY_REWRITE_MERCENARIES_NAME_LEVEL	{0}、レベル {1}	
+ACCESSIBILITY_REWRITE_MERCENARIES_NONE_CAN_TRAIN	今は訓練できる傭兵がいません	
+ACCESSIBILITY_REWRITE_MERCENARIES_TRAINING	{0} を訓練中	
+ACCESSIBILITY_REWRITE_MERCENARIES_TEAM_EMPTY	{0}、空	
+ACCESSIBILITY_REWRITE_MERCENARIES_TEAM_SELECTED	{0}、選択中	
+ACCESSIBILITY_REWRITE_MERCENARIES_TEAM_NOT_COMPLETE	未完成	
+ACCESSIBILITY_REWRITE_MERCENARIES_TEAM_HAS_DISABLED	プレイできない傭兵がいます	
+ACCESSIBILITY_REWRITE_MERCENARIES_COMING_SOON_ITEM	近日登場	
+ACCESSIBILITY_REWRITE_MERCENARIES_RETRY_TRAVEL	ゾーンと難易度を確認できませんでした。Enterを押してもう一度お試しください	
+ACCESSIBILITY_REWRITE_MERCENARIES_CONFIRM_TRAVEL_DESCRIBED	{0} もう一度Enterを押すと出発します	
+ACCESSIBILITY_REWRITE_MERCENARIES_CONFIRM_TRAVEL	もう一度Enterを押すと出発します	
+ACCESSIBILITY_REWRITE_MERCENARIES_BOUNTIES	賞金首	
+ACCESSIBILITY_REWRITE_MERCENARIES_MYTHIC_LEVEL_OPTION	神話レベル {0}、Enterで変更	
+ACCESSIBILITY_REWRITE_MERCENARIES_LEVEL_NUMBER	レベル {0}	
+ACCESSIBILITY_REWRITE_MERCENARIES_LEVEL_CURRENT	レベル {0}、現在	
+ACCESSIBILITY_REWRITE_MERCENARIES_COMPLETED	達成済み	
+ACCESSIBILITY_REWRITE_MERCENARIES_BEST_MYTHIC_LEVEL	最高神話レベル {0}	
+ACCESSIBILITY_REWRITE_MERCENARIES_NAMED_COINS	コイン {0} 枚	
+ACCESSIBILITY_REWRITE_MERCENARIES_RENOWN	名声	
+ACCESSIBILITY_REWRITE_MERCENARIES_COMING_SOON	近日登場	
+ACCESSIBILITY_REWRITE_MERCENARIES_CONFIRM_CHOOSE_TEAM	もう一度Enterを押すとパーティーを選びます	
+ACCESSIBILITY_REWRITE_MERCENARIES_BOUNTIES_UNAVAILABLE	賞金首は今は利用できません	
+ACCESSIBILITY_REWRITE_MERCENARIES_CONFIRM_START	もう一度Enterを押すと開始します	
+ACCESSIBILITY_REWRITE_MERCENARIES_VILLAGE	傭兵の村	
+ACCESSIBILITY_REWRITE_MERCENARIES_TUTORIAL_GO_TO	{0} に移動	
+ACCESSIBILITY_REWRITE_MERCENARIES_TUTORIAL_BUILD_TRAVEL_POINT	作業場でトラベルポイントを建設	
+ACCESSIBILITY_REWRITE_MERCENARIES_OPEN_PACKS	パックを開封、{0}	
+ACCESSIBILITY_REWRITE_MERCENARIES_OPEN_PACK	パックを開封	
+ACCESSIBILITY_REWRITE_MERCENARIES_GOLD	ゴールド: {0}	
+ACCESSIBILITY_REWRITE_MERCENARIES_NOTHING_OPENED	何も開封されませんでした。もう一度お試しください。	
+ACCESSIBILITY_REWRITE_MERCENARIES_BUILDING_FULLY_UPGRADED	アップグレード完了	
+ACCESSIBILITY_REWRITE_MERCENARIES_BUILDING_LOCKED_PROGRESS	ロック中: {0}、{1}	
+ACCESSIBILITY_REWRITE_MERCENARIES_BUILDING_LOCKED_BECAUSE	ロック中: {0}	
+ACCESSIBILITY_REWRITE_MERCENARIES_BUILD_FOR_FREE	無料で建設	
+ACCESSIBILITY_REWRITE_MERCENARIES_BUILD_FOR_GOLD	{0} ゴールドで建設	
+ACCESSIBILITY_REWRITE_MERCENARIES_UPGRADE_FOR_FREE	無料でアップグレード	
+ACCESSIBILITY_REWRITE_MERCENARIES_UPGRADE_FOR_GOLD	{0} ゴールドでアップグレード	
+ACCESSIBILITY_REWRITE_MERCENARIES_NOT_ENOUGH_GOLD	ゴールドが足りません	
+ACCESSIBILITY_REWRITE_MERCENARIES_WORKSHOP	作業場、{0} ゴールド	
+ACCESSIBILITY_REWRITE_MERCENARIES_NOTHING_TO_BUILD	今は建設できるものがありません	
+ACCESSIBILITY_REWRITE_MERCENARIES_ALREADY_FULLY_UPGRADED	すでにアップグレード完了です	
+ACCESSIBILITY_REWRITE_MERCENARIES_NOT_UNLOCKED_YET	まだアンロックされていません	
+ACCESSIBILITY_REWRITE_MERCENARIES_NOT_ENOUGH_GOLD_TO_BUILD	ゴールドが足りません	
+ACCESSIBILITY_REWRITE_MERCENARIES_MAILBOX	郵便箱	
+ACCESSIBILITY_REWRITE_MERCENARIES_RENOWN_BALANCE	名声 {0}	
+ACCESSIBILITY_REWRITE_MERCENARIES_CONVERT_COINS	余ったコイン {0} 枚を名声 {1} に変換	
+ACCESSIBILITY_REWRITE_MERCENARIES_NO_SURPLUS_COINS	変換できる余ったコインはありません	
+ACCESSIBILITY_REWRITE_MERCENARIES_CONFIRM_CONVERSION	余ったコイン {0} 枚を名声 {1} に変換しますか？これは元に戻せません。もう一度 {2} を押すと変換します。	
+ACCESSIBILITY_REWRITE_REWARD_MERCENARY_COINS	{1} のコイン {0} 枚	
+ACCESSIBILITY_REWRITE_MERCENARIES_PLUS_EXPERIENCE	{0}: 経験値プラス {1}	
+ACCESSIBILITY_REWRITE_MERCENARIES_PLUS_EXPERIENCE_LEVEL_UP	{0}: 経験値プラス {1}、レベル {2} になりました。	
+ACCESSIBILITY_REWRITE_MERCENARIES_ROLE_PROTECTOR	守護者	
+ACCESSIBILITY_REWRITE_MERCENARIES_ROLE_FIGHTER	闘士	
+ACCESSIBILITY_REWRITE_MERCENARIES_ROLE_CASTER	術者	
+ACCESSIBILITY_REWRITE_MERCENARIES_ORDER	行動順: {0}	
+ACCESSIBILITY_REWRITE_MERCENARIES_ORDER_TIE	同順: {0}	
+ACCESSIBILITY_REWRITE_MERCENARIES_ROLE_DAMAGE	{0} はこの対象に2倍のダメージを与えます	
+ACCESSIBILITY_REWRITE_MERCENARIES_WILL_USE	{0} を使用予定、速度 {1}	
+ACCESSIBILITY_REWRITE_MERCENARIES_MERCENARY_WILL_USE	{0} は {1} を使用予定、速度 {2}	
+ACCESSIBILITY_REWRITE_MERCENARIES_WILL_USE_ON	{0}、対象 {1}	
+ACCESSIBILITY_REWRITE_MERCENARIES_NODE_AVAILABLE	利用可能	
+ACCESSIBILITY_REWRITE_MERCENARIES_NODE_LOST	敗北	
+ACCESSIBILITY_REWRITE_MERCENARIES_DEFEATED	撃破	
+ACCESSIBILITY_REWRITE_BOOK_CHAPTER_MISSING	この章を所有していません	
+ACCESSIBILITY_REWRITE_BOOK_UNLOCK_ONE	この章をアンロック	
+ACCESSIBILITY_REWRITE_BOOK_UNLOCK_REST	残りの章をアンロック	
+ACCESSIBILITY_REWRITE_ADVENTURE_PRIZE	報酬、{0}	
+ACCESSIBILITY_REWRITE_ADVENTURE_WING_CHEST	{0} を達成すると {1} を獲得します	
+ACCESSIBILITY_REWRITE_ADVENTURE_WING_NOT_OWNED	この区画を所有していません	
+ACCESSIBILITY_REWRITE_DUNGEON_OPPONENT	{0}、体力 {1}	
+ACCESSIBILITY_REWRITE_DUNGEON_POWER	{0} のヒーローパワーを読む	
+ACCESSIBILITY_REWRITE_DUNGEON_HEALTH	自分のヒーロー、体力 {0}	
+ACCESSIBILITY_REWRITE_DUNGEON_LOOT_NUMBER	{0}、箱 {2} 個中 {1}	
+ACCESSIBILITY_REWRITE_ADVENTURE_LOCKED_BECAUSE	ロック中: {0}	
+ACCESSIBILITY_REWRITE_ADVENTURE_NEW	新規	
+ACCESSIBILITY_REWRITE_ADVENTURE_BOSS_WINS	倒したボス: {0}	
+ACCESSIBILITY_REWRITE_ADVENTURE_RUN_WINS	勝利数: {0}	
+ACCESSIBILITY_REWRITE_DUNGEON_RUN_OVER	冒険終了、{1} 体中 {0} 体を撃破	
+ACCESSIBILITY_REWRITE_ARENA_DRAFT_COUNT	カード {1} 枚中 {0} 枚を選択	
+ACCESSIBILITY_REWRITE_ARENA_RESULT	闘技場の報酬	
+ACCESSIBILITY_REWRITE_DECK_READ_CURVE	マナカーブとヒーローパワー	
+ACCESSIBILITY_REWRITE_ARENA_UNDERGROUND_LOCKED	{0}: アンロックまで {2} 勝中 {1} 勝。	
+ACCESSIBILITY_REWRITE_ARENA_FAVOR_ODDS	{0}、確率 {1} パーセント	
+ACCESSIBILITY_REWRITE_ARENA_LEGENDARY_PACKAGE	闘技場のレジェンドパッケージ	
+ACCESSIBILITY_REWRITE_ARENA_FIRST_CLASS	1つ目のクラスのヒーローパワーを選んでください	
+ACCESSIBILITY_REWRITE_ARENA_SECOND_CLASS	2つ目のクラスのヒーローを選んでください	
+ACCESSIBILITY_REWRITE_ARENA_NEW_PICK	新しいカード {1} 枚中 {0}	
+ACCESSIBILITY_REWRITE_ARENA_CHOICE_HELP	{0} でマナカーブとヒーローパワーを読みます。{1} で戻ります。	
+ACCESSIBILITY_REWRITE_BRAWL_INVITE_FRIEND	フレンドを味方として招待	
+ACCESSIBILITY_REWRITE_BRAWL_ALREADY_EARNED	報酬は獲得済みです。	
+ACCESSIBILITY_REWRITE_BRAWL_ENTER_WITH_GOLD	{0} ゴールドで参加	
+ACCESSIBILITY_REWRITE_BRAWL_NOT_ENOUGH_GOLD	参加には {0} ゴールドかかります。ゴールドが足りません	
+ACCESSIBILITY_REWRITE_BRAWL_ENTER_WITH_RUNESTONES	{0} ルーンストーンで参加	
+ACCESSIBILITY_REWRITE_BRAWL_NOT_ENOUGH_RUNESTONES	参加には {0} ルーンストーンかかります。ルーンストーンが足りません	
+ACCESSIBILITY_REWRITE_BRAWL_CONFIRM_GOLD	{0} ゴールドを使って参加しますか？	
+ACCESSIBILITY_REWRITE_SHOP_YES_SPEND_GOLD	はい、ゴールドを使う	
+ACCESSIBILITY_REWRITE_BRAWL_CONFIRM_RUNESTONES	{0} ルーンストーンを使って参加しますか？	
+ACCESSIBILITY_REWRITE_SHOP_YES_SPEND_RUNESTONES	はい、ルーンストーンを使う	
+ACCESSIBILITY_REWRITE_GLOBAL_NO	いいえ	
+ACCESSIBILITY_REWRITE_EMOTE_REMOVED	外しました	
+ACCESSIBILITY_REWRITE_EMOTE_REPLACE	{0} がいっぱいです。どのエモートと入れ替えますか？	
+ACCESSIBILITY_REWRITE_EMOTE_SLOT	{0}: {1}	
+ACCESSIBILITY_REWRITE_EMOTE_ADD	{0} に追加	
+ACCESSIBILITY_REWRITE_EMOTE_REMOVE	{0} から外す	
+ACCESSIBILITY_REWRITE_COLLECTION_NEW_COUNT	{0}、新規 {1} 件	
+ACCESSIBILITY_REWRITE_COLLECTION_BATTLEGROUNDS_BROWSE_BOARDS	ボードを閲覧	
+ACCESSIBILITY_REWRITE_COLLECTION_BATTLEGROUNDS_BROWSE_EMOTES	エモートを閲覧	
+ACCESSIBILITY_REWRITE_COLLECTION_BATTLEGROUNDS_BROWSE_PETS	ペットを閲覧	
+ACCESSIBILITY_REWRITE_COLLECTION_RUNES_LOCKED	今はルーンを変更できません	
+ACCESSIBILITY_REWRITE_COLLECTION_RUNES	ルーン: {0}	
+ACCESSIBILITY_REWRITE_COLLECTION_RUNE_EMPTY	空	
+ACCESSIBILITY_REWRITE_COLLECTION_RUNE_SLOT	ルーン {0}: {1}	
+ACCESSIBILITY_REWRITE_COLLECTION_RUNES_NONE	なし	
+ACCESSIBILITY_REWRITE_COLLECTION_RUNE_MISFITS	ルーンに合わないカード {0} 枚	
+ACCESSIBILITY_REWRITE_COLLECTION_RUNES_ALL_FIT	すべてのカードがルーンに合っています	
+ACCESSIBILITY_REWRITE_COLLECTION_RUNE_MISFITS_REMOVED	ルーンに合わないカード {0} 枚を外しました	
+ACCESSIBILITY_REWRITE_COLLECTION_UNUSABLE_CARDS	そのうち {0} 枚は使用できません (未所有、使用禁止、またはルーンに合わない)	
+ACCESSIBILITY_REWRITE_COLLECTION_DECK_COSMETIC_CHOOSE	選ぶ	
+ACCESSIBILITY_REWRITE_COLLECTION_DECK_COSMETIC_HELP	{0} を押してこのデッキで使用します	
+ACCESSIBILITY_REWRITE_CRAFT_OR_UPGRADE	{0} 魔素で作成、または {1} 魔素でゴールデンにアップグレード	
+ACCESSIBILITY_REWRITE_UPGRADE_DONE	ゴールデンにアップグレードしました	
+ACCESSIBILITY_REWRITE_EMOTES_DECK_HELP	{0} を押してエモートを確認または装備します。{1} を押してエモートデッキを管理します	
+ACCESSIBILITY_REWRITE_COLLECTION_FAVORITE_BOARDS_CHANGED	お気に入りのボードを変更しました	
+ACCESSIBILITY_REWRITE_COLLECTION_FAVORITE_REMOVED	お気に入りから外しました	
+ACCESSIBILITY_REWRITE_COLLECTION_REMOVE_RUNE_MISFITS	ルーンに合わないカードを外す ({0})	
+ACCESSIBILITY_REWRITE_COLLECTION_DECK_TRIAL	お試しカードを含みます	
+ACCESSIBILITY_REWRITE_COLLECTION_DECK_COSMETIC	{0}: {1}	
+ACCESSIBILITY_REWRITE_DECK_CURVE_COST	{0} マナ、カード {1} 枚	
+ACCESSIBILITY_REWRITE_DECK_CURVE_HIGH	{0} マナ以上、カード {1} 枚	
+ACCESSIBILITY_REWRITE_DECK_DIFFERENT_COSTS	{0}、異なるコスト {2} 種類中 {1}	
+ACCESSIBILITY_REWRITE_DECK_REPLACE_WITH	{0} を入れ替えるカード	
+ACCESSIBILITY_REWRITE_DECK_SUGGESTION_ADDED	{0} を追加しました	
+ACCESSIBILITY_REWRITE_DECK_RECIPE_PREVIEW	{0} を押しておすすめのカードを読みます	
+ACCESSIBILITY_REWRITE_EMOTE_EMPTY	空	
+ACCESSIBILITY_REWRITE_EMOTE_SWAP	{0} と入れ替え	
+ACCESSIBILITY_REWRITE_EMOTE_MOVE	{0} に移動	
+ACCESSIBILITY_REWRITE_EMOTE_PLACES_HELP	使用中の場所で {0} を押すと、エモートの移動、入れ替え、取り外しができます。空いた場所を埋めるには、{1} を押して所有しているエモートを選びます。	
+ACCESSIBILITY_REWRITE_FAVORITE_UNOWNED	このアイテムを所有していません	
+ACCESSIBILITY_REWRITE_FAVORITE_LAST	お気に入りが最低1つ必要です	
+ACCESSIBILITY_REWRITE_CRAFT_UPGRADE	通常カード {2} 枚のうち1枚を使い、{1} 魔素で {0} をゴールデンにアップグレード	
+ACCESSIBILITY_REWRITE_COLLECTION_DUST_BY_RARITY	{0}、カード {1} 枚、{2} 魔素	
+ACCESSIBILITY_REWRITE_PET_LEVEL	レベル {1} 中 {0}	
+ACCESSIBILITY_REWRITE_PET_MAX_LEVEL	最大レベル	
+ACCESSIBILITY_REWRITE_PET_EXPERIENCE	次のレベルまで経験値 {1} 中 {0}	
+ACCESSIBILITY_REWRITE_PET_SKIN	{0}、レベル {1}	
+ACCESSIBILITY_REWRITE_PET_LAST_FAVORITE_SKIN	スキン1つがお気に入りとして残ります	
+ACCESSIBILITY_REWRITE_DIALOG_CONNECTION_LOST	接続が切れました	
+ACCESSIBILITY_REWRITE_ACHIEVEMENTS_CLAIMING	実績 {0} 件を受け取り中	
+ACCESSIBILITY_REWRITE_JOURNAL_WEB_EVENT	{0}。MODはこのゲーム内ウェブページを読めません。	
+ACCESSIBILITY_REWRITE_QUESTS_GO_TO	{0} に移動	
+ACCESSIBILITY_REWRITE_JOURNAL_BOOK_FAILED	ジャーナルが開きませんでした。メインメニューに戻ります。以前のジャーナルを使うには、そこからもう一度開いてください。	
+ACCESSIBILITY_REWRITE_JOURNAL_NEWS	{0}、{1}	
+ACCESSIBILITY_REWRITE_JOURNAL_TO_CLAIM	受け取り可能 {0} 件	
+ACCESSIBILITY_REWRITE_JOURNAL_NEW	新規	
+ACCESSIBILITY_REWRITE_PROFILE_RATING	レーティング {0}	
+ACCESSIBILITY_REWRITE_PROFILE_LEVEL	レベル {0}	
+ACCESSIBILITY_REWRITE_QUESTS_TAB_HELP	{0} を押して {1} に移動します	
+ACCESSIBILITY_REWRITE_QUESTS_HELP	{0} を押すと、可能な場合クエストの引き直しか破棄をします。{1} を押すと戻ります	
+ACCESSIBILITY_REWRITE_QUESTS_PLACES_HELP	{0} を押すと、クエストをプレイする場所に移動するか、可能な場合は引き直しか破棄をします。{1} を押すと戻ります	
+ACCESSIBILITY_REWRITE_EVENT_LETTER	イベントの手紙を読む	
+ACCESSIBILITY_REWRITE_REWARDS_TRACK_BROWSE	報酬を閲覧	
+ACCESSIBILITY_REWRITE_REWARDS_CLAIMING	報酬 {0} 件を受け取り中	
+ACCESSIBILITY_REWRITE_REWARDS_TRACK_CLAIM_NO_ANSWER	ゲームから報酬が渡されませんでした。もう一度受け取ってください。	
+ACCESSIBILITY_REWRITE_JOURNAL_CONFIRM_KEYS	{0} で選択、{1} で戻ります	
+ACCESSIBILITY_REWRITE_JOURNAL_QUEST_DONE	クエスト達成	
+ACCESSIBILITY_REWRITE_JOURNAL_NEXT_QUEST	新しいクエスト	
+ACCESSIBILITY_REWRITE_STORY_SO_FAR	これまでの物語	
+ACCESSIBILITY_REWRITE_STORY_NEXT	次、{0}	
+ACCESSIBILITY_REWRITE_STORY_NO_ANSWER	ゲームから応答がありませんでした。もう一度お試しください。	
+ACCESSIBILITY_REWRITE_ACHIEVEMENTS_CLAIM_ALL	実績 {0} 件を受け取る	
+ACCESSIBILITY_REWRITE_REWARDS_CLAIMING_HELP	報酬を受け取っています。{0} を押すと停止します	
+ACCESSIBILITY_REWRITE_PROFILE_ARENA	最高記録 {0}、合計 {1}	
+ACCESSIBILITY_REWRITE_REWARDS_TRACK_BROWSE_HELP	左右の矢印キーで報酬を移動します。{0} か {1} で速く移動します。上下の矢印キーで報酬を読みます。{2} で受け取ります。{3} で戻ります	
+ACCESSIBILITY_REWRITE_STORY_SO_FAR_HELP	左右の矢印キーで物語の各部を移動し、上下の矢印キーで読みます。シーンで {0} を押すと再生します。{1} で戻ります	
+ACCESSIBILITY_REWRITE_JOURNAL_PATH_HELP	左右でルートも移動します	
+ACCESSIBILITY_REWRITE_STORY_PATH_CHOICE	{0} を選びますか？この選択は変更できません。{1} で確定、{2} で戻ります	
+ACCESSIBILITY_REWRITE_REWARDS_CLAIMED_SO_FAR	{1} 中 {0}	
+ACCESSIBILITY_REWRITE_QUESTS_NO_REROLLS	このクエストはもう引き直せません	
+ACCESSIBILITY_REWRITE_NEWS_PAGE	メッセージ {1} 件中 {0}	
+ACCESSIBILITY_REWRITE_NEWS_NEXT	次のメッセージ	
+ACCESSIBILITY_REWRITE_NEWS_VISIT	Hearthstoneで開く	
+ACCESSIBILITY_REWRITE_NEWS_BROWSER	ブラウザーで {0} を開く	
+ACCESSIBILITY_REWRITE_NEWS_PREVIOUS	前のメッセージ	
+ACCESSIBILITY_REWRITE_REWARD_MERCENARY_NEW_ABILITY_NAMED	{0}: 新しい能力、{1}	
+ACCESSIBILITY_REWRITE_REWARD_MERCENARY_NEW_ABILITY	{0}: 新しい能力	
+ACCESSIBILITY_REWRITE_REWARD_MERCENARY_EQUIPMENT_NAMED	{0}: 装備、{1}	
+ACCESSIBILITY_REWRITE_REWARD_MERCENARY_EQUIPMENT	{0}: 装備	
+ACCESSIBILITY_REWRITE_REWARD_RENOWN	名声 {0}	
+ACCESSIBILITY_REWRITE_REWARD_RANDOM_MERCENARY	ランダムな傭兵	
+ACCESSIBILITY_REWRITE_REWARD_A_MERCENARY	傭兵1人	
+ACCESSIBILITY_REWRITE_REWARD_MERCENARY	傭兵: {0}	
+ACCESSIBILITY_REWRITE_REWARD_A_RANDOM_MERCENARY	ランダムな傭兵1人	
+ACCESSIBILITY_REWRITE_REWARD_RANDOM_MERCENARIES	ランダムな傭兵 {0} 人	
+ACCESSIBILITY_REWRITE_REWARD_MERCENARY_EXPERIENCE	経験値 {0}	
+ACCESSIBILITY_REWRITE_REWARD_EQUIPMENT	装備	
+ACCESSIBILITY_REWRITE_REWARD_MERCENARIES_PACKS	傭兵パック {0} 個	
+ACCESSIBILITY_REWRITE_REWARD_A_BOARD_SKIN	バトルグラウンドのボードスキン1個	
+ACCESSIBILITY_REWRITE_REWARD_BOARD_SKINS	バトルグラウンドのボードスキン {0} 個	
+ACCESSIBILITY_REWRITE_REWARD_TRACK_EXPERIENCE	報酬トラックの経験値 {0}	
+ACCESSIBILITY_REWRITE_REWARD_A_PET_SKIN	ペットスキン1個	
+ACCESSIBILITY_REWRITE_REWARD_PET_SKIN	{0}、{1} のスキン	
+ACCESSIBILITY_REWRITE_REWARD_RANDOM_RARITY_CARDS	ランダムな{1}カード {0} 枚	
+ACCESSIBILITY_REWRITE_REWARD_RANDOM_CARDS	ランダムなカード {0} 枚	
+ACCESSIBILITY_REWRITE_STORY_AUTOPLAY_OFF	自動再生オフ	
+ACCESSIBILITY_REWRITE_STORY_AUTOPLAY_ON	自動再生オン	
+ACCESSIBILITY_REWRITE_STORY_SCENE_KEYS	{0} で次のセリフ、{1} で自動再生、{2} か {3} でシーンをスキップします。{4} でセリフを繰り返します。上下で話者とセリフを読みます。	
+ACCESSIBILITY_REWRITE_REWARDS_TRACK_BONUS_CLAIMED	レベル {0} まで受け取り済み	
+ACCESSIBILITY_REWRITE_REWARDS_TRACK_REQUIRES_PASS	{0} が必要です	
+ACCESSIBILITY_REWRITE_REWARDS_TRACK_PART_REWARD	レベル {0}、{1}: {2}	
+ACCESSIBILITY_REWRITE_REWARDS_TRACK_REWARD	レベル {0}: {1}	
+ACCESSIBILITY_REWRITE_PLAY_STILL_CANCELLING	対戦の検索をまだキャンセル中です。少し待ってからもう一度お試しください。	
+ACCESSIBILITY_REWRITE_RANK_CURRENT_CHEST	{0}、自分の宝箱	
+ACCESSIBILITY_REWRITE_MERCENARIES_MODE_NAME	傭兵	
+ACCESSIBILITY_REWRITE_MERCENARIES_DOWNLOAD_NEEDED	傭兵モードには追加のゲームデータのダウンロードが必要です。もう一度Enterを押すとダウンロードを開始します。	
+ACCESSIBILITY_REWRITE_MERCENARIES_DOWNLOAD_STARTED	ダウンロードを開始しました。数分後にこのメニューに戻り、もう一度傭兵を選んでください。	
+ACCESSIBILITY_REWRITE_MERCENARIES_STILL_DOWNLOADING	傭兵モードはまだダウンロード中です。数分後にもう一度お試しください。	
+ACCESSIBILITY_REWRITE_MENU_BADGE	{0}、新規	
+ACCESSIBILITY_REWRITE_TREASURES_FINISHED	{0}、達成済み	
+ACCESSIBILITY_REWRITE_TREASURES_ENDING	{0}、まもなく終了	
+ACCESSIBILITY_REWRITE_FRIENDS_SOLOS_RATING	{0} ソロのレーティング {1}	
+ACCESSIBILITY_REWRITE_FRIENDS_DUOS_RATING	{0} デュオのレーティング {1}	
+ACCESSIBILITY_REWRITE_OPTIONS_MOD_OPTIONS	MODオプション	
+ACCESSIBILITY_REWRITE_OPTIONS_BG_NEWS_OFF	バトルグラウンドの順位表の読み上げオフ	
+ACCESSIBILITY_REWRITE_OPTIONS_BG_NEWS_ON	バトルグラウンドの順位表の読み上げオン	
+ACCESSIBILITY_REWRITE_BACKGROUND_HEAR_LIVE	バックグラウンド読み上げ、話し続ける	
+ACCESSIBILITY_REWRITE_BACKGROUND_REPLAY	バックグラウンド読み上げ、戻ったときに聞き逃した内容を読む	
+ACCESSIBILITY_REWRITE_BACKGROUND_QUIET	バックグラウンド読み上げ、聞き逃した内容は省略	
+ACCESSIBILITY_MAC_KEYS	キーボード配列:	
+ACCESSIBILITY_REWRITE_OPTIONS_CHANGE_MESSAGES	MODの読み上げ内容を変更	
+ACCESSIBILITY_REWRITE_OPTIONS_CHECK_FOR_UPDATE	Hearthstone Maccessの新しいバージョンを確認	
+ACCESSIBILITY_REWRITE_OPTIONS_REPAIR	Hearthstone Maccessを修復	
+ACCESSIBILITY_REWRITE_OPTIONS_KEYS_NOW_WINDOWS	Windowsのキーボード配列。Control+Fで検索、Control+Cでコピーします。OptionとAltはシステム用に予約されています。	
+ACCESSIBILITY_REWRITE_OPTIONS_KEYS_NOW_MAC	Macのキーボード配列。Option+Fで検索します。Optionと矢印キーはHome、End、Page Up、Page Downです。Command+Cでコピーします。Controlだけを押すと読み上げを止めます。	
+ACCESSIBILITY_REWRITE_OPTIONS_ANNOUNCEMENTS	読み上げ	
+ACCESSIBILITY_REWRITE_OPTIONS_LOGS	ログ	
+ACCESSIBILITY_REWRITE_OPTIONS_SEND_LOG	ログ付きで不具合を報告	
+ACCESSIBILITY_REWRITE_OPTIONS_EDITOR_IN_MATCH	対戦中です。エディターを開いている間もターンの時間は進みます	
+ACCESSIBILITY_REWRITE_OPTIONS_OPEN_EDITOR_ANYWAY	それでもエディターを開く	
+ACCESSIBILITY_REWRITE_OPTIONS_UPDATE_IN_MATCH	対戦中です。新しいバージョンがあり更新を選ぶと、Hearthstoneが再起動し、対戦に負ける可能性があります	
+ACCESSIBILITY_REWRITE_OPTIONS_CHECK_ANYWAY	それでも確認する	
+ACCESSIBILITY_REWRITE_OPTIONS_REPAIR_IN_MATCH	Hearthstone Maccessは、対戦を離れるか、対戦の検索をキャンセルした後に修復できます。	
+ACCESSIBILITY_REWRITE_OPTIONS_OPEN_REPAIR_GLACIER	Glacierで修復ダイアログを開いています。	
+ACCESSIBILITY_REWRITE_OPTIONS_OPEN_REPAIR	修復ダイアログを開いています。	
+ACCESSIBILITY_REWRITE_OPTIONS_OPEN_REPAIR_WINDOWS	修復ダイアログを開いています。先にWindowsが管理者権限を求めます。	
+ACCESSIBILITY_REWRITE_OPTIONS_APP_MISSING_REPAIR	Hearthstone Maccessアプリが見つかりません。Hearthstoneを終了し、ダウンロードしたインストーラーをもう一度開いて、Repair Hearthstone Maccessを選んでください。	
+ACCESSIBILITY_REWRITE_OPTIONS_GLACIER_DIDNT_OPEN	Glacierが開きませんでした。アプリケーションフォルダーからGlacierを開いてください。Hearthstone Maccessはライブラリにあります。	
+ACCESSIBILITY_REWRITE_OPTIONS_GLACIER_DIDNT_OPEN_WINDOWS	Glacierが開きませんでした。スタートメニューからGlacierを開いてください。Hearthstone Maccessはライブラリにあります。	
+ACCESSIBILITY_REWRITE_OPTIONS_APP_WINDOWS_ERROR	Hearthstone Maccessアプリを開けませんでした (Windowsエラー {0})	
+ACCESSIBILITY_REWRITE_OPTIONS_APP_NO_ADMIN	Hearthstone Maccessアプリが開きませんでした。Windowsが管理者権限を与えませんでした	
+ACCESSIBILITY_REWRITE_OPTIONS_APP_DIDNT_OPEN	Hearthstone Maccessアプリを開けませんでした	
+ACCESSIBILITY_REWRITE_OPTIONS_CHECKING_GLACIER	GlacierでHearthstone Maccessの新しいバージョンを確認しています。	
+ACCESSIBILITY_REWRITE_OPTIONS_CHECKING_WINDOWS	Hearthstone Maccessの新しいバージョンを確認しています。先にWindowsが管理者権限を求めます。	
+ACCESSIBILITY_REWRITE_OPTIONS_APP_MISSING_CHECK_WINDOWS	Hearthstone Maccessアプリが、Hearthstoneフォルダー内のAccessibilityフォルダーにありません。解凍したフォルダーからHearthstone Maccess.exeを開き、Check for updatesを選んでください。	
+ACCESSIBILITY_REWRITE_OPTIONS_CHECKING	Hearthstone Maccessの新しいバージョンを確認しています。	
+ACCESSIBILITY_REWRITE_OPTIONS_APP_MISSING_CHECK	Hearthstone Maccessアプリが、Hearthstoneフォルダー内のAccessibilityフォルダーにありません。新しいバージョンを確認するには、保管場所から開いてください。	
+ACCESSIBILITY_REWRITE_OPTIONS_SEND_LOG_ABOUT	他の人の名前、チャット、入力した内容を除いてログを保存しました。ブラウザーでArctic Labsの不具合報告ページが開きます。Arctic Labsのアカウントが必要です。何が起きたかを書き、Log filesボタンを押してください。ログの場所はコピー済みです。開いたウィンドウでCommand+Shift+Gを押し、Command+Vで貼り付け、Returnを押して「開く」を選んでください。報告を送信するまで何も送られません。	
+ACCESSIBILITY_REWRITE_OPTIONS_SEND_LOG_ABOUT_WINDOWS	他の人の名前、チャット、入力した内容を除いてログを保存しました。ブラウザーでArctic Labsの不具合報告ページが開きます。Arctic Labsのアカウントが必要です。何が起きたかを書き、Log filesボタンを押してください。ログの場所はコピー済みです。開いたウィンドウにControl+Vで貼り付け、Enterを押してください。報告を送信するまで何も送られません。	
+ACCESSIBILITY_REWRITE_OPTIONS_SEND_LOG_ABOUT_GLACIER	ログを添付したHearthstone Maccessの不具合報告がブラウザーで開きます。他の人の名前、チャット、入力した内容は含まれません。何が起きたかを書いて送信してください。それまで何も送られません。	
+ACCESSIBILITY_REWRITE_OPTIONS_SEND_LOG_IN_MATCH	対戦中です。ブラウザーを使っている間もターンの時間は進みます	
+ACCESSIBILITY_REWRITE_OPTIONS_SEND_LOG_GO_GLACIER	不具合報告を開く	
+ACCESSIBILITY_REWRITE_OPTIONS_SEND_LOG_GO	ログを保存して不具合報告を開く	
+ACCESSIBILITY_REWRITE_OPTIONS_SEND_LOG_OPENING_GLACIER	不具合報告を開いています。	
+ACCESSIBILITY_REWRITE_OPTIONS_SEND_LOG_FAILED	ログを保存できませんでした	
+ACCESSIBILITY_REWRITE_OPTIONS_SEND_LOG_OPENING	ログを保存しました。不具合報告を開いています。	
+ACCESSIBILITY_REWRITE_OPTIONS_SEND_LOG_NO_BROWSER	ブラウザーが開きませんでした。不具合報告ページのアドレスはコピー済みです。ブラウザーに貼り付けてください。ログは {0} に保存されています。	
+ACCESSIBILITY_REWRITE_OPTIONS_OPENING_EDITOR_GLACIER	Glacierでメッセージエディターを開いています。変更は保存するとすぐにゲームに反映されます。	
+ACCESSIBILITY_REWRITE_OPTIONS_OPENING_EDITOR_WINDOWS	メッセージエディターを開いています。先にWindowsが管理者権限を求めます。変更は保存するとすぐにゲームに反映されます。	
+ACCESSIBILITY_REWRITE_OPTIONS_APP_MISSING_EDITOR_WINDOWS	Hearthstone Maccessアプリが、Hearthstoneフォルダー内のAccessibilityフォルダーにありません。解凍したフォルダーからHearthstone Maccess.exeを開き、Change what the mod saysを選んでください。	
+ACCESSIBILITY_REWRITE_OPTIONS_OPENING_EDITOR	メッセージエディターを開いています。変更は保存するとすぐにゲームに反映されます。	
+ACCESSIBILITY_REWRITE_OPTIONS_APP_MISSING_EDITOR	Hearthstone Maccessアプリが、Hearthstoneフォルダー内のAccessibilityフォルダーにありません。保管場所から開き、Change what the mod saysを選んでください。	
+ACCESSIBILITY_REWRITE_OPTIONS_ZONE_NAMES_NOW_SAID	ゾーン名を読み、デュオで盤面を切り替えたときは盤面も読みます	
+ACCESSIBILITY_REWRITE_OPTIONS_ZONE_NAMES_NOW_NOT_BOARDS	ゾーン名を読みますが、デュオで盤面を切り替えたときに誰の盤面かは読みません	
+ACCESSIBILITY_REWRITE_OPTIONS_ZONE_NAMES_NOW_SKIPPED	キーでゾーンに移動したときと、デュオで盤面を切り替えたときは、ゾーン名を省略します。矢印キーでゾーンに入ったときは読みます。	
+ACCESSIBILITY_REWRITE_OPTIONS_TIPS_NOW_SAID	ヒントを読みます	
+ACCESSIBILITY_REWRITE_OPTIONS_TIPS_NOW_SKIPPED	ヒントを省略します。ゲームの吹き出しのヒントと酒場の主人のヒントは読みません。	
+ACCESSIBILITY_REWRITE_OPTIONS_TEAMMATE_NOW_SAID	チームメイトの盤面にいる間、購入、プレイ、売却、選択の内容を読みます	
+ACCESSIBILITY_REWRITE_OPTIONS_TEAMMATE_NOW_SKIPPED	チームメイトの盤面にいる間、購入、プレイ、売却、選択の内容を読みません	
+ACCESSIBILITY_REWRITE_OPTIONS_DEBUG_LOGGING_NOW_OFF	このセッションのデバッグログはオフです	
+ACCESSIBILITY_REWRITE_OPTIONS_DEBUG_LOGGING_NOW_ON	このセッションのデバッグログはオンです	
+ACCESSIBILITY_REWRITE_OPTIONS_KEYS_WINDOWS	キーボード配列: Windows	
+ACCESSIBILITY_REWRITE_OPTIONS_KEYS_MAC	キーボード配列: Mac	
+ACCESSIBILITY_REWRITE_OPTIONS_ZONE_NAMES_SAID	ゾーンに移動したときのゾーン名: 読む	
+ACCESSIBILITY_REWRITE_OPTIONS_ZONE_NAMES_NOT_BOARDS	ゾーンに移動したときのゾーン名: 読む、誰の盤面かは省略	
+ACCESSIBILITY_REWRITE_OPTIONS_ZONE_NAMES_SKIPPED	ゾーンに移動したときのゾーン名: 省略	
+ACCESSIBILITY_REWRITE_OPTIONS_TIPS_SAID	ヒント: 読む	
+ACCESSIBILITY_REWRITE_OPTIONS_TIPS_SKIPPED	ヒント: 省略	
+ACCESSIBILITY_REWRITE_OPTIONS_TEAMMATE_SAID	デュオのチームメイトの行動: 読む	
+ACCESSIBILITY_REWRITE_OPTIONS_TEAMMATE_SKIPPED	デュオのチームメイトの行動: 省略	
+ACCESSIBILITY_REWRITE_OPTIONS_DEBUG_LOGGING_OFF	デバッグログ: オフ	
+ACCESSIBILITY_REWRITE_OPTIONS_DEBUG_LOGGING_ON	デバッグログ: オン	
+ACCESSIBILITY_REWRITE_OPTIONS_SPEECH	音声	
+ACCESSIBILITY_REWRITE_OPTIONS_ADJUST_SPEED	左右の矢印キーで速度を調整します	
+ACCESSIBILITY_REWRITE_OPTIONS_ADJUST_PITCH	左右の矢印キーで高さを調整します	
+ACCESSIBILITY_REWRITE_OPTIONS_RESET_VOICE	速度、音量、高さをリセット	
+ACCESSIBILITY_REWRITE_OPTIONS_ADJUST_WAIT	左矢印キーで間を短く、右矢印キーで途切れを少なくします	
+ACCESSIBILITY_REWRITE_OPTIONS_VOICE	声: {0}	
+ACCESSIBILITY_REWRITE_OPTIONS_VOICES	声の一覧	
+ACCESSIBILITY_REWRITE_OPTIONS_OTHER_LANGUAGES	その他の言語	
+ACCESSIBILITY_REWRITE_PACK_RARITY_GLOW	{0}、{1}の光	
+ACCESSIBILITY_REWRITE_PACKS_OPEN_FAILED	パックが開きませんでした。Enterを押してもう一度お試しください	
+ACCESSIBILITY_REWRITE_PACKS_ONE_AT_A_TIME	このパックは1つずつ開封します。Enterを押すと1つ開封します	
+ACCESSIBILITY_REWRITE_POPUP_UNREADABLE	Hearthstone Maccessが読めないポップアップが表示されています	
+ACCESSIBILITY_REWRITE_POPUP_UNREADABLE_NAMED	Hearthstone Maccessが読めないポップアップが表示されています: {0}	
+ACCESSIBILITY_REWRITE_POPUP_PRESS_ENTER_TO_CLICK_AWAY	{0}。Enterを押して閉じます	
+ACCESSIBILITY_REWRITE_POPUP_A_REWARD	報酬	
+ACCESSIBILITY_REWRITE_TERMINAL_ERROR_CODE	エラーコード {0}	
+ACCESSIBILITY_REWRITE_BLACKMARKET_CLOSED	市場は閉まっています	
+ACCESSIBILITY_REWRITE_BLACKMARKET_BALANCE	使える残高は {0} です	
+ACCESSIBILITY_REWRITE_BLACKMARKET_ITEM	アイテム	
+ACCESSIBILITY_REWRITE_BLACKMARKET_COSTS	コスト {0}	
+ACCESSIBILITY_REWRITE_BLACKMARKET_LOCKED	ロック中	
+ACCESSIBILITY_REWRITE_MARKET_CAN_OFFER	値段を提示できます	
+ACCESSIBILITY_REWRITE_BLACKMARKET_CONTAINS	内容 {0}	
+ACCESSIBILITY_REWRITE_BLACKMARKET_SOLD_OUT	売り切れ	
+ACCESSIBILITY_REWRITE_BLACKMARKET_CANT_BUY	今は購入できません	
+ACCESSIBILITY_REWRITE_BLACKMARKET_NEEDS	{0} が必要です。所持数は {1} です	
+ACCESSIBILITY_REWRITE_MARKET_TOTAL	{1} 個中 {0} 個を {2} で購入しますか？	
+ACCESSIBILITY_REWRITE_MARKET_OFFER	残高 {0} をすべて提示して {2} 個中 {1} 個を購入しますか？通常価格は {3} です	
+ACCESSIBILITY_REWRITE_BLACKMARKET_BOUGHT	{0} を購入しました	
+ACCESSIBILITY_REWRITE_MARKET_CONFIRM_HELP	{0} で確定、{1} でキャンセルします	
+ACCESSIBILITY_REWRITE_MARKET_QUANTITY_HELP	{0} と {1} で数量を変更し、{2} で確定、{3} でキャンセルします	
+ACCESSIBILITY_REWRITE_SHOP_BOUGHT	購入しました	
+ACCESSIBILITY_REWRITE_SHOP_CHAIN_STEP	{0}、ステップ {2} 中 {1}	
+ACCESSIBILITY_REWRITE_SHOP_CHAIN_TITLE	連続オファー	
+ACCESSIBILITY_REWRITE_SHOP_UNAVAILABLE	利用できません	
+ACCESSIBILITY_REWRITE_DARKMOON_NONE	今はダークムーン・フェアの秘宝はありません	
+ACCESSIBILITY_REWRITE_DARKMOON_OFFLINE	ダークムーン・フェアの秘宝にはオンライン接続が必要です	
+ACCESSIBILITY_REWRITE_DARKMOON_NO_ROLL	抽選なし	
+ACCESSIBILITY_REWRITE_DARKMOON_ROLL_FAILED	抽選できませんでした	
+ACCESSIBILITY_REWRITE_DARKMOON_OTHER_TREASURES	その他の秘宝	
+ACCESSIBILITY_REWRITE_DARKMOON_TOP_PRIZE	大当たり	
+ACCESSIBILITY_REWRITE_DARKMOON_RARE_PRIZE	レア賞品	
+ACCESSIBILITY_REWRITE_DARKMOON_OWNED	所有済み	
+ACCESSIBILITY_REWRITE_DARKMOON_CHANCE	確率 {0}	
+ACCESSIBILITY_REWRITE_DARKMOON_PRIZES_OWNED	賞品 {1} 個中 {0} 個を所有しています	
+ACCESSIBILITY_REWRITE_DARKMOON_ENDED	{0}、終了: この画面を離れる前が最後の抽選の機会です	
+ACCESSIBILITY_REWRITE_DARKMOON_ENDS_IN_DAYS	あと {0} 日で終了	
+ACCESSIBILITY_REWRITE_DARKMOON_ENDS_IN_HOURS	あと {0} 時間で終了	
+ACCESSIBILITY_REWRITE_DARKMOON_ENDS_IN_MINUTES	あと {0} 分で終了	
+ACCESSIBILITY_REWRITE_DARKMOON_ROLL	抽選	
+ACCESSIBILITY_REWRITE_DARKMOON_ROLL_EVERY_PRIZE	抽選: すべての賞品を所有しています	
+ACCESSIBILITY_REWRITE_DARKMOON_ROLL_ROLLING	抽選: 抽選中	
+ACCESSIBILITY_REWRITE_DARKMOON_ROLL_NOT_AVAILABLE	抽選: 今は利用できません	
+ACCESSIBILITY_REWRITE_DARKMOON_ROLL_FREE	無料で抽選	
+ACCESSIBILITY_REWRITE_DARKMOON_ROLL_PAID_IN_SHOP	抽選: ここではなくショップで支払います	
+ACCESSIBILITY_REWRITE_DARKMOON_ROLL_COST	{0} ルーンストーンで抽選 (所持数 {1})	
+ACCESSIBILITY_REWRITE_DARKMOON_ROLL_COST_NOT_ENOUGH	{0} ルーンストーンで抽選: 所持数は {1} で足りません	
+ACCESSIBILITY_REWRITE_DARKMOON_ALREADY_ROLLING	すでに抽選中です	
+ACCESSIBILITY_REWRITE_DARKMOON_EVERY_PRIZE	この秘宝の賞品をすべて所有しています	
+ACCESSIBILITY_REWRITE_DARKMOON_CANT_ROLL	今は抽選できません	
+ACCESSIBILITY_REWRITE_DARKMOON_NOT_RUNESTONES	この抽選はルーンストーンで支払わないため、ここからは行えません	
+ACCESSIBILITY_REWRITE_DARKMOON_NEED_RUNESTONES	抽選には {0} ルーンストーンが必要です。所持数は {1} です	
+ACCESSIBILITY_REWRITE_DARKMOON_STILL_LOADING	まだ読み込み中です。少し待ってからもう一度お試しください	
+ACCESSIBILITY_REWRITE_DARKMOON_ROLLING	抽選中	
+ACCESSIBILITY_REWRITE_DARKMOON_TREASURES	ダークムーン・フェアの秘宝	
+ACCESSIBILITY_REWRITE_DARKMOON_TREASURE_OWNED	{0}、{2} 個中 {1} 個を所有	
+ACCESSIBILITY_REWRITE_DARKMOON_TREASURE_SHOWING	{0}、表示中	
+ACCESSIBILITY_REWRITE_DARKMOON_WAIT_FOR_ROLL	抽選が終わるまでお待ちください	
+ACCESSIBILITY_REWRITE_DARKMOON_LOADING_TREASURE	{0} を読み込み中	
+ACCESSIBILITY_REWRITE_SHOP_FREE	無料	
+ACCESSIBILITY_REWRITE_SHOP_MARKDOWN	{0}、以前は {1}	
+ACCESSIBILITY_REWRITE_SHOP_END_SOON	残り1時間未満	
+ACCESSIBILITY_REWRITE_SHOP_END_HOURS	残り {0} 時間	
+ACCESSIBILITY_REWRITE_SHOP_END_DAYS	残り {0} 日	
+ACCESSIBILITY_REWRITE_SHOP_TOKENS	バトルグラウンド・トークンを読む	
+ACCESSIBILITY_REWRITE_SHOP_TICKETS	酒場チケットを読む	
+ACCESSIBILITY_REWRITE_SHOP_REWARD_CHOICE	報酬を選んでください	
+ACCESSIBILITY_REWRITE_SHOP_PRICE_UNSURE	購入していません。価格がゴールド、ルーンストーン、アーケインオーブのいずれかであることを、Hearthstone Maccessが確認できませんでした	
+ACCESSIBILITY_REWRITE_SHOP_CONFIRM_PURCHASE	{0}？	
+ACCESSIBILITY_REWRITE_CHAT_HISTORY_EMPTY	Hearthstoneの起動後、メッセージはありません	
+ACCESSIBILITY_REWRITE_CHAT_HISTORY_NAME	チャット履歴	
+ACCESSIBILITY_REWRITE_CHAT_HISTORY_COPIED	コピーしました	
+ACCESSIBILITY_REWRITE_CHAT_HISTORY_HELP	上矢印か {4} で前のメッセージ、下矢印か {5} で次のメッセージに移動します。{3} で選択を動かさずに最後まで読みます。{0} で返信、{1} でメッセージをコピー、{2} でチャット履歴を閉じます	
+ACCESSIBILITY_REWRITE_FRIENDS_STOP_SPECTATING	観戦をやめる	
+ACCESSIBILITY_REWRITE_FRIENDS_CHALLENGE_MERCENARIES	傭兵の対戦を申し込む	
+ACCESSIBILITY_REWRITE_FRIENDS_NOT_WATCHING	{0} が観戦をやめました	
+ACCESSIBILITY_REWRITE_FRIENDS_INVITED_TO_WATCH	{0} を自分のゲームの観戦に招待しました	
+ACCESSIBILITY_REWRITE_FRIENDS_CANCEL_INVITE	パーティーへの招待を取り消す	
+ACCESSIBILITY_REWRITE_FRIENDS_SIGN_IN	フレンドの通知、オンラインのみ	
+ACCESSIBILITY_REWRITE_FRIENDS_PRESENCE_OFF	フレンドの通知、オフ	
+ACCESSIBILITY_REWRITE_FRIENDS_SIGN_IN_OUT	フレンドの通知、オンラインとオフライン	
+ACCESSIBILITY_REWRITE_FRIENDS_NEW_CHATS	{0}、未読の会話 {1} 件	
+ACCESSIBILITY_REWRITE_OPTIONS_FRIENDS_BY_NAME	フレンドリストの順序: 名前順	
+ACCESSIBILITY_REWRITE_OPTIONS_FRIENDS_BY_RECENT	フレンドリストの順序: 最近対戦または会話した順	
+ACCESSIBILITY_REWRITE_OPTIONS_FRIENDS_BY_GAME	フレンドリストの順序: Hearthstoneをプレイ中の人が先	
+ACCESSIBILITY_REWRITE_FRIENDS_CANT_INVITE_BATTLEGROUNDS	今は {0} をバトルグラウンドに招待できません	
+ACCESSIBILITY_REWRITE_RAF_RECRUIT	{0}、レベル {1}	
+ACCESSIBILITY_REWRITE_RAF_PACKS_EARNED	パック {1} 個中 {0} 個を獲得	
+ACCESSIBILITY_REWRITE_UNREAD_FRIEND	{0}、未読メッセージ	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_PARTY_SWAP_TIP	パーティーを別のチームに分けるには、{0} を選んでから、プレイヤーで {1} を押します	
+ACCESSIBILITY_REWRITE_SILENT_SCREEN	Hearthstone Maccessはこの画面を読んでいません。	
+ACCESSIBILITY_REWRITE_GAME_SPEED_SLOWEST	ゲームスピード {0}、最も遅い	
+ACCESSIBILITY_REWRITE_GAME_SPEED_FASTEST	ゲームスピード {0}、最も速い	
+ACCESSIBILITY_REWRITE_TEXT_BOX_DELETED	{0} を削除	
+ACCESSIBILITY_REWRITE_TEXT_BOX_UNSELECTED	{0} の選択を解除	
+ACCESSIBILITY_REWRITE_TEXT_BOX_START	テキストの先頭	
+ACCESSIBILITY_REWRITE_TEXT_BOX_END	テキストの末尾	
+ACCESSIBILITY_REWRITE_TEXT_BOX_COPIED	コピーしました	
+ACCESSIBILITY_REWRITE_TEXT_BOX_CUT	切り取りました	
+ACCESSIBILITY_REWRITE_TEXT_BOX_BLANK	空白	
+ACCESSIBILITY_REWRITE_TEXT_BOX_PASSWORD_STARS	アスタリスク {0} 個	
+ACCESSIBILITY_REWRITE_TEXT_BOX_PASSWORD_STAR	アスタリスク	
+ACCESSIBILITY_REWRITE_TEXT_BOX_SELECTED	{0} を選択	
+ACCESSIBILITY_REWRITE_TEXT_BOX_CHARACTERS	{0} 文字	
+ACCESSIBILITY_REWRITE_TEXT_BOX_CAPITAL	大文字 {0}	
+ACCESSIBILITY_REWRITE_TEXT_BOX_SPACE	スペース	
+ACCESSIBILITY_REWRITE_TEXT_BOX_PERIOD	ピリオド	
+ACCESSIBILITY_REWRITE_TEXT_BOX_COMMA	カンマ	
+ACCESSIBILITY_REWRITE_TEXT_BOX_EXCLAMATION_MARK	感嘆符	
+ACCESSIBILITY_REWRITE_TEXT_BOX_QUESTION_MARK	疑問符	
+ACCESSIBILITY_REWRITE_TEXT_BOX_COLON	コロン	
+ACCESSIBILITY_REWRITE_TEXT_BOX_SEMICOLON	セミコロン	
+ACCESSIBILITY_REWRITE_TEXT_BOX_APOSTROPHE	アポストロフィ	
+ACCESSIBILITY_REWRITE_TEXT_BOX_QUOTE	引用符	
+ACCESSIBILITY_REWRITE_TEXT_BOX_DASH	ハイフン	
+ACCESSIBILITY_REWRITE_TEXT_BOX_UNDERSCORE	アンダースコア	
+ACCESSIBILITY_REWRITE_TEXT_BOX_NUMBER_SIGN	シャープ	
+ACCESSIBILITY_REWRITE_TEXT_BOX_AT	アットマーク	
+ACCESSIBILITY_REWRITE_TEXT_BOX_SLASH	スラッシュ	
+ACCESSIBILITY_REWRITE_TEXT_BOX_BACKSLASH	バックスラッシュ	
+ACCESSIBILITY_REWRITE_TEXT_BOX_LEFT_PAREN	左かっこ	
+ACCESSIBILITY_REWRITE_TEXT_BOX_RIGHT_PAREN	右かっこ	
+ACCESSIBILITY_REWRITE_TEXT_BOX_AND	と	
+ACCESSIBILITY_REWRITE_TEXT_BOX_PLUS	プラス	
+ACCESSIBILITY_REWRITE_TEXT_BOX_EQUALS	イコール	
+ACCESSIBILITY_REWRITE_TEXT_BOX_STAR	アスタリスク	
+ACCESSIBILITY_REWRITE_TEXT_BOX_PERCENT	パーセント	
+ACCESSIBILITY_REWRITE_TEXT_BOX_DOLLAR	ドル	
+ACCESSIBILITY_REWRITE_TEXT_BOX_NEW_LINE	改行	
+ACCESSIBILITY_REWRITE_TEXT_BOX_TAB	タブ	
+ACCESSIBILITY_REWRITE_TEXT_BOX_NOTHING_SELECTED	何も選択されていません	
+ACCESSIBILITY_REWRITE_TEXT_BOX_NOTHING_TO_UNDO	元に戻す操作はありません	
+ACCESSIBILITY_REWRITE_TEXT_BOX_NOTHING_TO_REDO	やり直す操作はありません	
+ACCESSIBILITY_REWRITE_TEXT_BOX_HELP_MAC_WINDOWS	左右の矢印キーで1文字ずつ、Controlを押しながらで単語ごとに移動します。上下の矢印キーで全体を読みます。Shiftを押しながら移動すると選択します。Control + Backspaceで単語を削除します。Command + Aですべて選択、Command + Cでコピー、Command + Xで切り取り、Command + Vで貼り付け、Command + Zで元に戻します。終わったらEnterを、キャンセルするにはEscapeを押します	
+ACCESSIBILITY_REWRITE_TEXT_BOX_HELP_MAC	左右の矢印キーで1文字ずつ、Optionを押しながらで単語ごとに移動します。上下の矢印キーで全体を読みます。Shiftを押しながら移動すると選択します。Option + Backspaceで単語を削除します。Command + Aですべて選択、Command + Cでコピー、Command + Xで切り取り、Command + Vで貼り付け、Command + Zで元に戻します。終わったらEnterを、キャンセルするにはEscapeを押します	
+ACCESSIBILITY_REWRITE_TEXT_BOX_HELP_WINDOWS	左右の矢印キーで1文字ずつ、Controlを押しながらで単語ごとに移動します。上下の矢印キーで全体を読みます。Shiftを押しながら移動すると選択します。Control + Backspaceで単語を削除します。Control + Aですべて選択、Control + Cでコピー、Control + Xで切り取り、Control + Vで貼り付け、Control + Zで元に戻します。終わったらEnterを、キャンセルするにはEscapeを押します	
+ACCESSIBILITY_REWRITE_GLOBAL_PROBLEM_CANCELLED	Hearthstone Maccessで問題が発生したため、操作を取り消しました	
+ACCESSIBILITY_REWRITE_GLOBAL_PROBLEM_POPUP	Hearthstone Maccessでこのポップアップの読み上げに問題が発生したため、読み上げを中止しました	
+ACCESSIBILITY_REWRITE_GLOBAL_PROBLEM_SCREEN	Hearthstone Maccessでこの画面に問題が発生しました。動かない場合は、戻ってからもう一度開いてください	
+ACCESSIBILITY_REWRITE_FRIENDS_SOCIAL_MENU_UNAVAILABLE	ソーシャルメニューは今は利用できません。	
+ACCESSIBILITY_REWRITE_KEY_WITH_OPTION	Option + {0}	
+ACCESSIBILITY_REWRITE_KEY_WITH_COMMAND	Command + {0}	
+ACCESSIBILITY_SCREEN_CHOOSE_CHAPTER_TITLE	章を選んでください	
+ACCESSIBILITY_MODES_TAVERN	酒場	
+ACCESSIBILITY_ACHIEVEMENT_VIEW_COMPLETED	達成済み	
+ACCESSIBILITY_REWRITE_TIME_UNDER_A_MINUTE	1分未満	
+ACCESSIBILITY_REWRITE_TIME_BOTH	{0} {1}	
+ACCESSIBILITY_REWRITE_TIME_DAYS	{0} 日	
+ACCESSIBILITY_REWRITE_TIME_HOURS	{0} 時間	
+ACCESSIBILITY_REWRITE_TIME_MINUTES	{0} 分	
+ACCESSIBILITY_REWRITE_TIME_LEFT	残り {0}	
+ACCESSIBILITY_REWRITE_ACTION_AVAILABILITY_UNKNOWN	この操作が可能か確認できませんでした	
+ACCESSIBILITY_REWRITE_STORY_PROGRESS	{1} 中 {0}	
+ACCESSIBILITY_REWRITE_STORY_PROGRESS_STEPS	現在 {0}、{1} で報酬	
+ACCESSIBILITY_LIST_AND	と	
+ACCESSIBILITY_REWRITE_MENU_LETTERS_HELP	文字キーを押すと、その文字で始まる次の項目に移動します	
+ACCESSIBILITY_REWRITE_MENU_AGAIN_HELP	一番上で上矢印を押すと、メッセージをもう一度聞けます	
+ACCESSIBILITY_REWRITE_DIALOG_BACK_CLOSES	Backspaceで閉じます	
+ACCESSIBILITY_REWRITE_DIALOG_CLOSE	閉じる	
+ACCESSIBILITY_GAMEPLAY_ACTION_FAILED	うまくいきませんでした	
+ACCESSIBILITY_REWRITE_DIALOG_STILL_OPEN	ダイアログはまだ開いています	
+ACCESSIBILITY_REWRITE_POPUP_CHOOSE_BUTTON	このポップアップには閉じるボタンがありません。ボタンのいずれかを選んでください	
+ACCESSIBILITY_GAMEPLAY_CHOOSE_ONE	選ぶ	
+ACCESSIBILITY_GAMEPLAY_NOT_YOUR_TURN	あなたのターンではありません	
+ACCESSIBILITY_GAMEPLAY_CANT_DO_THAT_NOW	今はできません	
+ACCESSIBILITY_GAMEPLAY_CHOICES	選択肢	
+ACCESSIBILITY_STATUS_SELECTED	選択中	
+ACCESSIBILITY_GAMEPLAY_CONFIRM_CHOICES	確定	
+ACCESSIBILITY_GAMEPLAY_WAIT	お待ちください	
+ACCESSIBILITY_GAMEPLAY_NOT_CONFIRMED	ゲームからまだ応答がありません	
+ACCESSIBILITY_GAMEPLAY_INVALID_TARGET	無効な対象です	
+ACCESSIBILITY_GAMEPLAY_MULLIGAN_CONFIRM_REQUESTED	確定中	
+ACCESSIBILITY_GAMEPLAY_FINISH_PROMPT_FIRST	先に現在の操作を完了するか、キャンセルしてください	
+ACCESSIBILITY_GAMEPLAY_END_TURN_NOT_CONFIRMED	ターンはまだ終了していません	
+ACCESSIBILITY_GAMEPLAY_CANCELLED	キャンセルしました	
+ACCESSIBILITY_GAMEPLAY_CANT_CANCEL	キャンセルできません	
+ACCESSIBILITY_GAMEPLAY_LOADING	ゲームを読み込み中です	
+ACCESSIBILITY_REWRITE_HISTORY_CLOSED	履歴を閉じました	
+ACCESSIBILITY_REWRITE_HISTORY_EMPTY	まだ何も起きていません	
+ACCESSIBILITY_REWRITE_HISTORY	履歴	
+ACCESSIBILITY_GAMEPLAY_READ_OVERLOADED	オーバーロード {0}	
+ACCESSIBILITY_GAMEPLAY_CHOOSE_AT_LEAST	{0} 個以上選んでください	
+ACCESSIBILITY_GAMEPLAY_PLAY_REJECTED	ゲームがそのプレイを拒否しました	
+ACCESSIBILITY_REWRITE_MAIN_MENU	メインメニュー	
+ACCESSIBILITY_REWRITE_DECK_PICKER	デッキを選んでください	
+ACCESSIBILITY_REWRITE_MODE_PRACTICE	コンピューターと練習	
+ACCESSIBILITY_REWRITE_MODE_CASUAL	カジュアル	
+ACCESSIBILITY_REWRITE_NO_DECKS	デッキがありません	
+ACCESSIBILITY_REWRITE_SEARCHING	対戦を検索中です。Enterを押すとキャンセルします	
+ACCESSIBILITY_REWRITE_MODE	モード: {0}	
+ACCESSIBILITY_REWRITE_DECK	{0}、{1}、{2}	
+ACCESSIBILITY_REWRITE_WILD	ワイルド	
+ACCESSIBILITY_REWRITE_STANDARD	スタンダード	
+ACCESSIBILITY_REWRITE_FIND_REQUESTED	{0} で対戦を検索中	
+ACCESSIBILITY_REWRITE_FIND_NOT_STARTED	検索が始まりませんでした。画面にメッセージが表示されている可能性があります	
+ACCESSIBILITY_REWRITE_PLAY_HELP	モードを選んでから、デッキを選ぶと対戦を始めます	
+ACCESSIBILITY_REWRITE_GAME_FOUND	対戦が見つかりました。読み込み中	
+ACCESSIBILITY_REWRITE_SEARCHING_SHORT	検索中	
+ACCESSIBILITY_REWRITE_SEARCH_CANCELLED	検索をキャンセルしました	
+ACCESSIBILITY_REWRITE_DECK_INCOMPLETE	このデッキは未完成です (カード {0} 枚)	
+ACCESSIBILITY_REWRITE_ALREADY_SEARCHING	すでに対戦を検索中です	
+ACCESSIBILITY_REWRITE_SPEECH_RESTARTED	音声を再起動しました	
+ACCESSIBILITY_REWRITE_OPTIONS_SPEECH_SYSTEM_VOICE_NO_VOICEOVER	音声: システムの声 (VoiceOverは動作していません)	
+ACCESSIBILITY_REWRITE_OPTIONS_SPEECH_SYSTEM_VOICE_PREFERRED	音声: システムの声 (ReturnでVoiceOverに切り替え)	
+ACCESSIBILITY_REWRITE_OPTIONS_SPEECH_VOICEOVER	音声: VoiceOver (Returnでシステムの声に切り替え)	
+ACCESSIBILITY_REWRITE_OPTIONS_WAIT_SHORTER	VoiceOverの待ち時間: {0} パーセント短縮	
+ACCESSIBILITY_REWRITE_OPTIONS_WAIT_LONGER	VoiceOverの待ち時間: {0} パーセント延長	
+ACCESSIBILITY_REWRITE_OPTIONS_WAIT_NORMAL	VoiceOverの待ち時間: 標準	
+ACCESSIBILITY_REWRITE_OPTIONS_WAIT_OFF	VoiceOverの待ち時間: オフ	
+ACCESSIBILITY_REWRITE_SPEECH_SWITCHED_SYSTEM_VOICE_NO_VOICEOVER	システムの声。Shift+F11とShift+F12で速度を変更します。	
+ACCESSIBILITY_REWRITE_SPEECH_SWITCHED_SYSTEM_VOICE	システムの声。読み上げは途切れませんが、点字ディスプレイにはゲームの音声が表示されません。Shift+F11とShift+F12で速度を変更します。	
+ACCESSIBILITY_REWRITE_SPEECH_SWITCHED_NO_VOICEOVER	VoiceOverが動作していないため、システムの声で読み上げます。	
+ACCESSIBILITY_REWRITE_SPEECH_SWITCHED_VOICEOVER	VoiceOverの音声。	
+ACCESSIBILITY_REWRITE_SPEECH_WAIT_OFF	音声の待機はオフです。新しいメッセージはVoiceOverを中断します。	
+ACCESSIBILITY_REWRITE_SPEECH_VOICEOVER_SPEED_UNKNOWN	VoiceOverの速度を読み取れませんでした	
+ACCESSIBILITY_REWRITE_SPEECH_VOICEOVER_SPEED	VoiceOverは毎分約 {0} 語	
+ACCESSIBILITY_REWRITE_SPEECH_WAIT_MINUS	音声の待機、マイナス {0} パーセント。{1}。	
+ACCESSIBILITY_REWRITE_SPEECH_WAIT_PLUS	音声の待機、プラス {0} パーセント。{1}。	
+ACCESSIBILITY_REWRITE_SPEECH_WAIT	音声の待機。{0}。	
+ACCESSIBILITY_REWRITE_SPEECH_SLOWEST	最も遅い、{0}	
+ACCESSIBILITY_REWRITE_SPEECH_FASTEST	最も速い、{0}	
+ACCESSIBILITY_REWRITE_SPEECH_SPEED	速度 {0}	
+ACCESSIBILITY_REWRITE_SPEECH_QUIETEST	最も小さい、{0}	
+ACCESSIBILITY_REWRITE_SPEECH_LOUDEST	最も大きい、{0}	
+ACCESSIBILITY_REWRITE_SPEECH_VOLUME	音量 {0}	
+ACCESSIBILITY_REWRITE_SPEECH_LOWEST	最も低い、{0}	
+ACCESSIBILITY_REWRITE_SPEECH_HIGHEST	最も高い、{0}	
+ACCESSIBILITY_REWRITE_SPEECH_PITCH	高さ {0}	
+ACCESSIBILITY_REWRITE_SPEECH_RESET	速度、音量、高さをリセットしました	
+ACCESSIBILITY_REWRITE_SPEECH_DEFAULT_VOICE	標準の声、{0}	
+ACCESSIBILITY_REWRITE_OPTIONS_DEFAULT_VOICE	標準の声	
+ACCESSIBILITY_REWRITE_SPEECH_VOICE_FAILED	{0} はここでは使えないため、声は変わっていません	
+ACCESSIBILITY_REWRITE_SPEECH_PERCENT	{0} パーセント	
+ACCESSIBILITY_REWRITE_OPTIONS_SPEECH_NOT_WORKING_WINDOWS	音声: 動作していません (Tolk.dllを読み込めませんでした)	
+ACCESSIBILITY_REWRITE_OPTIONS_SPEECH_WINDOWS_VOICE_NO_READER	音声: Windowsの声 (スクリーンリーダーは動作していません)	
+ACCESSIBILITY_REWRITE_OPTIONS_SPEECH_WINDOWS_VOICE_PREFERRED	音声: Windowsの声 (Enterでスクリーンリーダーに切り替え)	
+ACCESSIBILITY_REWRITE_OPTIONS_SPEECH_SCREEN_READER	音声: {0} (EnterでWindowsの声に切り替え)	
+ACCESSIBILITY_REWRITE_SPEECH_WINDOWS_VOICE	Windowsの声	
+ACCESSIBILITY_GAMEPLAY_UNKNOWN_SECRET	秘策	
+ACCESSIBILITY_GAMEPLAY_UNKNOWN_CARD	不明なカード	
+ACCESSIBILITY_GAMEPLAY_HERO	ヒーロー	
+ACCESSIBILITY_STATUS_TAUNT	挑発	
+ACCESSIBILITY_STATUS_DIVINE_SHIELD	聖なる盾	
+ACCESSIBILITY_STATUS_STEALTH	隠れ身	
+ACCESSIBILITY_STATUS_FROZEN	凍結	
+ACCESSIBILITY_STATUS_IMMUNE	無敵	
+ACCESSIBILITY_STATUS_DORMANT	休眠	
+ACCESSIBILITY_STATUS_SILENCED	沈黙	
+ACCESSIBILITY_STATUS_REBORN	蘇り	
+ACCESSIBILITY_STATUS_WINDFURY	疾風	
+ACCESSIBILITY_STATUS_POISONOUS	猛毒	
+ACCESSIBILITY_STATUS_LIFESTEAL	生命奪取	
+ACCESSIBILITY_STATUS_PLAYABLE	プレイ可能	
+ACCESSIBILITY_STATUS_USED	使用済み	
+ACCESSIBILITY_STATUS_USABLE	使用可能	
+ACCESSIBILITY_STATUS_CAN_ATTACK	攻撃可能	
+ACCESSIBILITY_STATUS_VALID_TARGET	対象	
+ACCESSIBILITY_GAMEPLAY_N_CARDS	カード {0} 枚	
+ACCESSIBILITY_GAMEPLAY_YOUR_TURN	あなたのターン	
+ACCESSIBILITY_GAMEPLAY_DIFF_DISCARDED	捨てられました	
+ACCESSIBILITY_GAMEPLAY_CARD	カード	
+ACCESSIBILITY_REWRITE_NO_BUYING	Hearthstone Maccessはこの一覧から購入ボタンを押しません	

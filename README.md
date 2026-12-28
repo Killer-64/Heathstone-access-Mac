@@ -1,51 +1,57 @@
-# Hearthstone Access for Mac (unofficial)
+# Translations for Hearthstone Maccess
 
-Unofficial macOS port of [Hearthstone Access](https://hearthstoneaccess.com), the mod that makes Hearthstone playable for blind players. Same features and keyboard shortcuts as on Windows; speech goes through the macOS speech synthesizer via [Prism](https://github.com/ethindp/prism).
+This is a language patch for [Hearthstone Maccess](https://arctic-labs.com/store/hearthstone-maccess), the accessibility mod for Hearthstone by Arctic Labs. The mod speaks English only; this patch adds its messages in 13 other languages.
 
-This project is not affiliated with Blizzard Entertainment or with the Hearthstone Access developers. Use it at your own risk.
+It is not the mod itself. Install Hearthstone Maccess from [its own page](https://arctic-labs.com/store/hearthstone-maccess) first. This patch is unofficial and is not made or supported by Arctic Labs, Blizzard Entertainment or the Hearthstone Access team.
 
-## Requirements
+Po polsku: [przejdź do polskiego opisu](#po-polsku).
 
-- A Mac with Apple silicon (Intel Macs are untested) and a recent macOS
-- Hearthstone installed with Battle.net in `/Applications/Hearthstone`
-- An internet connection during installation
-- Xcode Command Line Tools (the installer asks for them if they are missing)
-- .NET 8 SDK (downloaded automatically into `~/.dotnet`)
+## Languages
 
-## Install
+Polish (plPL), German (deDE), Spanish (esES), Latin American Spanish (esMX), French (frFR), Italian (itIT), Brazilian Portuguese (ptBR), Russian (ruRU), Japanese (jaJP), Korean (koKR), Thai (thTH), Simplified Chinese (zhCN) and Traditional Chinese (zhTW).
 
-1. Quit Hearthstone.
-2. Download [`release/HS access Mac port.zip`](release/), unzip it and open **Install Hearthstone access.command** (double-click, or run `bash "path/to/Install Hearthstone access.command"` in Terminal).
-3. When it says DONE, start the game from Battle.net as usual. The mod turns on by itself.
+The mod follows the language set for Hearthstone in Battle.net.
 
-After a game update the mod rebuilds itself while the game is closed.
+Made for Hearthstone Maccess 37.2. Messages added in later versions are spoken in English until the files are updated.
 
-To remove it, open **Uninstall Hearthstone access.command**. Logs are in `~/Library/Logs/HearthstoneAccess`.
+## Install on a Mac
 
-## Speech
+1. Install Hearthstone Maccess.
+2. On this page, choose Code, then Download ZIP, and unzip it.
+3. Open `Install translations.command`. If macOS blocks it, type `bash` and a space in Terminal, paste the path of the file, and press Return.
+4. Restart Hearthstone.
 
-- Uses your system voice and its settings from System Settings > Accessibility > Spoken Content: voice, speaking rate and volume, per language.
-- If "Detect languages" is turned on there, each message is spoken with the voice you chose for its language; if it is off, the system voice is always used.
-- Changes in System Settings are picked up while you play.
-- Any key press stops the current speech, like a screen reader.
+## Install on Windows
 
-## How it works
+Copy the folder of your language from `strings` into the `Strings` folder inside the Hearthstone folder, so that you get for example `Hearthstone\Strings\plPL\ACCESSIBILITY.txt`. This has not been tested on Windows.
 
-No game file is modified, so Battle.net has nothing to repair.
+## Remove
 
-- The installer downloads the official Hearthstone Access release from hearthstoneaccess.com and its source diff from the [Hearthstone Access DevTools](https://github.com/antonshusharin/DevTools) repository, then builds the mod **on your Mac** against **your** installed game (`Resources/tools/port`, a Mono.Cecil transplant tool driven by `Resources/rebuild.sh`).
-- A small loader (`Resources/loader`) is injected into Hearthstone through Battle.net and serves the mod's files to the game from `/Applications/Hearthstone/HearthstoneAccess`.
-- `Resources/tolk` replaces the Tolk screen reader library; `Resources/voiceover` speaks through Prism's AVSpeech backend.
-- A watcher (a LaunchAgent, `Resources/hsa-watch.sh`) restarts Battle.net with the mod whenever it runs without it, and rebuilds the mod after a game update.
+Delete `ACCESSIBILITY.txt` from `Hearthstone/Strings/<your language>`. The mod goes back to English.
 
-This repository contains **no Blizzard code and no Hearthstone Access files**; they are downloaded and combined only on the user's own Mac.
+## Good to know
+
+- The older messages come from the community translations of Hearthstone Access, with errors and gaps fixed. The newer ones, more than 1,100 per language, were translated with the help of AI.
+- All languages passed automatic checks, but no native speaker has reviewed the full wording yet. Corrections are welcome in Issues.
+- The text of the installer and manager app is not part of the patch and stays in English.
 
 ## Credits
 
-- Hearthstone Access: Guide Dev and the Hearthstone Access community developers.
-- Prism by Ethin Probst, MPL-2.0 (`Resources/voiceover/prism/LICENSE-prism-MPL-2.0.txt`).
+- Hearthstone Maccess: Arctic Labs.
+- Hearthstone Access and its translations: the Hearthstone Access developers and translators, [hearthstoneaccess.com](https://hearthstoneaccess.com).
 - Hearthstone is a trademark of Blizzard Entertainment.
 
-## License
+The earlier Mac port of Hearthstone Access that used to be here is no longer maintained. It remains in this repository's history.
 
-Copyright (c) 2026 Killer-64. All rights reserved. You may download and run the unmodified installer for personal use; modifying or redistributing the code or the package is not permitted. See [LICENSE](LICENSE). Prism keeps its own license (MPL-2.0).
+## Po polsku
+
+To poprawka językowa do moda [Hearthstone Maccess](https://arctic-labs.com/store/hearthstone-maccess) od Arctic Labs. Sam mod mówi tylko po angielsku, a ta poprawka dodaje jego komunikaty po polsku i w 12 innych językach. Moda pobierz najpierw z jego strony.
+
+Instalacja na Macu:
+
+1. Zainstaluj Hearthstone Maccess.
+2. Na tej stronie wybierz Code, potem Download ZIP, i rozpakuj plik.
+3. Otwórz `Install translations.command`. Jeśli macOS go zablokuje, wpisz w Terminalu `bash` i spację, wklej ścieżkę do pliku i naciśnij Return.
+4. Uruchom ponownie Hearthstone.
+
+Mod używa języka ustawionego dla Hearthstone w Battle.net. Aby usunąć poprawkę, skasuj plik `ACCESSIBILITY.txt` z folderu `Hearthstone/Strings/plPL`. Błędy w tłumaczeniu zgłaszaj w Issues.

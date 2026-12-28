@@ -1,0 +1,2135 @@
+TAG	TEXT	COMMENT
+ACCESSIBILITY_WELCOME_TO_HEARTHSTONE	HearthStone에 온 것을 환영합니다.	
+
+ACCESSIBILITY_PRESS_KEY_TO_START	시작하려면 {0}키를 누르세요.	0=key e.g. Press Enter to start
+ACCESSIBILITY_PRESS_KEY_TO_CONTINUE	계속하려면 {0}키를 누르세요.	0=key e.g. Press Enter to continue
+ACCESSIBILITY_PRESS_KEY_TO_FINISH	마치려면 {0}키를 누르세요.	0=key e.g. Press Enter to finish
+ACCESSIBILITY_PRESS_KEY_TO_GO_BACK	이전으로 돌아가려면 {0}키를 누르세요.	0=key e.g. Press backspace to go back
+ACCESSIBILITY_PRESS_KEY_TO_READ_DETAILS	자세히 읽어보려면 {0}키를 누르세요.	0=key e.g. Press space to read more details
+ACCESSIBILITY_PRESS_KEY_TO_EXIT	끝내려면 {0}키를 누르세요.	0=key e.g. Press Enter to exit
+ACCESSIBILITY_PRESS_KEY_ONCE_DONE	완료되면 {0}키를 누르세요.	0=key e.g. Press Enter once you're done
+
+ACCESSIBILITY_MENU_HELP_NO_BACK_BUTTON	위/아래 방향키를 눌러 메뉴 목록을 탐색할 수 있습니다. 활성화하려면 {0}키를 누르세요.	0=Enter key
+ACCESSIBILITY_MENU_HELP_WITH_BACK_BUTTON	위/아래 방향키를 눌러 메뉴 목록을 탐색할 수 있습니다. 활성화하려면 {0}키를 누르세요. 이전으로 돌아가려면 {1}키를 누르세요.	0=Enter key 1=Backspace key
+ACCESSIBILITY_MENU_HORIZONTAL_HELP_NO_BACK_BUTTON	왼쪽/오른쪽 방향키를 눌러 메뉴 목록을 탐색하고, 위/아래 방향키를 눌러 옵션을 선택할 수 있습니다. 활성화하려면 {0}키를 누르세요.	0=Enter key
+ACCESSIBILITY_MENU_HORIZONTAL_HELP_WITH_BACK_BUTTON	왼쪽/오른쪽 방향키를 눌러 메뉴 목록을 탐색하고, 위/아래 방향키를 눌러 옵션을 선택할 수 있습니다. 활성화하려면 {0}키를 누르세요. 이전으로 돌아가려면 {1}키를 누르세요.	0=Enter key 1=Backspace key
+ACCESSIBILITY_MENU_OPTION_FORMAT	{0} ; {1} / {2}	0=option name 1=option number 2=options count e.g. Options 1 of 2
+ACCESSIBILITY_LIST_NO_ITEMS	목록 없음	
+
+ACCESSIBILITY_OPTIONS_MENU_TITLE	설정 메뉴	
+ACCESSIBILITY_OPTIONS_MENU_GRAPHICS_QUALITY_OPTION	그래픽 품질	
+ACCESSIBILITY_OPTIONS_MENU_GRAPHICS_RESOLUTION_OPTION	그래픽 해상도	
+ACCESSIBILITY_OPTIONS_MENU_DEBUG_LOGGING_OPTION	이번 실행에 디버그 로깅 활성화	
+ACCESSIBILITY_OPTIONS_MENU_SPEECH_IN_BACKGROUND_OPTION	백그라운드에서 음성 출력	
+ACCESSIBILITY_OPTIONS_MENU_SAVE_BATTLE_LOGS	배틀 기록을 Battle Logs 폴더에 자동 저장	
+ACCESSIBILITY_OPTIONS_MENU_ADJUST_VOLUME	왼쪽/오른쪽 방향키를 눌러 볼륨을 조절하세요.	
+ACCESSIBILITY_OPTIONS_MENU_CHECKBOX_LABEL	{0} 체크상자	0=checkbox name e.g. {Fullscreen} checkbox
+ACCESSIBILITY_OPTIONS_MENU_CHECKBOX_CHECKED	선택됨	
+ACCESSIBILITY_OPTIONS_MENU_CHECKBOX_NOT_CHECKED	선택 안 됨	
+ACCESSIBILITY_OPTIONS_MENU_AUTO_ATTACK_SPEED	자동 공격 속도 {0}	Options menu
+ACCESSIBILITY_OPTIONS_MENU_AUTO_ATTACK_SPEED_SLOW	느림	
+ACCESSIBILITY_OPTIONS_MENU_AUTO_ATTACK_SPEED_MEDIUM	보통	
+ACCESSIBILITY_OPTIONS_MENU_AUTO_ATTACK_SPEED_FAST	빠름	
+ACCESSIBILITY_OPTIONS_MENU_AUTO_ATTACK_SPEED_FASTEST	가장 빠름	
+
+ACCESSIBILITY_HUB_MAIN_MENU_TITLE	메인 메뉴	
+ACCESSIBILITY_HUB_MAIN_MENU_OPTION_GAME_MENU	게임 메뉴를 열려면 언제든지 {0}키를 누르세요. 지금 시도해보세요.	0=Esc key
+ACCESSIBILITY_HUB_MAIN_MENU_OPTION_SOCIAL_MENU	소셜 메뉴를 열려면 언제든지 {0}키를 누르세요. 지금 시도해보세요.	0=F4 key
+ACCESSIBILITY_HUB_MAIN_MENU_OPTION_HELP	도움이 필요하다면 언제든지 {0}키를 누르세요. 비시각장애인의 도움이 필요하다면 언제든지 {1}키를 눌러 접근성 모드를 끄고 마우스를 이용하여 게임을 제어할 수 있습니다. 접근성 모드를 다시 켜고자 한다면 언제든지 다시 {1}키를 누르세요.	0=Esc key 1=F8 key
+ACCESSIBILITY_HUB_TAVERN_BRAWL_INACCESSIBLE	현재 진행되고 있는 선술집 난투는 Hearthstone Maccess에서 지원하지 않습니다. 나중에 다시 시도하십시오.	
+
+ACCESSIBILITY_GLOBAL_LOADING_GAME	게임 불러오는 중	
+ACCESSIBILITY_GLOBAL_CLOSING_GAME	게임 닫는 중	
+ACCESSIBILITY_GLOBAL_GAME_LOADED	불러오기 완료	
+ACCESSIBILITY_GLOBAL_LOADING	불러오는 중	
+ACCESSIBILITY_GLOBAL_PLEASE_WAIT	오래 걸리지 않습니다.	
+ACCESSIBILITY_GLOBAL_CARD	카드	
+ACCESSIBILITY_GLOBAL_CARD_PLURAL	카드	
+ACCESSIBILITY_GLOBAL_HERO	영웅	
+ACCESSIBILITY_GLOBAL_HERO_POWER	영웅 능력	
+ACCESSIBILITY_GLOBAL_SECRET	{0}의 비밀	0=secret class e.g. {Mage} secret
+ACCESSIBILITY_GLOBAL_GAME_SPEED	게임 속도 {0}	0=current game speed
+ACCESSIBILITY_GLOBAL_GAME_SPEED_CANNOT_ADJUST_VS_PLAYERS	타인과 대전 중에는 게임 속도를 조절할 수 없습니다.	
+ACCESSIBILITY_GLOBAL_NEW_HEARTHSTONE_ACCESS_VERSION_AVAILABLE	Hearthstone Maccess의 새 버전이 있습니다. 오류 수정이 포함되어 있을 수 있으니 가능한 한 빨리 설치 프로그램을 다시 실행하세요	
+ACCESSIBILITY_GLOBAL_CANNOT_DO_THAT	지금은 사용할 수 없습니다.	
+ACCESSIBILITY_GLOBAL_SWITCH_FORMAT	대전 모드 전환	Used as a menu option for switching between standard, wild and classic
+ACCESSIBILITY_GLOBAL_CHOOSE_FORMAT	대전 모드 선택	Used as a menu title for choosing standard, wild or classic
+
+ACCESSIBILITY_GLOBAL_KEYWORD_CURSED	저주	
+ACCESSIBILITY_GLOBAL_KEYWORD_HAUNTED	음산	
+
+ACCESSIBILITY_GLOBAL_ACCESSIBILITY_ON	접근성 모드 켬	Read when F8 is pressed and accessibility is turned on
+ACCESSIBILITY_GLOBAL_ACCESSIBILITY_OFF	접근성 모드 끔	Read when F8 is pressed and accessibility is turned off
+ACCESSIBILITY_GLOBAL_STREAMER_MODE_ON	스트리머 모드 켬	Read when Ctrl+Shift+S is pressed and streamer mode is turned on
+ACCESSIBILITY_GLOBAL_STREAMER_MODE_OFF	스트리머 모드 끔	Read when Ctrl+Shift+S is pressed and streamer mode is turned off
+
+ACCESSIBILITY_FORMATTING_PERIOD	.	
+ACCESSIBILITY_FORMATTING_SENTENCE_ENDING_CHARACTERS	.!?;	
+ACCESSIBILITY_FORMATTING_LIST_SEPARATOR	,	e.g. the ", " in A, B, C, D and E
+ACCESSIBILITY_FORMATTING_LIST_FINAL_SEPARATOR	,	e.g. the " and " in A, B, C, D and E
+
+ACCESSIBILITY_FORMATTING_ORDINAL_NUMBER_1	1번	Languages with grammatical genders can work around using digits and configure text that uses ordinal numbers such as "minion number 1" instead of "first minion"
+ACCESSIBILITY_FORMATTING_ORDINAL_NUMBER_2	2번	
+ACCESSIBILITY_FORMATTING_ORDINAL_NUMBER_3	3번	
+ACCESSIBILITY_FORMATTING_ORDINAL_NUMBER_4	4번	
+ACCESSIBILITY_FORMATTING_ORDINAL_NUMBER_5	5번	
+ACCESSIBILITY_FORMATTING_ORDINAL_NUMBER_6	6번	
+ACCESSIBILITY_FORMATTING_ORDINAL_NUMBER_7	7번	
+ACCESSIBILITY_FORMATTING_ORDINAL_NUMBER_8	8번	
+ACCESSIBILITY_FORMATTING_ORDINAL_NUMBER_9	9번	
+ACCESSIBILITY_FORMATTING_ORDINAL_NUMBER_10	10번	
+
+ACCESSIBILITY_INPUT_COMMAND_WITH_MODIFIER_FORMAT	시프트 + {0}	0=key e.g. Shift + F
+ACCESSIBILITY_INPUT_COMMAND_WITH_CTRL_FORMAT	컨트롤 + {0}	0=key e.g. Ctrl + F
+
+ACCESSIBILITY_READ_CARD_COST	{0} 마나 필요	0=card cost
+ACCESSIBILITY_READ_CARD_DURABILITY	내구도 {0}	0=durability e.g. 1 durability, for a location
+ACCESSIBILITY_READ_CARD_ATK_HEALTH	{0}, {1}	0=attack 1=health e.g. 3 2
+ACCESSIBILITY_READ_CARD_ATK_DURABILITY	{0}, {1}	0=attack 1=durability e.g. 1 3
+ACCESSIBILITY_READ_CARD_RUNE_BLOOD	혈기	The blood death knight rune
+ACCESSIBILITY_READ_CARD_RUNE_FROST	냉기	The frost death knight rune
+ACCESSIBILITY_READ_CARD_RUNE_UNHOLY	부정	The unholy death knight rune
+ACCESSIBILITY_READ_HERO_CARD_ATK	공격력 {0}	0=attack
+ACCESSIBILITY_READ_HERO_CARD_HEALTH	생명력 {0}	0=health
+ACCESSIBILITY_READ_HERO_CARD_ARMOR	방어도 {0}	0=armor
+ACCESSIBILITY_READ_CARD_N_COPIES	카피 {0}장	0=number of copies
+ACCESSIBILITY_READ_CARD_N_TRIAL_COPIES	체험용 카드 {0}장	0=number of copies
+ACCESSIBILITY_READ_COLLECTION_CARD_NAME_GOLDEN	{0} - 황금 카드	0=card name e.g. {fireball} - golden edition
+ACCESSIBILITY_READ_COLLECTION_CARD_NAME_DIAMOND	{0} - 다이아몬드 카드	0=card name
+ACCESSIBILITY_READ_COLLECTION_CARD_NAME_SIGNATURE	{0} - 간판 카드	0=card name
+
+ACCESSIBILITY_GAMEPLAY_OPPONENT_TURN	상대의 턴	
+ACCESSIBILITY_GAMEPLAY_TURN_ENDED	턴 종료	
+ACCESSIBILITY_GAMEPLAY_CHOICES_HIDDEN	동작 숨겨짐	
+ACCESSIBILITY_GAMEPLAY_QUERY_REWIND	되돌릴까요?	
+ACCESSIBILITY_GAMEPLAY_QUERY_ASSEMBLE	{0} 조립 중	0=name of the minion being assembled, e.g. Assembling {Murloc Tidehunter}
+ACCESSIBILITY_GAMEPLAY_ASSEMBLE_NO_SELECTION	조립할 부품을 선택해야 합니다	Spoken when the user has not selected a part to add to the assembled minion, which is not allowed
+ACCESSIBILITY_GAMEPLAY_CARD_IN_ZONE_TRIGGERED	{0} 효과 발동	0=full card name in zone e.g. {Your second Murloc Raider} triggered
+ACCESSIBILITY_GAMEPLAY_PLAYER_CARD_TRIGGERED	아군, {0} 효과 발동	0=card name e.g. Your {Psyfiend} triggered
+ACCESSIBILITY_GAMEPLAY_OPPONENT_CARD_TRIGGERED	상대, {0} 효과 발동	0=card name e.g. Your opponent's {Psyfiend} triggered
+ACCESSIBILITY_GAMEPLAY_OPPONENT_CARD_TRIGGERED_BIG_CARD	상대, {0} 효과 발동; {1}	0=card name 1=cardText e.g. Your opponent's {Psyfiend} triggered; {After you cast a Shadow spell, deal 2 damage to each Hero.}
+ACCESSIBILITY_GAMEPLAY_PLAYER_PLAYED_CARD	{0} 카드 냄	0=card name e.g. You played {Fireball}
+ACCESSIBILITY_GAMEPLAY_PLAYER_PLAYED_CARD_BIG_CARD	{0} 카드 냄; {1}	0=card name 1=card text e.g. You played {Fireball}; {Deal 6 damage.}
+ACCESSIBILITY_GAMEPLAY_OPPONENT_PLAYED_CARD	상대, {0} 카드 냄	0=card name e.g. Your opponent played {Fireball}
+ACCESSIBILITY_GAMEPLAY_OPPONENT_PLAYED_CARD_BIG_CARD	상대, {0} 카드 냄; {1}	0=card name 1=card text e.g. Your opponent played {Fireball}; {Deal 6 damage.}
+ACCESSIBILITY_GAMEPLAY_PLAYER_SUMMONED_MINION	{0} 소환	0=minion name e.g. You summoned {Raid Leader}
+ACCESSIBILITY_GAMEPLAY_PLAYER_SUMMONED_MINION_BIG_CARD	{0} 소환; {1}, {2}, {3}	0=minion name 1=attack 2=health 3=card text e.g. You summoned {Raid Leader}; {2} {3} {Your other minions have +1 Attack.}
+ACCESSIBILITY_GAMEPLAY_OPPONENT_SUMMONED_MINION	상대, {0} 소환	0=minion name e.g. Your opponent summoned {Raid Leader}
+ACCESSIBILITY_GAMEPLAY_OPPONENT_SUMMONED_MINION_BIG_CARD	상대, {0} 소환; {1}, {2}, {3}	0=minion name 1=attack 2=health 3=card text e.g. Your opponent summoned {Raid Leader}; {2} {3} {Your other minions have +1 Attack.}
+ACCESSIBILITY_GAMEPLAY_PLAYER_TRADED_CARD	{0} 교환	0=card name e.g. You traded {Fire Sale}
+ACCESSIBILITY_GAMEPLAY_OPPONENT_TRADED_CARD	상대, {0} 교환	0=card name e.g. Your opponent traded {Fire Sale}
+ACCESSIBILITY_GAMEPLAY_PLAYER_EQUIPPED_WEAPON	{0} 장착	0=weapon name e.g. You equipped {Aldrachi Warblades}
+ACCESSIBILITY_GAMEPLAY_PLAYER_EQUIPPED_WEAPON_BIG_CARD	{0} 장착; {1}, {2}, {3}	0=weapon name 1=attack 2=durability 3=card text e.g. You equipped {Aldrachi Warblades}; {2} {2} {Lifesteal}
+ACCESSIBILITY_GAMEPLAY_OPPONENT_EQUIPPED_WEAPON	상대, {0} 장착	0=weapon name e.g. Your opponent equipped {Aldrachi Warblades}
+ACCESSIBILITY_GAMEPLAY_OPPONENT_EQUIPPED_WEAPON_BIG_CARD	상대, {0} 장착; {1}, {2}, {3}	0=weapon name 1=attack 2=durability 3=card text e.g. Your opponent equipped {Aldrachi Warblades}; {2} {2} {Lifesteal}
+ACCESSIBILITY_GAMEPLAY_PLAYER_USED_HERO_POWER	능력 {0} 사용	0=hero power name e.g. You used {Fireblast}
+ACCESSIBILITY_GAMEPLAY_PLAYER_USED_HERO_POWER_BIG_CARD	능력 {0} 사용; {1}	0=hero power name 1=card text e.g. You used {Fireblast}; {Hero Power Deal 1 damage.}
+ACCESSIBILITY_GAMEPLAY_OPPONENT_USED_HERO_POWER	상대, 능력 {0} 사용	0=hero power name e.g. Your opponent used {Fireblast}
+ACCESSIBILITY_GAMEPLAY_OPPONENT_USED_HERO_POWER_BIG_CARD	상대, 능력 {0} 사용; {1}	0=hero power name 1=card text e.g. Your opponent used {Fireblast}; {Hero Power Deal 1 damage.}
+ACCESSIBILITY_GAMEPLAY_PLAYER_CAST_SECRET	비밀 {0} 시전	0=secret name e.g. You cast {Counterspell}
+ACCESSIBILITY_GAMEPLAY_PLAYER_CAST_SECRET_BIG_CARD	비밀 {0} 시전; {1}	0=secret name 1=card text e.g. You cast {Counterspell}; {Secret: When your opponent casts a spell, Counter it.}
+ACCESSIBILITY_GAMEPLAY_OPPONENT_CAST_SECRET	상대, 비밀 {0} 시전	0=secret class e.g. Your opponent cast 1 {mage} secret
+ACCESSIBILITY_GAMEPLAY_OPPONENT_CAST_N_SECRETS	상대, 비밀 {0}개 동시 시전	0=number of secrets e.g. Your opponent cast {2} secrets
+ACCESSIBILITY_GAMEPLAY_PLAYER_PLAYED_LOCATION_BIG_CARD	{0} 카드 냄; 내구도 {1}, {2}	0=location name 1=location durability 2=card text e.g. You played {Muck Pools}; {3} durability {Transform a friendly minion into one that costs (1) more.}
+ACCESSIBILITY_GAMEPLAY_OPPONENT_PLAYED_LOCATION_BIG_CARD	상대, {0} 카드 냄; 내구도 {1}, {2}	0=location name 1=location durability 2=card text e.g. Your opponent played {Muck Pools}; {3} durability {Transform a friendly minion into one that costs (1) more.}
+ACCESSIBILITY_GAMEPLAY_PLAYER_DREW_CARD_FROM_EMPTY_DECK	덱에서 뽑을 카드가 없음	
+ACCESSIBILITY_GAMEPLAY_OPPONENT_DREW_CARD_FROM_EMPTY_DECK	상대는 덱에서 뽑을 카드가 없음	
+ACCESSIBILITY_GAMEPLAY_PLAYER_DREW_CARD_BUT_BURNED	{0} 카드를 뽑자마자 불타버림	0=card e.g. You drew 1 {Fireball} but it burned
+ACCESSIBILITY_GAMEPLAY_OPPONENT_DREW_CARD_BUT_BURNED	상대, {0} 카드를 뽑자마자 불타버림	0=card e.g. Your opponent drew 1 {Fireball} but it burned
+ACCESSIBILITY_GAMEPLAY_ENTITY_ATTACKED	{0}, {1} 공격	0=attacker name 1=defender name e.g. {Your Murloc Raider} attacked {your opponent's Hero}
+ACCESSIBILITY_GAMEPLAY_ENTITY_ATTACKED_OTHER	{0}, 엉뚱하게도 {2} 공격; 기존 대상은 {1}	0=attacker name 1=proposed defender name 2=real defender name e.g. {Your Murloc Raider} attempted to attack {your opponent's Hero} but attacked {your opponent's Bloodfen Raptor} instead
+ACCESSIBILITY_GAMEPLAY_JOUST_PLAYER_REVEALED_CARD	{0} 마나의 {1} 카드를 공개함	0=card cost 1=card name e.g. You revealed a 4 cost Fireball
+ACCESSIBILITY_GAMEPLAY_JOUST_OPPONENT_REVEALED_CARD	상대, {0} 마나의 {1} 카드를 공개함	0=card cost 1=card name e.g. Your opponent revealed a 4 cost Fireball
+ACCESSIBILITY_GAMEPLAY_JOUST_PLAYER_NO_VALID_CARDS	공개할 카드 없음	
+ACCESSIBILITY_GAMEPLAY_JOUST_OPPONENT_NO_VALID_CARDS	상대, 공개할 카드 없음	
+
+ACCESSIBILITY_GAMEPLAY_PLAYER_TURN_START_READ_MANA	남은 마나 {0}	0=mana
+ACCESSIBILITY_GAMEPLAY_YOU_GO_FIRST	나의 선공	
+ACCESSIBILITY_GAMEPLAY_OPPONENT_GOES_FIRST	상대의 선공	
+ACCESSIBILITY_GAMEPLAY_YOU_START_WITH_N_CARDS	카드 {0}장으로 시작	0=number of cards
+ACCESSIBILITY_GAMEPLAY_PLAYER_DREW_CARDS	{0} 뽑음	0=card names e.g. You drew {1 Bloodfen Raptor and 1 Murloc Raider}
+ACCESSIBILITY_GAMEPLAY_OPPONENT_DREW_CARDS	상대, {0} 뽑음	0=card names e.g. Your opponent drew {1 Bloodfen Raptor and 1 Murloc Raider}
+ACCESSIBILITY_GAMEPLAY_PLAYER_DISCARDED_CARDS	{0} 버림	0=card names e.g. You discarded {1 Bloodfen Raptor and 1 Murloc Raider}
+ACCESSIBILITY_GAMEPLAY_OPPONENT_DISCARDED_CARDS	상대, {0} 버림	0=card names e.g. Your opponent discarded {1 Bloodfen Raptor and 1 Murloc Raider}
+ACCESSIBILITY_GAMEPLAY_YOU_GET_THE_COIN	동전 획득	
+ACCESSIBILITY_GAMEPLAY_WAITING_FOR_OPPONENT	상대를 기다리는 중	
+ACCESSIBILITY_GAMEPLAY_QUERY_SUMMON_MINION	소환할까요?	
+ACCESSIBILITY_GAMEPLAY_QUERY_SUMMON_MINION_OPPOSING_SIDE	상대편에 소환할까요?	
+ACCESSIBILITY_GAMEPLAY_QUERY_SUMMON_MINION_AT_THE_RIGHT	오른쪽에 소환할까요?	
+ACCESSIBILITY_GAMEPLAY_QUERY_SUMMON_MINION_AT_THE_RIGHT_OPPOSING_SIDE	상대편 오른쪽에 소환할까요?	
+ACCESSIBILITY_GAMEPLAY_QUERY_SUMMON_MINION_AT_THE_LEFT	왼쪽에 소환할까요?	
+ACCESSIBILITY_GAMEPLAY_QUERY_SUMMON_MINION_AT_THE_LEFT_OPPOSING_SIDE	상대편 왼쪽에 소환할까요?	
+ACCESSIBILITY_GAMEPLAY_QUERY_SUMMON_MINION_BETWEEN	{0}, {1} 사이에 소환할까요?	Summon between {Murloc Raider} and {Bloodfen Raptor}?
+ACCESSIBILITY_GAMEPLAY_QUERY_SUMMON_MINION_BETWEEN_OPPOSING_SIDE	상대편 {0}, {1} 사이에 소환할까요?	Summon between {Murloc Raider} and {Bloodfen Raptor} for opponent?
+ACCESSIBILITY_GAMEPLAY_QUERY_PLAY_CARD	카드를 낼까요?	
+ACCESSIBILITY_GAMEPLAY_QUERY_TRADE_CARD	카드를 교환할까요?	
+ACCESSIBILITY_GAMEPLAY_QUERY_FORGE_CARD	카드를 제련할까요?	
+ACCESSIBILITY_GAMEPLAY_QUERY_PREPARE_CARD	카드를 준비할까요?	
+ACCESSIBILITY_GAMEPLAY_QUERY_END_TURN_WHEN_VALID_PLAYS	아직 할 수 있는 동작이 남았습니다. 그래도 차례를 마치겠습니까?	
+ACCESSIBILITY_GAMEPLAY_QUERY_END_TURN_WHEN_CAN_ATK	아직 공격 기회가 남았습니다. 그래도 차례를 마치겠습니까?	
+ACCESSIBILITY_GAMEPLAY_QUERY_END_TURN_WHEN_CAN_USE_LOCATION	아직 장소를 발동할 수 있습니다. 그래도 차례를 마치겠습니까?	
+ACCESSIBILITY_GAMEPLAY_QUERY_END_TURN_WHEN_CAN_USE_HERO_POWER	아직 영웅 능력을 사용하지 않았습니다. 그래도 차례를 마치겠습니까?	
+ACCESSIBILITY_GAMEPLAY_SEND_TO_FACE_NO_MINIONS	소환한 하수인이 없습니다.	
+ACCESSIBILITY_GAMEPLAY_SEND_TO_FACE_HERO_CANT_BE_ATTACKED	적 영웅을 공격할 수 없습니다.	
+ACCESSIBILITY_GAMEPLAY_SEND_TO_FACE_HERO_CANT_BE_TARGETED	적 영웅을 대상으로 지정할 수 없습니다.	
+ACCESSIBILITY_GAMEPLAY_SEND_TO_FACE_HERO_NO_VALID_ATTACKERS	적 영웅을 공격할 수 있는 하수인이 없습니다.	
+ACCESSIBILITY_GAMEPLAY_SEND_TO_FACE_NOT_FRIENDLY_MINION	아군 하수인이 아닙니다.	
+ACCESSIBILITY_GAMEPLAY_SEND_TO_FACE_NOT_MINION	하수인이 아닙니다	
+ACCESSIBILITY_GAMEPLAY_SEND_TO_FACE_NOT_VALID_ATTACKER	적 영웅을 공격할 수 없는 하수인입니다.	
+ACCESSIBILITY_GAMEPLAY_CHOOSE_TARGET	대상 선택	
+ACCESSIBILITY_GAMEPLAY_N_SECONDS_REMAINING	남은 시간 {0}초	0=number of seconds e.g. {20} seconds remaining
+ACCESSIBILITY_GAMEPLAY_VS_PLAYER_ANNOUNCEMENT	상대 이름 {0}, 직업 {1}	0=opponent's name 1=opponent's class e.g. You're playing against {GuideDev}, the {Demon Hunter}
+
+ACCESSIBILITY_GAMEPLAY_SEE_ZONE_PLAYER_HAND_EMPTY	손엔 아무것도 없습니다.	
+ACCESSIBILITY_GAMEPLAY_SEE_ZONE_PLAYER_MINIONS_EMPTY	소환한 하수인 없음	
+ACCESSIBILITY_GAMEPLAY_SEE_ZONE_OPPONENT_MINIONS_EMPTY	상대, 소환한 하수인 없음	
+ACCESSIBILITY_GAMEPLAY_SEE_ZONE_PLAYER_SECRETS_EMPTY	가진 비밀 없음	
+ACCESSIBILITY_GAMEPLAY_SEE_ZONE_OPPONENT_SECRETS_EMPTY	상대, 가진 비밀 없음	
+ACCESSIBILITY_GAMEPLAY_SEE_ZONE_OPPONENT_SECRETS_COUNT	상대, 비밀 {0}개 보유 중	0=number of secrets
+ACCESSIBILITY_GAMEPLAY_SEE_ZONE_PLAYER_HERO_POWER_EMPTY	영웅 능력 없음	
+ACCESSIBILITY_GAMEPLAY_SEE_ZONE_OPPONENT_HERO_POWER_EMPTY	상대, 영웅 능력 없음	
+ACCESSIBILITY_GAMEPLAY_SEE_ZONE_PLAYER_WEAPON_EMPTY	장착한 무기 없음	
+ACCESSIBILITY_GAMEPLAY_SEE_ZONE_OPPONENT_WEAPON_EMPTY	상대, 장착한 무기 없음	
+ACCESSIBILITY_GAMEPLAY_READ_PLAYER_MANA_CURRENT_AND_TOTAL	{0} 마나 보유 중; 최대 {1}	0=current mana 1=total mana
+ACCESSIBILITY_GAMEPLAY_READ_PLAYER_MANA	{0} 마나 보유 중	0=current and total mana
+ACCESSIBILITY_GAMEPLAY_READ_OPPONENT_MANA_CURRENT_AND_TOTAL	상대, {0} 마나 보유 중; 최대 {1}	0=current mana 1=total mana
+ACCESSIBILITY_GAMEPLAY_READ_OPPONENT_MANA	상대, {0} 마나 보유 중	0=current and total mana
+ACCESSIBILITY_GAMEPLAY_READ_CORPSES	시체 {0}구	0=current amount of corpses
+ACCESSIBILITY_GAMEPLAY_READ_CORPSES_EMPTY	시체 없음	
+ACCESSIBILITY_GAMEPLAY_READ_STARSHIP_LAUNCH_COST	우주선 발사, 비용 {0} 필요	0=launch cost e.g. {5} mana to launch starship
+ACCESSIBILITY_GAMEPLAY_READ_OPPONENT_HAND	상대, {0}장 손에 들고 있음	0=number of cards
+ACCESSIBILITY_GAMEPLAY_READ_PLAYER_DECK	남은 덱 {0}장	0=number of cards
+ACCESSIBILITY_GAMEPLAY_READ_OPPONENT_DECK	상대, 남은 덱 {0}장	0=number of cards
+ACCESSIBILITY_GAMEPLAY_NO_VALID_PLAYS	낼 수 있는 카드가 없습니다.	
+ACCESSIBILITY_GAMEPLAY_NO_ANOMALIES	변형물 없음	
+
+ACCESSIBILITY_GAMEPLAY_GAME_OVER_WON	이겼습니다!	
+ACCESSIBILITY_GAMEPLAY_GAME_OVER_LOST	졌습니다…	
+ACCESSIBILITY_GAMEPLAY_GAME_OVER_TIED	무승부입니다.	
+ACCESSIBILITY_GAMEPLAY_GAME_OVER_GENERIC	게임 오버	
+
+ACCESSIBILITY_GAMEPLAY_ZONE_PLAYER_HERO	영웅	Read when you press v
+ACCESSIBILITY_GAMEPLAY_ZONE_OPPONENT_HERO	적 영웅	Read when you press f
+ACCESSIBILITY_GAMEPLAY_ZONE_PLAYER_HERO_POWER	영웅 능력	Read when you press r
+ACCESSIBILITY_GAMEPLAY_ZONE_OPPONENT_HERO_POWER	적 영웅 능력	Read when you press Shift+r
+ACCESSIBILITY_GAMEPLAY_ZONE_PLAYER_WEAPON	무기	Read when you press w
+ACCESSIBILITY_GAMEPLAY_ZONE_OPPONENT_WEAPON	상대 무기	Read when you press Shift+w
+ACCESSIBILITY_GAMEPLAY_ZONE_PLAYER_HAND	손	Read when you press c
+ACCESSIBILITY_GAMEPLAY_ZONE_OPPONENT_HAND	상대 손	Read when you press Shift+c
+ACCESSIBILITY_GAMEPLAY_ZONE_PLAYER_MINIONS	하수인	Read when you press b
+ACCESSIBILITY_GAMEPLAY_ZONE_OPPONENT_MINIONS	적 하수인	Read when you press g
+ACCESSIBILITY_GAMEPLAY_ZONE_PLAYER_SECRETS	비밀	Read when you press s
+ACCESSIBILITY_GAMEPLAY_ZONE_OPPONENT_SECRETS	상대 비밀	Read when you press Shift+s
+
+ACCESSIBILITY_GAMEPLAY_DIFF_ZONE_PLAYER_HAND	나의 손	e.g. Your opponent's Murloc Raider moved from your opponent's hand to {your hand}
+ACCESSIBILITY_GAMEPLAY_DIFF_ZONE_OPPONENT_HAND	상대의 손	e.g. Your Murloc Raider moved to {you opponent's hand}
+ACCESSIBILITY_GAMEPLAY_DIFF_ZONE_PLAYER_BATTLEFIELD	나의 필드	e.g. Your Murloc Raider moved from your graveyard to {your battlefield}
+ACCESSIBILITY_GAMEPLAY_DIFF_ZONE_OPPONENT_BATTLEFIELD	상대의 필드	e.g. Your Murloc Raider moved from your graveyard to {your battlefield}
+ACCESSIBILITY_GAMEPLAY_DIFF_ZONE_PLAYER_SECRETS	나의 비밀	e.g. Your Ice Block moved from your deck to {your secrets}
+ACCESSIBILITY_GAMEPLAY_DIFF_ZONE_OPPONENT_SECRETS	상대의 비밀	e.g. Your Ice Block moved from your deck to {your opponent's secrets}
+ACCESSIBILITY_GAMEPLAY_DIFF_ZONE_PLAYER_DECK	나의 덱	e.g. Your Fireball moved from {your deck} to your opponent's deck
+ACCESSIBILITY_GAMEPLAY_DIFF_ZONE_OPPONENT_DECK	상대의 덱	e.g. Your Fireball moved from your deck to {your opponent's deck}
+ACCESSIBILITY_GAMEPLAY_DIFF_ZONE_PLAYER_GRAVEYARD	나의 묘지	e.g. Your Murloc Raider moved from {your graveyard} to your battlefield
+ACCESSIBILITY_GAMEPLAY_DIFF_ZONE_OPPONENT_GRAVEYARD	상대의 묘지	e.g. Your opponent's Murloc Raider moved from {your opponent's graveyard} to your battlefield
+
+ACCESSIBILITY_GAMEPLAY_MULLIGAN	멀리건	
+ACCESSIBILITY_GAMEPLAY_MULLIGAN_WILL_BE_REPLACED	교체함	
+ACCESSIBILITY_GAMEPLAY_MULLIGAN_WILL_NOT_BE_REPLACED	교체 안 함	
+ACCESSIBILITY_GAMEPLAY_MULLIGAN_HELP	방향키를 이용하여 주어진 카드 목록을 탐색하고 교체를 원하는 카드에서 {0}키를 누르세요. 완료되면 {1}키를 누르세요.	0=spacebar key 1=Enter key
+ACCESSIBILITY_GAMEPLAY_MULLIGAN_HELP_WAITING_FOR_GAME_TO_START	게임 시작 준비 중	
+
+ACCESSIBILITY_GAMEPLAY_STARSHIP_HUD_INTRO	우주선 부품	
+ACCESSIBILITY_GAMEPLAY_STARSHIP_HUD_HELP	방향키를 이용하여 우주선 부품을 탐색할 수 있습니다. 발사하려면 {0}키, 중단하려면 {1}키를 누르세요.	0=Enter key 1=Backspace key
+
+ACCESSIBILITY_GAMEPLAY_DIFF_ENTITY_DIED	처치됨	Singular and plural are often the same in English
+ACCESSIBILITY_GAMEPLAY_DIFF_MULTIPLE_ENTITIES_DIED	처치됨	Singular and plural are often the same in English
+ACCESSIBILITY_GAMEPLAY_DIFF_WEAPON_BROKE	파괴됨	
+ACCESSIBILITY_GAMEPLAY_DIFF_AURA_FADED	사라짐	Paladin auras, objectives, etc
+ACCESSIBILITY_GAMEPLAY_DIFF_MULTIPLE_AURAS_FADED	사라짐	Paladin auras, objectives, etc
+ACCESSIBILITY_GAMEPLAY_DIFF_LOCATION_WAS_DESTROYED	파괴됨	
+ACCESSIBILITY_GAMEPLAY_DIFF_MULTIPLE_LOCATIONS_WERE_DESTROYED	파괴됨	
+ACCESSIBILITY_GAMEPLAY_DIFF_LOCATION_REOPENED	다시 열림	
+ACCESSIBILITY_GAMEPLAY_DIFF_MULTIPLE_LOCATIONS_REOPENED	다시 열림	
+ACCESSIBILITY_GAMEPLAY_DIFF_ENTITY_TRANSFORMED	{0}으로 변신함	0=name of the card it transformed into e.g. transformed into 1 {Sheep}
+ACCESSIBILITY_GAMEPLAY_DIFF_MULTIPLE_ENTITIES_TRANSFORMED	{0}으로 변신함	0=name of the card it transformed into e.g. transformed into 1 {Sheep}
+ACCESSIBILITY_GAMEPLAY_DIFF_ENTITY_TOOK_N_DAMAGE	{0}점의 피해	0=damage taken
+ACCESSIBILITY_GAMEPLAY_DIFF_MULTIPLE_ENTITIES_TOOK_N_DAMAGE	{0}점의 피해	0=damage taken
+ACCESSIBILITY_GAMEPLAY_DIFF_ENTITY_N_DURABILITY	내구도 {0}	0=gained/lost durability amount
+ACCESSIBILITY_GAMEPLAY_DIFF_ENTITY_N_ATTACK	공격력 {0}	0=gained/lost attack amount
+ACCESSIBILITY_GAMEPLAY_DIFF_ENTITY_N_HEALTH	생명력 {0}	0=gained/lost health amount
+ACCESSIBILITY_GAMEPLAY_DIFF_ENTITY_N_ARMOR	방어도 {0}	0=gained/lost armor amount
+ACCESSIBILITY_GAMEPLAY_DIFF_ENTITY_RECOVERED_N_HEALTH	생명력 {0} 회복	0=recovered health
+ACCESSIBILITY_GAMEPLAY_DIFF_MULTIPLE_ENTITIES_RECOVERED_N_HEALTH	생명력 {0} 회복	0=recovered health
+ACCESSIBILITY_GAMEPLAY_DIFF_ENTITY_BECAME_INVULNERABLE	무적 효과가 나타남	
+ACCESSIBILITY_GAMEPLAY_DIFF_MULTIPLE_ENTITIES_BECAME_INVULNERABLE	무적 효과가 나타남	
+ACCESSIBILITY_GAMEPLAY_DIFF_ENTITY_WAS_CURSED	저주 효과가 나타남	
+ACCESSIBILITY_GAMEPLAY_DIFF_MULTIPLE_ENTITIES_WERE_CURSED	저주 효과가 나타남	
+ACCESSIBILITY_GAMEPLAY_DIFF_ENTITY_WAS_HAUNTED	음산 효과가 나타남	
+ACCESSIBILITY_GAMEPLAY_DIFF_MULTIPLE_ENTITIES_WERE_HAUNTED	음산 효과가 나타남	
+ACCESSIBILITY_GAMEPLAY_DIFF_ENTITY_BECAME_SILENCED	침묵 효과가 나타남	
+ACCESSIBILITY_GAMEPLAY_DIFF_MULTIPLE_ENTITIES_BECAME_SILENCED	침묵 효과가 나타남	
+ACCESSIBILITY_GAMEPLAY_DIFF_ENTITY_BECAME_DORMANT	휴면 효과가 나타남	
+ACCESSIBILITY_GAMEPLAY_DIFF_MULTIPLE_ENTITIES_BECAME_DORMANT	휴면 효과가 나타남	
+ACCESSIBILITY_GAMEPLAY_DIFF_ENTITY_NO_LONGER_DORMANT	휴면 효과가 사라짐	
+ACCESSIBILITY_GAMEPLAY_DIFF_MULTIPLE_ENTITIES_NO_LONGER_DORMANT	휴면 효과가 사라짐	
+ACCESSIBILITY_GAMEPLAY_DIFF_ENTITY_BECAME_FROZEN	빙결 효과가 나타남	
+ACCESSIBILITY_GAMEPLAY_DIFF_MULTIPLE_ENTITIES_BECAME_FROZEN	빙결 효과가 나타남	
+ACCESSIBILITY_GAMEPLAY_DIFF_ENTITY_NO_LONGER_FROZEN	빙결 효과가 사라짐	
+ACCESSIBILITY_GAMEPLAY_DIFF_MULTIPLE_ENTITIES_NO_LONGER_FROZEN	빙결 효과가 사라짐	
+ACCESSIBILITY_GAMEPLAY_DIFF_ENTITY_BECAME_IMMUNE	면역 효과가 나타남	
+ACCESSIBILITY_GAMEPLAY_DIFF_MULTIPLE_ENTITIES_BECAME_IMMUNE	면역 효과가 나타남	
+ACCESSIBILITY_GAMEPLAY_DIFF_ENTITY_NO_LONGER_IMMUNE	면역 효과가 사라짐	
+ACCESSIBILITY_GAMEPLAY_DIFF_MULTIPLE_ENTITIES_NO_LONGER_IMMUNE	면역 효과가 사라짐	
+ACCESSIBILITY_GAMEPLAY_DIFF_ENTITY_BECAME_MAGNETIC	합체 효과가 나타남	
+ACCESSIBILITY_GAMEPLAY_DIFF_MULTIPLE_ENTITIES_BECAME_MAGNETIC	합체 효과가 나타남	
+ACCESSIBILITY_GAMEPLAY_DIFF_ENTITY_NO_LONGER_MAGNETIC	합체 효과가 사라짐	
+ACCESSIBILITY_GAMEPLAY_DIFF_MULTIPLE_ENTITIES_NO_LONGER_MAGNETIC	합체 효과가 사라짐	
+ACCESSIBILITY_GAMEPLAY_DIFF_ENTITY_BECAME_POISONOUS	독 효과가 나타남	
+ACCESSIBILITY_GAMEPLAY_DIFF_MULTIPLE_ENTITIES_BECAME_POISONOUS	독 효과가 나타남	
+ACCESSIBILITY_GAMEPLAY_DIFF_ENTITY_NO_LONGER_POISONOUS	독 효과가 사라짐	
+ACCESSIBILITY_GAMEPLAY_DIFF_MULTIPLE_ENTITIES_NO_LONGER_POISONOUS	독 효과가 사라짐	
+ACCESSIBILITY_GAMEPLAY_DIFF_ENTITY_BECAME_STEALTHED	은신 효과가 나타남	
+ACCESSIBILITY_GAMEPLAY_DIFF_MULTIPLE_ENTITIES_BECAME_STEALTHED	은신 효과가 나타남	
+ACCESSIBILITY_GAMEPLAY_DIFF_ENTITY_GAINED_STATS	{0} 획득	0=stats e.g. gained {taunt, 3 attack and 2 health}
+ACCESSIBILITY_GAMEPLAY_DIFF_MULTIPLE_ENTITIES_GAINED_STATS	{0} 획득	0=stats e.g. gained {taunt, 3 attack and 2 health}
+ACCESSIBILITY_GAMEPLAY_DIFF_ENTITY_LOST_STATS	{0} 잃음	0=stats e.g. lost {taunt, 3 attack and 2 health}
+ACCESSIBILITY_GAMEPLAY_DIFF_MULTIPLE_ENTITIES_LOST_STATS	{0} 잃음	0=stats e.g. lost {taunt, 3 attack and 2 health}
+
+ACCESSIBILITY_GAMEPLAY_DIFF_ENTITY_SPEECHES_FORMAT	{0} {1}	0=entities 1=effect e.g. {Your Hero and your Raid Leader} {took 3 damage}
+
+ACCESSIBILITY_GAMEPLAY_DIFF_PLAYER_ENTITY_FULL_NAME	아군 {0}	0=entity name e.g. Your {Raid Leader}
+ACCESSIBILITY_GAMEPLAY_DIFF_OPPONENT_ENTITY_FULL_NAME	상대 {0}	0=entity name e.g. Your opponent's {Raid Leader}
+ACCESSIBILITY_GAMEPLAY_DIFF_PLAYER_ENTITY_FULL_NAME_IN_LIST	아군 {0} {1}	0=ordinal number 1=entity name e.g. Your {second} {Raid Leader}
+ACCESSIBILITY_GAMEPLAY_DIFF_OPPONENT_ENTITY_FULL_NAME_IN_LIST	상대 {0} {1}	0=ordinal number 1=entity name e.g. Your opponent's {second} {Raid Leader}
+ACCESSIBILITY_GAMEPLAY_DIFF_MULTIPLE_ENTITIES	{0} {1}	0=number of entities 1=entity name e.g. {2} {Raid Leader}
+
+ACCESSIBILITY_GAMEPLAY_DIFF_GROUP_EVERYONE	모든 이	e.g. {everyone} took 2 damage
+ACCESSIBILITY_GAMEPLAY_DIFF_GROUP_EVERYONE_ELSE	다른 모든 이	e.g. {everyone else} took 2 damage
+ACCESSIBILITY_GAMEPLAY_DIFF_GROUP_ALL_MINIONS	모든 하수인	e.g. {All minions} took 2 damage
+ACCESSIBILITY_GAMEPLAY_DIFF_GROUP_ALL_OTHER_MINIONS	다른 모든 하수인	e.g. {All other minions} took 2 damage
+ACCESSIBILITY_GAMEPLAY_DIFF_GROUP_BOTH_HEROES	모든 영웅	e.g. {Both Heroes} took 2 damage
+ACCESSIBILITY_GAMEPLAY_DIFF_GROUP_ENEMIES	모든 적	e.g. {Your enemies} took 2 damage
+ACCESSIBILITY_GAMEPLAY_DIFF_GROUP_OTHER_ENEMIES	다른 모든 적	e.g. {Your other enemies} took 2 damage
+ACCESSIBILITY_GAMEPLAY_DIFF_GROUP_FRIENDLY_CHARACTERS	모든 아군	e.g. {Your friendly characters} took 2 damage
+ACCESSIBILITY_GAMEPLAY_DIFF_GROUP_OTHER_FRIENDLY_CHARACTERS	다른 모든 아군	e.g. {Your other friendly characters} took 2 damage
+ACCESSIBILITY_GAMEPLAY_DIFF_GROUP_OPPONENT_MINIONS	모든 적 하수인	e.g. {Your opponent's minions} took 2 damage
+ACCESSIBILITY_GAMEPLAY_DIFF_GROUP_OTHER_OPPONENT_MINIONS	다른 모든 적 하수인	e.g. {Your other opponent's minions} took 2 damage
+ACCESSIBILITY_GAMEPLAY_DIFF_GROUP_FRIENDLY_MINIONS	모든 아군 하수인	e.g. {Your minions} took 2 damage
+ACCESSIBILITY_GAMEPLAY_DIFF_GROUP_OTHER_FRIENDLY_MINIONS	다른 모든 아군 하수인	e.g. {Your other minions} took 2 damage
+ACCESSIBILITY_GAMEPLAY_DIFF_GROUP_FRIENDLY_SAME_NAME_ENTITIES	아군 {1} {0} 개체	0=count 1=minion name e.g. Your {2} {Raid Leader}
+ACCESSIBILITY_GAMEPLAY_DIFF_GROUP_OPPONENT_SAME_NAME_ENTITIES	상대 {1} {0} 개체	0=count 1=minion name e.g. Your opponent's {2} {Raid Leader}
+
+ACCESSIBILITY_GAMEPLAY_DIFF_MOVEMENT_PLAYER_EQUIPPED_WEAPON	아군 영웅 {0} 장착	0=weapon name e.g. your Hero equipped 1 {Fiery War Axe}
+ACCESSIBILITY_GAMEPLAY_DIFF_MOVEMENT_OPPONENT_EQUIPPED_WEAPON	적 영웅 {0} 장착	0=weapon name e.g. your opponent's Hero equipped 1 {Fiery War Axe}
+ACCESSIBILITY_GAMEPLAY_DIFF_MOVEMENT_PLAYER_HERO_CHANGED	아군 영웅이 교체됨; {0}	0=hero name e.g. your Hero became {Lord Jaraxxus}
+ACCESSIBILITY_GAMEPLAY_DIFF_MOVEMENT_OPPONENT_HERO_CHANGED	적 영웅이 교체됨; {0}	0=hero name e.g. your opponent's Hero became {Lord Jaraxxus}
+ACCESSIBILITY_GAMEPLAY_DIFF_MOVEMENT_PLAYER_HERO_POWER_CHANGED	아군 영웅 능력이 교체됨; {0}	0=hero power name e.g. your Hero Power became {Fireblast}
+ACCESSIBILITY_GAMEPLAY_DIFF_MOVEMENT_OPPONENT_HERO_POWER_CHANGED	적 영웅 능력이 교체됨; {0}	0=hero power name e.g. your opponent's Hero Power became {Fireblast}
+ACCESSIBILITY_GAMEPLAY_DIFF_MOVEMENT_ENTITY_RETURNED_TO_PLAYER_HAND	손으로 다시 가져옴	e.g. Your Bloodfen Raptor {returned to your hand}
+ACCESSIBILITY_GAMEPLAY_DIFF_MOVEMENT_MULTIPLE_ENTITIES_RETURNED_TO_PLAYER_HAND	손으로 다시 가져옴	e.g. Your 2 Bloodfen Raptor {returned to your hand}
+ACCESSIBILITY_GAMEPLAY_DIFF_MOVEMENT_ENTITY_RETURNED_TO_OPPONENT_HAND	상대의 손으로 다시 가져옴	e.g. Your Bloodfen Raptor {returned to your opponent's hand}
+ACCESSIBILITY_GAMEPLAY_DIFF_MOVEMENT_MULTIPLE_ENTITIES_RETURNED_TO_OPPONENT_HAND	상대의 손으로 다시 가져옴	e.g. Your 2 Bloodfen Raptor {returned to your opponent's hand}
+ACCESSIBILITY_GAMEPLAY_DIFF_MOVEMENT_ENTITY_MOVED_FROM_ZONE_TO_ZONE	{0}에서 {1}(으)로 이동	0=from zone name 1=to zone name e.g. Your Bloodfen raptor moved from {your hand} to {your opponent's deck}
+ACCESSIBILITY_GAMEPLAY_DIFF_MOVEMENT_MULTIPLE_ENTITIES_MOVED_FROM_ZONE_TO_ZONE	{0}에서 {1}(으)로 이동	0=from zone name 1=to zone name e.g. Your 2 Bloodfen raptor moved from {your hand} to {your opponent's deck}
+ACCESSIBILITY_GAMEPLAY_DIFF_MOVEMENT_ENTITY_MOVED_TO_ZONE	{0}(으)로 이동	0=zone name e.g. Your Bloodfen Raptor moved to {your opponent's deck}
+ACCESSIBILITY_GAMEPLAY_DIFF_MOVEMENT_MULTIPLE_ENTITIES_MOVED_TO_ZONE	{0}(으)로 이동	0=zone name e.g. Your 2 Bloodfen Raptor moved to {your opponent's deck}
+ACCESSIBILITY_GAMEPLAY_DIFF_MOVEMENT_ENTITY_MOVED_ZONES_GENERIC	이동됨	e.g. Your Bloodfen Raptor {moved zones}
+ACCESSIBILITY_GAMEPLAY_DIFF_MOVEMENT_MULTIPLE_ENTITIES_MOVED_ZONES_GENERIC	이동됨	e.g. Your 2 Bloodfen Raptor {moved zones}
+
+ACCESSIBILITY_GAMEPLAY_DIFF_MOVEMENT_CARD_ADDED_TO_PLAYER_HAND	{0} 손으로 가져옴	0=card name e.g. 1 {Murloc Raider} was added to your hand
+ACCESSIBILITY_GAMEPLAY_DIFF_MOVEMENT_CARDS_ADDED_TO_PLAYER_HAND	{0} 손으로 가져옴	0=card names e.g. {2 Murloc Raider} were added to your hand
+ACCESSIBILITY_GAMEPLAY_DIFF_MOVEMENT_CARD_ADDED_TO_OPPONENT_HAND	{0} 상대의 손으로 가져옴	0=card name e.g. 1 {Murloc Raider} was added to your opponent's hand
+ACCESSIBILITY_GAMEPLAY_DIFF_MOVEMENT_CARDS_ADDED_TO_OPPONENT_HAND	{0} 상대의 손으로 가져옴	0=card names e.g. {2 Murloc Raider} were added to your opponent's hand
+ACCESSIBILITY_GAMEPLAY_DIFF_MOVEMENT_CARD_ADDED_TO_PLAYER_DECK	{0} 덱에 섞어 넣음	0=card name e.g. 1 {Fireball} was shuffled into your deck
+ACCESSIBILITY_GAMEPLAY_DIFF_MOVEMENT_CARDS_ADDED_TO_PLAYER_DECK	{0} 덱에 섞어 넣음	0=card names e.g. {2 Fireball} were shuffled into your deck
+ACCESSIBILITY_GAMEPLAY_DIFF_MOVEMENT_CARD_ADDED_TO_OPPONENT_DECK	{0} 상대의 덱에 섞어 넣음	0=card name e.g. 1 {Fireball} was shuffled into your opponent's deck
+ACCESSIBILITY_GAMEPLAY_DIFF_MOVEMENT_CARDS_ADDED_TO_OPPONENT_DECK	{0} 상대의 덱에 섞어 넣음	0=card names e.g. {2 Fireball} were shuffled into your opponent's deck
+ACCESSIBILITY_GAMEPLAY_DIFF_MOVEMENT_CARD_ADDED_TO_PLAYER_BATTLEFIELD	나의 필드에 소환됨; {0}	0=card name e.g. 1 {Murloc Raider} was summoned into your battlefield
+ACCESSIBILITY_GAMEPLAY_DIFF_MOVEMENT_CARDS_ADDED_TO_PLAYER_BATTLEFIELD	나의 필드에 소환됨; {0}	0=card names e.g. {2 Murloc Raider} were summoned into your battlefield
+ACCESSIBILITY_GAMEPLAY_DIFF_MOVEMENT_CARD_ADDED_TO_OPPONENT_BATTLEFIELD	상대의 필드에 소환됨; {0}	0=card name e.g. 1 {Murloc Raider} was summoned into your opponent's battlefield
+ACCESSIBILITY_GAMEPLAY_DIFF_MOVEMENT_CARDS_ADDED_TO_OPPONENT_BATTLEFIELD	상대의 필드에 소환됨; {0}	0=card names e.g. {2 Murloc Raider} were summoned into your opponent's battlefield
+ACCESSIBILITY_GAMEPLAY_DIFF_MOVEMENT_CARDS_TAKEN_CONTROL_BY_PLAYER	{0} 하수인을 가져옴	0=card names
+ACCESSIBILITY_GAMEPLAY_DIFF_MOVEMENT_CARDS_TAKEN_CONTROL_BY_OPPONENT	{0} 하수인을 상대가 가져감	0=card names
+
+ACCESSIBILITY_GAMEPLAY_DIFF_PLAYER_GAINED_SPELL_DAMAGE	주문 공격력 {0} 증가	0=spell damage
+ACCESSIBILITY_GAMEPLAY_DIFF_PLAYER_LOST_SPELL_DAMAGE	주문 공격력 {0} 감소	0=spell damage
+ACCESSIBILITY_GAMEPLAY_DIFF_OPPONENT_GAINED_SPELL_DAMAGE	상대, 주문 공격력 {0} 증가	0=spell damage
+ACCESSIBILITY_GAMEPLAY_DIFF_OPPONENT_LOST_SPELL_DAMAGE	상대, 주문 공격력 {0} 감소	0=spell damage
+
+ACCESSIBILITY_GAMEPLAY_DIFF_PLAYER_GAINED_MANA	마나 {0} 획득	0=amount
+ACCESSIBILITY_GAMEPLAY_DIFF_OPPONENT_GAINED_MANA	상대, 마나 {0} 획득	0=amount
+ACCESSIBILITY_GAMEPLAY_DIFF_PLAYER_GAINED_MANA_AND_EMPTY_MANA_CRYSTALS	마나 {0}, 마나 수정 {1} 획득	0=mana gained 1=empty mana crystals gained
+ACCESSIBILITY_GAMEPLAY_DIFF_OPPONENT_GAINED_MANA_AND_EMPTY_MANA_CRYSTALS	상대, 마나 {0}, 마나 수정 {1} 획득	0=mana gained 1=empty mana crystals gained
+ACCESSIBILITY_GAMEPLAY_DIFF_PLAYER_GAINED_EMPTY_MANA_CRYSTALS	마나 수정 {0} 획득	0=amount
+ACCESSIBILITY_GAMEPLAY_DIFF_OPPONENT_GAINED_EMPTY_MANA_CRYSTALS	상대, 마나 수정 {0} 획득	0=amount
+
+ACCESSIBILITY_GAMEPLAY_SEE_PLAYER_HERO_HELP	아군 영웅을 조회하려면 {0}키를 누르세요.	0=v key
+ACCESSIBILITY_GAMEPLAY_SEE_OPPONENT_HERO_HELP	적 영웅을 조회하려면 {0}키를 누르세요.	0=f key
+ACCESSIBILITY_GAMEPLAY_READ_CARDS_HELP	위/아래 방향키를 이용하여 카드를 읽어볼 수 있습니다.	
+ACCESSIBILITY_GAMEPLAY_CONFIRM_TO_ATTACK_TARGET	공격하려면 {0}키를 누르세요.	0=Enter key
+ACCESSIBILITY_GAMEPLAY_PRESS_ENTER_TO_SUMMON_THIS_MINION	하수인을 소환하려면 {0}키를 누르세요.	0=Enter key
+ACCESSIBILITY_GAMEPLAY_OPPONENT_TURN_VOICE	지금은 상대의 턴입니다.	
+ACCESSIBILITY_GAMEPLAY_CONFIRM_END_TURN_HELP	차례를 마치려면 {0}키 또는 {1}키를 누르세요. 취소하려면 아무 키나 누르세요.	0=enter key 1=e key
+ACCESSIBILITY_GAMEPLAY_SEE_VALID_OPTIONS	사용 가능한 동작을 탐색하려면 {0}키를 누르세요.	0=tab key
+ACCESSIBILITY_GAMEPLAY_SEE_PLAYER_HAND_HELP	나의 손을 조회하려면 {0}키를 누르세요.	0=c key
+ACCESSIBILITY_GAMEPLAY_COUNT_OPPONENT_HAND_HELP	상대 손에 있는 카드 수를 조회하려면 {0}키를 누르세요.	0=Shift+c keys
+ACCESSIBILITY_GAMEPLAY_SEE_PLAYER_MINIONS_HELP	소환된 아군 하수인을 조회하려면 {0}키를 누르세요.	0=b key
+ACCESSIBILITY_GAMEPLAY_SEE_OPPONENT_MINIONS_HELP	소환된 적 하수인을 조회하려면 {0}키를 누르세요.	0=g key
+ACCESSIBILITY_GAMEPLAY_SEE_PLAYER_SECRETS_HELP	나의 비밀을 조회하려면 {0}키를 누르세요.	0=s key
+ACCESSIBILITY_GAMEPLAY_COUNT_OPPONENT_SECRETS_HELP	상대의 비밀을 조회하려면 {0}키를 누르세요.	0=Shift+s keys
+ACCESSIBILITY_GAMEPLAY_READ_PLAYER_WEAPON_HELP	나의 무기를 조회하려면 {0}키를 누르세요.	0=w key
+ACCESSIBILITY_GAMEPLAY_READ_OPPONENT_WEAPON_HELP	상대의 무기를 조회하려면 {0}키를 누르세요.	0=Shift+w keys
+ACCESSIBILITY_GAMEPLAY_READ_PLAYER_HERO_POWER_HELP	아군 영웅의 능력을 조회하려면 {0}키를 누르세요.	0=r key
+ACCESSIBILITY_GAMEPLAY_READ_OPPONENT_HERO_POWER_HELP	적 영웅의 능력을 조회하려면 {0}키를 누르세요.	0=Shift+r keys
+ACCESSIBILITY_GAMEPLAY_COUNT_PLAYER_DECK_HELP	나의 덱에 남은 카드 수를 조회하려면 {0}키를 누르세요.	0=d key
+ACCESSIBILITY_GAMEPLAY_COUNT_OPPONENT_DECK_HELP	상대의 덱에 남은 카드 수를 조회하려면 {0}키를 누르세요.	0=Shift+d keys
+ACCESSIBILITY_GAMEPLAY_READ_PLAYER_MANA_HELP	나의 마나를 조회하려면 {0}키를 누르세요.	0=a key
+ACCESSIBILITY_GAMEPLAY_READ_OPPONENT_MANA_HELP	상대의 마나를 조회하려면 {0}키를 누르세요.	0=Shift+a key
+ACCESSIBILITY_GAMEPLAY_READ_CARD_HELP	위/아래 방향키를 이용하여 카드를 읽어볼 수 있습니다.	
+ACCESSIBILITY_GAMEPLAY_READ_CARD_TOOLTIP_HELP	카드 효과에 대한 설명을 보려면 {0}키를 누르세요.	0=i key
+ACCESSIBILITY_GAMEPLAY_PLAY_CARD_HELP	카드를 내려면 {0}키를 누르세요.	0=Enter key
+ACCESSIBILITY_GAMEPLAY_TRADE_CARD_HELP	카드를 교환하려면 {0}키를 누르세요.	0=t key
+ACCESSIBILITY_GAMEPLAY_FORGE_CARD_HELP	이 카드를 제련하려면 {0}키를 누르세요	0=t key
+ACCESSIBILITY_GAMEPLAY_PREPARE_CARD_HELP	이 카드를 준비하려면 {0}키를 누르세요	0=t key
+ACCESSIBILITY_GAMEPLAY_SUMMON_MINION_HELP	하수인을 소환하려면 {0}키를 누르세요.	0=Enter key
+ACCESSIBILITY_GAMEPLAY_POSITION_LOCATION_HELP	이 장소를 놓으려면 {0}키를 누르세요	0=Enter key
+ACCESSIBILITY_GAMEPLAY_CHOICE_MODE_HELP	방향키로 선택지를 살펴보세요. 하나를 고르려면 {0}키를, 전장을 살펴보려면 {1}키를 누르세요	0=Enter key 1=tab key
+ACCESSIBILITY_GAMEPLAY_HIDDEN_CHOICE_HELP	이제 기존 키를 사용하여 보드 상태를 조회할 수 있습니다. 동작 목록으로 돌아가려면 {0}키를 누르세요.	0=tab key
+ACCESSIBILITY_GAMEPLAY_REWIND_MODE_HELP	구역 키로 전장 상태를 살펴보세요. 되돌리려면 {0}키를, 현재 상태를 유지하려면 {1}키를 누르세요.	0=U key 1=J key
+ACCESSIBILITY_GAMEPLAY_ASSEMBLE_PARTS_HELP	조립 중인 하수인을 보려면 세미콜론 키를 누르세요. 방향키로 조립 중인 하수인에 추가할 수 있는 카드를 살펴보세요. 선택한 카드의 첫 번째 줄을 추가하려면 왼쪽 대괄호를, 두 번째 줄을 추가하려면 오른쪽 대괄호를 누르세요.	
+ACCESSIBILITY_GAMEPLAY_ASSEMBLE_TARGET_HELP	위아래 방향키로 조립 중인 하수인을 살펴보세요. 조립 선택으로 돌아가려면 {0}키를 누르세요.	0=backspace key
+ACCESSIBILITY_GAMEPLAY_ASSEMBLE_CONFIRM_HELP	하수인이 마음에 들면 {0}키를 눌러 만드세요.	=0enter key
+ACCESSIBILITY_GAMEPLAY_REROLL_CHOICE_HELP	다시 뽑으려면 {0}키를 누르세요	0=R key
+ACCESSIBILITY_GAMEPLAY_CHOOSE_TARGET_HELP	{0}키 또는 바로가기 키를 이용하여 대상 목록을 탐색할 수 있습니다. 대상으로 지정하려면 {1}키, 취소하려면 {2}키를 누르세요.	0=Tab key 1=Enter key 2=Backspace key
+ACCESSIBILITY_GAMEPLAY_ATTACK_WITH_MINION_HELP	하수인으로 공격하려면 {0}키를 누르세요.	0=Enter key
+ACCESSIBILITY_GAMEPLAY_ATTACK_WITH_HERO_HELP	영웅으로 공격하려면 {0}키를 누르세요.	0=Enter key
+ACCESSIBILITY_GAMEPLAY_USE_HERO_POWER_HELP	영웅 능력을 사용하려면 {0}키를 누르세요.	0=Enter key
+ACCESSIBILITY_GAMEPLAY_READ_THROUGH_VALID_TARGETS	지정 가능한 대상 목록을 탐색하려면 {0}키를 누르세요.	0=Tab key
+ACCESSIBILITY_GAMEPLAY_ATTACK_THIS_MINION_HELP	하수인을 공격하려면 {0}키를 누르세요.	0=Enter key
+ACCESSIBILITY_GAMEPLAY_CANCEL_ATTACK_HELP	공격을 취소하려면 {0}키를 누르세요.	0=Backspace key
+ACCESSIBILITY_GAMEPLAY_CANCEL_HELP	취소하려면 {0}키를 누르세요.	0=Backspace key
+ACCESSIBILITY_GAMEPLAY_SUMMONING_CHOOSE_POSITION_HELP	왼쪽/오른쪽 방향키를 이용하여 하수인의 위치를 선택하세요.	
+ACCESSIBILITY_GAMEPLAY_OPEN_HISTORY_LOG_HELP	플레이 기록을 보려면 {0}키를 누르세요.	0=y key
+ACCESSIBILITY_GAMEPLAY_READ_HISTORY_HELP	위/아래 방향키를 이용하여 플레이 기록을 탐색할 수 있습니다. 닫으려면 {0}키를 누르세요.	0=Backspace key
+ACCESSIBILITY_GAMEPLAY_END_TURN_HELP	차례를 마치려면 {0}키를 누르세요.	0=e key
+
+ACCESSIBILITY_GAMEPLAY_HISTORY_LOG_EMPTY	아직 플레이 기록이 없습니다.	
+ACCESSIBILITY_GAMEPLAY_HISTORY_LOG_ENTRY_FORMAT	{2} ; {0} / {1}	0=current entry 1=number of entries 2=entry e.g. {5} of {7} {your Hero took 5 damage}
+ACCESSIBILITY_GAMEPLAY_HISTORY_LOG_CLOSE	플레이 기록을 닫습니다.	
+
+ACCESSIBILITY_GAMEPLAY_SPECIAL_STARTING_PLAYER_BATTLEFIELD	개전 효과 발동; {0}	0=starting cards e.g. Your battlefield starts with {4 Gates of Theramore}
+ACCESSIBILITY_GAMEPLAY_SPECIAL_STARTING_OPPONENT_BATTLEFIELD	상대 개전 효과 발동; {0}	0=starting cards e.g. Your opponent's battlefield starts with {1 Vicious Bear Trap}
+
+ACCESSIBILITY_BATTLEGROUNDS_PARTY_PLAYER_JOINED	{0} 참가함	0 is player name
+ACCESSIBILITY_BATTLEGROUNDS_PARTY_PLAYER_DECLINED_INVITE	{0} 초대 거절함	0 is player name
+ACCESSIBILITY_BATTLEGROUNDS_PARTY_PLAYER_LEFT	{0} 나감	0 is player name
+ACCESSIBILITY_BATTLEGROUNDS_GAMEPLAY_READ_CARD_TIER	{0}단계	0=card tier
+ACCESSIBILITY_BATTLEGROUNDS_GAMEPLAY_READ_CARD_COST	{0}골드	0=card cost
+ACCESSIBILITY_BATTLEGROUNDS_GAMEPLAY_READ_CARD_CHRONUM_COST	{0} 크로넘	0=card cost
+ACCESSIBILITY_BATTLEGROUNDS_GAMEPLAY_DARKMOON_TICKET	경품	In the tavern view
+ACCESSIBILITY_BATTLEGROUNDS_GAMEPLAY_RECRUIT_PHASE_START_DESCRIBE	선술집 {0}단계, {1}골드	0=tavern tier 1=amount of gold when recruit phase starts e.g. Tavern tier 2 and 5 gold
+ACCESSIBILITY_BATTLEGROUNDS_GAMEPLAY_COMBAT_PHASE_START_DESCRIBE	{0}단계, {1}, 생명력 {2}, 하수인 {3} 조우함	0=opponent's tavern tier 1=opponent's Hero 2=opponent's Hero health 3=number of opponent minions e.g. You face a tier 3 Chenvaala with 30 Health and 5 minions
+ACCESSIBILITY_BATTLEGROUNDS_GAMEPLAY_COMBAT_PHASE_START_DESCRIBE_INCLUDE_ARMOR	{0}단계, {1}, 생명력 {2}, 방어도 {4}, 하수인 {3} 조우함	0=opponent's tavern tier 1=opponent's Hero 2=opponent's Hero health 3=number of opponent minions 4=opponent's armor e.g. You face a tier 3 Chenvaala with 30 Health, 2 armor and 5 minions
+ACCESSIBILITY_BATTLEGROUNDS_GAMEPLAY_COMBAT_PHASE_START_DESCRIBE_AGAINST_DEAD_PLAYER	{0} 조우함	0=Kel'Thuzad i.e. dead player with 0 health e.g. You face {Kel'Thuzad}
+ACCESSIBILITY_BATTLEGROUNDS_GAMEPLAY_READ_PLAYER_GOLD_CURRENT_AND_TOTAL	{0}골드 보유 중, 최대 {1}	0=current gold 1=total gold
+ACCESSIBILITY_BATTLEGROUNDS_GAMEPLAY_READ_PLAYER_GOLD	{0}골드 보유 중	0=current and total gold
+ACCESSIBILITY_BATTLEGROUNDS_GAMEPLAY_READ_PLAYER_CHRONUM	{0} 크로넘 보유 중	0=current and total chronum
+ACCESSIBILITY_BATTLEGROUNDS_GAMEPLAY_READ_REMAINING_GOLD	{0}골드 남음	0=amount e.g. {3} gold remaining
+ACCESSIBILITY_BATTLEGROUNDS_GAMEPLAY_ZONE_MINIONS_FOR_SALE	판매 중인 하수인	Read when you press g in the recruit phase
+ACCESSIBILITY_BATTLEGROUNDS_GAMEPLAY_ZONE_PLAYER_TRINKETS	장신구	Read when you press q
+ACCESSIBILITY_BATTLEGROUNDS_GAMEPLAY_ZONE_OPPONENT_TRINKETS	적 장신구	Read when you press shift+q
+ACCESSIBILITY_BATTLEGROUNDS_GAMEPLAY_SEE_ZONE_MINIONS_FOR_SALE_EMPTY	판매 중인 하수인 없음	
+ACCESSIBILITY_BATTLEGROUNDS_GAMEPLAY_QUERY_BUY_MINION	{0} 하수인을 구매할까요?	0=minion name e.g. Buy Tarecgosa?
+ACCESSIBILITY_BATTLEGROUNDS_GAMEPLAY_QUERY_SELL_MINION	{0} 하수인을 판매할까요?	0=minion name e.g. Sell Tarecgosa?
+ACCESSIBILITY_BATTLEGROUNDS_GAMEPLAY_QUERY_FREEZE_TAVERN	빙결할까요?	
+ACCESSIBILITY_BATTLEGROUNDS_GAMEPLAY_QUERY_FREEZE_TAVERN_FOR_N_GOLD	{0}골드을 지불하고 빙결할까요?	0=amount e.g. Freeze tavern for 1 gold?
+ACCESSIBILITY_BATTLEGROUNDS_GAMEPLAY_QUERY_UNFREEZE_TAVERN	빙결을 중단할까요?	
+ACCESSIBILITY_BATTLEGROUNDS_GAMEPLAY_QUERY_REFRESH_TAVERN_FOR_N_GOLD	{0}골드를 지불하고 다른 하수인 라인업을 가져올까요?	0=amount e.g. Refresh tavern for 1 gold?
+ACCESSIBILITY_BATTLEGROUNDS_GAMEPLAY_QUERY_UPGRADE_TAVERN_FOR_N_GOLD	{0}골드를 지불하고 선술집을 강화할까요?	0=amount e.g. Upgrade tavern for 3 gold?
+ACCESSIBILITY_BATTLEGROUNDS_GAMEPLAY_QUERY_BUY_DARK_GIFT	어둠의 선물이 있는 하수인을 {0}골드에 살까요?	0=cost
+ACCESSIBILITY_BATTLEGROUNDS_GAMEPLAY_QUERY_REROLL_HERO	{0}토큰을 지불하고 새로고침할까요?	0=amount e.g. Reroll for {1} token?
+ACCESSIBILITY_BATTLEGROUNDS_GAMEPLAY_READ_PLAYER_TOKENS	{0}토큰 보유 중	0=amount e.g. You have 5 tokens
+ACCESSIBILITY_BATTLEGROUNDS_GAMEPLAY_BUY_TRINKET	장신구를 살까요!	
+
+ACCESSIBILITY_BATTLEGROUNDS_GAMEPLAY_READ_ANOMALY	변형물: {0}; {1}	0=Anomaly name 1=Anomaly text e.g. Anomaly: {Grapnel of the Titans}; {The first minion you buy each turn is free.}
+
+ACCESSIBILITY_BATTLEGROUNDS_GAMEPLAY_QUERY_MOVE_MINION_TO_LAST_POSITION	끝으로 옮길까요?	
+ACCESSIBILITY_BATTLEGROUNDS_GAMEPLAY_QUERY_MOVE_MINION_TO_FIRST_POSITION	처음으로 옮길까요?	
+ACCESSIBILITY_BATTLEGROUNDS_GAMEPLAY_QUERY_MOVE_MINION_BETWEEN	{0}, {1} 사이로 옮길까요?	Move between {Murloc Raider} and {Bloodfen Raptor}?
+
+ACCESSIBILITY_BATTLEGROUNDS_GAMEPLAY_LEADERBOARDS_PLAYER_STATS_DEALT_DAMAGE	{1}에게 {0}의 피해 줌	0=damage dealt 1=opponent Hero e.g. Dealt {10} damage to {Millhouse Manastorm}
+ACCESSIBILITY_BATTLEGROUNDS_GAMEPLAY_LEADERBOARDS_PLAYER_STATS_TOOK_DAMAGE	{1}으로부터 {0}의 피해 받음	0=damage taken 1=opponent Hero e.g. Took {10} damage from {Millhouse Manastorm}
+ACCESSIBILITY_BATTLEGROUNDS_GAMEPLAY_LEADERBOARDS_PLAYER_STATS_TIED	{0}과 동률	0=opponent Hero e.g. Tied with {Millhouse Manastorm}
+
+ACCESSIBILITY_BATTLEGROUNDS_GAMEPLAY_DIFF_MOVEMENT_CARD_ADDED_TO_TAVERN	{0} 선술집에 추가됨	0=card name e.g. 1 {Murloc Raider} appeared in Bob's Tavern
+ACCESSIBILITY_BATTLEGROUNDS_GAMEPLAY_DIFF_MOVEMENT_CARDS_ADDED_TO_TAVERN	{0} 선술집에 추가됨	0=card name e.g. 1 {Murloc Raider} and 2 {Tarecgosa} appeared in Bob's Tavern
+ACCESSIBILITY_BATTLEGROUNDS_GAMEPLAY_DIFF_MOVEMENT_CARD_ADDED_TO_HAND	{0} 가져옴	0=card name e.g. You got 1 {Murloc Raider}
+ACCESSIBILITY_BATTLEGROUNDS_GAMEPLAY_DIFF_MOVEMENT_CARDS_ADDED_TO_HAND	{0} 가져옴	0=card name e.g. You got 1 {Murloc Raider} and 1 {Tarecgosa}
+ACCESSIBILITY_BATTLEGROUNDS_GAMEPLAY_DIFF_BARTENDER_ENTITY_FULL_NAME	아군 {0}	0=entity name e.g. Your bartender's {Raid Leader}
+ACCESSIBILITY_BATTLEGROUNDS_GAMEPLAY_DIFF_BARTENDER_ENTITY_FULL_NAME_IN_LIST	아군 {0} {1}	0=ordinal number 1=entity name e.g. Your bartender's {second} {Raid Leader}
+ACCESSIBILITY_BATTLEGROUNDS_GAMEPLAY_DIFF_GROUP_BARTENDER_MINIONS	아군 하수인	e.g. {Your bartender's minions} took 2 damage
+ACCESSIBILITY_BATTLEGROUNDS_GAMEPLAY_DIFF_GROUP_OTHER_BARTENDER_MINIONS	적 하수인	e.g. {Your other bartender's minions} took 2 damage
+ACCESSIBILITY_BATTLEGROUNDS_GAMEPLAY_DIFF_GROUP_BARTENDER_SAME_NAME_ENTITIES	아군 {0} {1}	0=count 1=minion name e.g. Your bartender's {2} {Raid Leader}
+
+ACCESSIBILITY_BATTLEGROUNDS_GAMEPLAY_COMBAT_PHASE_ENDED_PLAYER_WON	아군 하수인 {0}개체 생존함	e.g. You won with {2} surviving minions
+ACCESSIBILITY_BATTLEGROUNDS_GAMEPLAY_COMBAT_PHASE_ENDED_OPPONENT_WON	적 하수인 {0}개체 생존함	e.g. Your opponent won with {2} surviving minions
+ACCESSIBILITY_BATTLEGROUNDS_GAMEPLAY_COMBAT_PHASE_ENDED_N_PLAYERS_DIED	{0}명 탈락함	e.g. {2} players died
+ACCESSIBILITY_BATTLEGROUNDS_GAMEPLAY_COMBAT_PHASE_ENDED_N_PLAYERS_REMAINING	생존자 {0}명	e.g. {2} players remaining
+ACCESSIBILITY_BATTLEGROUNDS_GAMEPLAY_READ_PLAYER_BUDDY_METER	전우 게이지 {0}%	0=buddy meter progress e.g. Buddy Meter {45}%
+ACCESSIBILITY_BATTLEGROUNDS_GAMEPLAY_ZONE_HERO_BUDDY	전우	
+
+ACCESSIBILITY_BATTLEGROUNDS_GAMEPLAY_READ_PLAYER_GOLD_HELP	남은 골드를 확인하려면 {0}키를 누르세요.	0=a key
+ACCESSIBILITY_BATTLEGROUNDS_GAMEPLAY_READ_TAVERN_INFORMATION_HELP	선술집 상태를 확인하려면 {0}키를 누르세요.	0=t key
+ACCESSIBILITY_BATTLEGROUNDS_GAMEPLAY_READ_HERO_BUDDY_HELP	전우를 확인하려면 {0}키를 누르세요.	0=d key
+ACCESSIBILITY_BATTLEGROUNDS_GAMEPLAY_READ_PLAYER_TRINKETS_HELP	장신구를 확인하려면 {0}키를 누르세요.	0=q key
+ACCESSIBILITY_BATTLEGROUNDS_GAMEPLAY_READ_NEXT_OPPONENT_STATS_HELP	다음 상대의 상태를 확인하려면 {0}키를 누르세요.	0=n key
+ACCESSIBILITY_BATTLEGROUNDS_GAMEPLAY_READ_LEADERBOARD_HELP	순위를 확인하려면 {0}키를 누르세요.	0=l key
+ACCESSIBILITY_BATTLEGROUNDS_GAMEPLAY_READ_MY_STATS_HELP	내 상태를 확인하려면 {0}키를 누르세요.	0=m key
+ACCESSIBILITY_BATTLEGROUNDS_GAMEPLAY_READ_RACES_IN_GAME_HELP	이번 게임의 종족을 확인하려면 {0}키를 누르세요.	0=o key
+ACCESSIBILITY_BATTLEGROUNDS_GAMEPLAY_HERO_REROLL_HELP	현재 영웅을 새로고침하려면 {0}키를 누르세요.	0=R key
+
+ACCESSIBILITY_BATTLEGROUNDS_TIMEWARPED_TAVERN_HELP	{0}키와 방향키로 판매 중인 하수인을 살펴보세요. 하수인을 사려면 {1}키를 누르세요. 이 선술집의 하수인은 골드 대신 크로넘으로 삽니다. 남은 크로넘을 확인하려면 {2}키를 누르세요. 계속하려면 크로넘을 모두 써야 합니다.	0=G key 1=Enter key 2=A key
+
+ACCESSIBILITY_BATTLEGROUNDS_DUOS_GAMEPLAY_QUERY_PASS_CARD	{0} 카드를 넘겨줄까요?	0=card name e.g. Pass {Tarecgosa}?
+ACCESSIBILITY_BATTLEGROUNDS_DUOS_GAMEPLAY_SWITCH_TO_TEAMMATES_BOARD	파트너 게임판	Spoken when you switch to viewing your teammate's board in Duos
+ACCESSIBILITY_BATTLEGROUNDS_DUOS_GAMEPLAY_SWITCH_TO_PLAYERS_BOARD	내 게임판	Spoken when you switch to viewing your board in Duos
+ACCESSIBILITY_BATTLEGROUNDS_DUOS_GAMEPLAY_TEAMMATE_CHOSE_HERO	파트너 {0} 선택함	0=hero name e.g. Your teammate chose {Al'Akir}
+
+ACCESSIBILITY_BATTLEGROUNDS_DUOS_GAMEPLAY_NO_PING	핑 표시된 카드가 없습니다.	
+ACCESSIBILITY_BATTLEGROUNDS_DUOS_GAMEPLAY_ENTITY_PINGED	{0} 카드에 {1} 핑 표시함	0=pinged card 1=ping type e.g. {Your teammate's Tarecgosa} is pinged with {Question mark}
+ACCESSIBILITY_BATTLEGROUNDS_GAMEPLAY_CARD_PINGED_LINE	{0} 핑 표시함	0=ping type e.g. Pinged with {Question mark}
+ACCESSIBILITY_BATTLEGROUNDS_DUOS_GAMEPLAY_TEAMMATES_ENTITY_FULL_NAME	파트너의 {0}	0= card name e.g. Your teammate's Tarecgosa
+ACCESSIBILITY_BATTLEGROUNDS_DUOS_GAMEPLAY_PING_EXCLAMATION	느낌표	
+ACCESSIBILITY_BATTLEGROUNDS_DUOS_GAMEPLAY_PING_CHECK	승인	
+ACCESSIBILITY_BATTLEGROUNDS_DUOS_GAMEPLAY_PING_CROSS	거절	
+ACCESSIBILITY_BATTLEGROUNDS_DUOS_GAMEPLAY_PING_WARP	포탈	
+ACCESSIBILITY_BATTLEGROUNDS_DUOS_GAMEPLAY_PING_QUESTION	물음표	
+
+ACCESSIBILITY_UI_POPUP	팝업	
+ACCESSIBILITY_UI_REWARDS_TITLE	보상	
+ACCESSIBILITY_UI_UNKNOWN_POPUP	아직 접근할 수 없는 팝업입니다. 업데이트를 기다리거나, 비시각장애인의 도움을 받을 수 있습니다.	
+ACCESSIBILITY_UI_UNKNOWN_DIALOG	아직 접근할 수 없는 대화상자입니다. 업데이트를 기다리거나, 비시각장애인의 도움을 받을 수 있습니다.	
+
+ACCESSIBILITY_UI_ALERT_POPUP_TITLE	경고	
+
+ACCESSIBILITY_UI_REWARD_SCROLL_HELP	방향키를 이용하여 보상 목록을 탐색할 수 있습니다.	
+
+ACCESSIBILITY_UI_QUEST_NOTIFICATION_POPUP_HELP	방향키를 이용하여 퀘스트 내용을 조회할 수 있습니다.	
+
+ACCESSIBILITY_UI_WELCOME_QUESTS_HELP	방향키를 이용하여 퀘스트 내용을 조회할 수 있습니다.	
+
+ACCESSIBILITY_UI_REWARD_TITLE	보상 획득	
+ACCESSIBILITY_UI_REWARD_HELP	방향키를 이용하여 보상 내용을 확인할 수 있습니다.	
+
+ACCESSIBILITY_UI_RANKED_INTRO_POPUP	등급 시스템이 업데이트되었습니다. 온라인에서 더 많은 정보를 찾을 수 있습니다.	
+
+ACCESSIBILITY_UI_RANKED_BONUS_STARS_POPUP	지난 시즌 등급전의 활약으로 추가 별 {0}개를 받았습니다.	0=star bonus amount
+
+ACCESSIBILITY_UI_RECONNECT_HELPER_DIALOG_TITLE	다시 연결 대화상자	
+
+ACCESSIBILITY_UI_SEASON_END_DIALOG_RANK_EARNED	{0} 시즌을 {1} 등급으로 마쳤습니다.	0=season name 1=rank name e.g. {July 2021 season} has ended. You achieved the rank of {Diamond 1}
+ACCESSIBILITY_UI_SEASON_END_DIALOG_CHEST_EARNED	보상 상자를 얻었습니다.	
+ACCESSIBILITY_UI_SEASON_END_DIALOG_CHEST_EARNED_HELP	상자를 열려면 {0}키를 누르세요.	0=Enter key
+ACCESSIBILITY_UI_SEASON_END_DIALOG_SEASON_WELCOME	{0} 시즌이 시작되었습니다.	0=season name e.g. The {August 2021 season} has begun!
+ACCESSIBILITY_UI_SEASON_END_DIALOG_REDUCED_WELCOME	새로운 시즌이 시작되었습니다.	
+ACCESSIBILITY_UI_SEASON_END_DIALOG_REMINDER_CHEST	{0}경기에서 승리하여 상자를 보상으로 받으세요.	0=number of games
+ACCESSIBILITY_UI_SEASON_END_DIALOG_REMINDER_CARDBACK	{0}경기에서 승리하여 카드 뒷면을 보상으로 받으세요.	0=number of games
+
+ACCESSIBILITY_UI_CARD_LIST_POPUP_HELP	방향키를 이용하여 카드를 읽을 수 있습니다.	
+
+ACCESSIBILITY_UI_CHEST_REWARD_DISPLAY_TITLE	보상 상자 팝업	
+ACCESSIBILITY_UI_CHEST_REWARD_DISPLAY_HELP	보상 상자를 열려면 {0}키를 누르세요.	0=Enter key
+
+ACCESSIBILITY_UI_REWARD_BOXES_DISPLAY_TITLE	보상 상자 {0}개를 얻었습니다.	
+ACCESSIBILITY_UI_REWARD_BOXES_DISPLAY_HELP	방향키를 이용하여 목록을 탐색하고, {0}키를 눌러 보상 상자를 열 수 있습니다.	0=Enter key
+
+ACCESSIBILITY_UI_QUEST_NO_NAME_XP_ONLY	경험치 {0}점 퀘스트	0=xp rewarded by quest. Note: these quests don't have a name
+ACCESSIBILITY_UI_QUEST_REWARD_DESCRIPTION	보상 {0}	0=rewards e.g. Rewards {2 cards and 1 card pack from recent expansions}
+ACCESSIBILITY_UI_QUEST_REWARD_CHOOSE_ONE_DESCRIPTION	보상 선택 {0}	0=possible rewards e.g. Rewards 1 of {2 card packs from recent expansions, 2 cards and 2 hero skins}
+
+ACCESSIBILITY_UI_QUEST_LOG_NO_QUESTS	퀘스트 없음	
+ACCESSIBILITY_UI_QUEST_LOG_ABANDON_QUEST	포기하려면 {0}키를 누르세요.	0=a key
+ACCESSIBILITY_UI_QUEST_LOG_REROLL_QUEST	교체하려면 {0}키를 누르세요.	0=r key
+
+ACCESSIBILITY_UI_TRACK_REWARD_LEVEL_UP	보상의 길 레벨이 {0}(으)로 올랐습니다.	0=track reward level e.g. You've reached level {3}
+ACCESSIBILITY_UI_TRACK_REWARD_XP_GAIN	경험치 {0}점을 얻었습니다.	0=XP gained e.g. You've gained {50} XP
+ACCESSIBILITY_UI_TRACK_REWARD_XP_GAIN_FROM_QUEST	퀘스트를 완수하여 경험치 {0}점을 얻었습니다.	0=xp rewarded by quest e.g. You've gained {1500} XP for completing a quest
+
+ACCESSIBILITY_UI_RANK_CHANGE_UI_CURRENT_RANK	현재 랭크는 {0}입니다.	0=rank name e.g. You are currently Bronze 10
+ACCESSIBILITY_UI_RANK_CHANGE_UI_NEW_RANK	이제부터 랭크는 {0}입니다.	0=rank name e.g. You are now Diamond 1
+ACCESSIBILITY_UI_RANK_CHANGE_UI_CURRENT_STARS	별 {1}개 중 {0}개를 달고 있습니다.	0=current stars 1=star slots e.g. You have {1} out of {3} stars
+ACCESSIBILITY_UI_RANK_CHANGE_UI_EARNED_STARS	별 {0}개를 얻었습니다.	0=number of stars earned e.g. You've earned {1} star
+ACCESSIBILITY_UI_RANK_CHANGE_UI_LOST_STARS	별 {0}개를 잃었습니다.	0=number of stars lost e.g. You've lost {1} star
+ACCESSIBILITY_UI_RANK_CHANGE_UI_STAR_BONUS_MULT	추가 별 {0}배!	0=star bonus e.g. Star bonus! Times {4}
+ACCESSIBILITY_UI_RANK_CHANGE_UI_WIN_STREAK_MULT	연승 보너스 {0}배!	0=win streak bonus e.g. Win Streak bonus! Times {2}
+
+ACCESSIBILITY_UI_BATTLEGROUNDS_RATING_CHANGE_INCREASED	MMR이 {0} 오릅니다.	0=rating increase e.g. Your rating increased by 50
+ACCESSIBILITY_UI_BATTLEGROUNDS_RATING_CHANGE_DECREASED	MMR이 {0} 떨어집니다.	0=rating decrease e.g. Your rating decreased by 50
+ACCESSIBILITY_UI_BATTLEGROUNDS_RATING_CHANGE_NEW_RATING	이제부터 MMR은 {0}입니다.	0=new rating e.g. Your rating is now 1337
+ACCESSIBILITY_UI_BATTLEGROUNDS_RATING_NO_CHANGE	MMR이 유지됩니다: {0}	0=rating e.g. Your rating is still 1337
+ACCESSIBILITY_UI_BATTLEGROUNDS_MULLIGAN_PLAYERS_READY	{1}명 중 {0}명 준비됨	0=number of players ready 1=total number of players e.g. {5} out of {8} players ready
+
+ACCESSIBILITY_UI_REWARD_TYPE_REWARD_PACKAGE	보상 상자	
+ACCESSIBILITY_UI_REWARD_TYPE_ONE_CARD_PACK	카드 팩 한 개	
+ACCESSIBILITY_UI_REWARD_TYPE_ONE_CARD	카드 한 장	
+ACCESSIBILITY_UI_REWARD_TYPE_ONE_CARD_BACK	카드 뒷면 한 개	
+ACCESSIBILITY_UI_REWARD_TYPE_ONE_MOUNT	탈것 하나	
+ACCESSIBILITY_UI_REWARD_TYPE_ONE_MINI_SET	미니세트 한 개	
+ACCESSIBILITY_UI_REWARD_TYPE_UNKNOWN	미지의 보상 한 개	
+ACCESSIBILITY_UI_REWARD_N_TICKETS	티켓 {0}장	0=number of tickets
+ACCESSIBILITY_UI_REWARD_MINI_SET_WITH_N_CARDS	카드 {0}장 미니세트	0=number of cards
+ACCESSIBILITY_UI_REWARD_N_ARCANE_ORBS	아케인 오브 {0}개	0=amount
+ACCESSIBILITY_UI_REWARD_N_ARCANE_DUST	신비한 가루 {0}개	0=amount
+ACCESSIBILITY_UI_REWARD_N_CARD_PACKS	카드 팩 {0}개	0=amount
+ACCESSIBILITY_UI_REWARD_N_GOLD	{0}골드	0=amount
+ACCESSIBILITY_UI_REWARD_CARD_FROM_CLASS	{1} 직업 카드 카피 {0}장	0=number of copies 1=class e.g. {2} copies of 1 {mage} card
+ACCESSIBILITY_UI_REWARD_CORE_CARD_FROM_CLASS	{1} 직업 핵심 카드 카피 {0}장	0=number of copies 1=class e.g. {2} copies of 1 core {mage} card
+ACCESSIBILITY_UI_REWARD_GOLDEN_HERO	황금의 {0}	0=Hero name e.g. Golden Jaina Proudmoore
+ACCESSIBILITY_UI_REWARD_CLASS_HERO	{0} 영웅	0=class e.g. Mage Hero
+ACCESSIBILITY_UI_REWARD_CLASS_UNLOCK_PROGRESS	{1}개 중 {0}개의 영웅을 잠금 해제했습니다.	0=number of unlocked Heroes 1=total number of Heroes
+ACCESSIBILITY_UI_REWARD_CARD	카피 {0}장	0=number of copies
+ACCESSIBILITY_UI_REWARD_N_HERO_SKINS	영웅 스킨 {0}개	0=amount
+ACCESSIBILITY_UI_REWARD_N_CARD_BACKS	카드 뒷면 {0}개	0=amount
+ACCESSIBILITY_UI_REWARD_N_ARENA_TICKETS	투기장 입장권 {0}장	0=amount
+ACCESSIBILITY_UI_REWARD_N_RUNESTONES	룬스톤 {0}개	0=amount
+ACCESSIBILITY_UI_REWARD_N_ADVENTURES	모험 {0}개	0=amount
+ACCESSIBILITY_UI_REWARD_N_TAVERN_BRAWL_TICKETS	선술집 입장권 {0}장	0=amount
+ACCESSIBILITY_UI_REWARD_N_CUSTOM_COINS	동전 외형 {0}개	0=amount
+ACCESSIBILITY_UI_REWARD_XP_BOOST	경험치 부스트 {0}%	0=amount
+ACCESSIBILITY_UI_REWARD_N_MINI_SETS	미니세트 {0}개	0=amount
+ACCESSIBILITY_UI_REWARD_N_BATTLEGROUNDS_HERO_SKINS	전장 영웅 스킨 {0}개	0=amount
+ACCESSIBILITY_UI_REWARD_N_BATTLEGROUNDS_GUIDE_SKINS	전장 스킨 {0}개	0=amount
+ACCESSIBILITY_UI_REWARD_N_BATTLEGROUNDS_EMOTES	전장 감정 표현 {0}개	0=amount
+ACCESSIBILITY_UI_REWARD_N_BATTLEGROUNDS_STRIKES	전장 타격 효과 {0}개	0=amount
+ACCESSIBILITY_UI_REWARD_DECK	하스스톤 덱	
+ACCESSIBILITY_UI_REWARD_LOANER_DECKS	덱을 빌렸습니다!	
+ACCESSIBILITY_UI_REWARD_GAME_MODE	새 모드가 잠금 해제되었습니다!	
+ACCESSIBILITY_UI_REWARD_NEW_CLASS_STRENGTHS	강점: {0}	0=list of strengths of the class
+ACCESSIBILITY_UI_REWARD_NEW_CLASS_WEAKNESSES	약점: {0}	0=list of weaknesses of the class
+ACCESSIBILITY_UI_REWARD_N_BATTLEGROUNDS_TOKENS	전장 토큰 {0}개	0=amount of tokens e.g. {4} Battlegrounds tokens
+
+ACCESSIBILITY_UI_SOCIAL_MENU_NAME	소셜 메뉴	
+ACCESSIBILITY_UI_SOCIAL_BATTLETAG_COPIED_TO_CLIPBOARD	배틀태그를 클립보드로 복사합니다.	
+ACCESSIBILITY_UI_SOCIAL_CHAT_MESSAGE_RECEIVED	{0}님의 메시지: {1}	0=sender name 1=message e.g. Message from {Player}: {Hello}
+ACCESSIBILITY_UI_SOCIAL_CHAT_MESSAGE_SENT	{0}님에게 보냄: {1}	0=receiver name 1=message e.g. Message to {Player}: {Hello}
+ACCESSIBILITY_UI_SOCIAL_CHAT_TYPE_MESSAGE_PROMPT	메시지를 입력하세요.	
+ACCESSIBILITY_UI_SOCIAL_CHAT_SEND_MESSAGE	메시지 보내기	
+ACCESSIBILITY_UI_SOCIAL_INVITE_FRIEND_TO_BG	전장으로 초대하기	
+ACCESSIBILITY_UI_SOCIAL_INVITE_TO_BRAWL	선술집 난투에 초대하기	
+ACCESSIBILITY_UI_SOCIAL_FRIEND_NO_CHALLENGE	지금은 {0}에게 도전할 수 없습니다.	
+
+ACCESSIBILITY_UI_REPORTING_POPUP_NO_SUBCOMPLAINTS_SELECTED	옵션 하나 이상을 선택하세요.	
+
+ACCESSIBILITY_UI_REWARDS_TRACK_READ_LEVEL	현재 레벨 보기	
+ACCESSIBILITY_UI_REWARDS_TRACK_XP_PROGRESS	레벨 업 경험치 {0} / {1}	
+ACCESSIBILITY_UI_REWARDS_TRACK_CLAIM_REWARDS	보상 {0}개 받기	0=number of rewards e.g. Claim {5} rewards
+ACCESSIBILITY_UI_REWARDS_TRACK_CLAIM_REWARDS_NO_REWARDS	이미 모든 레벨 보상을 받았습니다.	
+ACCESSIBILITY_UI_REWARDS_TRACK_DECK_CHOICE_CONFIRMATION_PROMPT	정말로 이 덱을 선택할까요? 선택하려면 {0}키, 취소하려면 {1}키를 누르세요.	0=enter key 1=backspace key
+ACCESSIBILITY_UI_REWARDS_TRACK_BROWSE_DECK_HELP	방향키를 이용하여 덱에 있는 카드를 탐색할 수 있습니다. 선택하려면 {0}키, 덱 목록으로 돌아가려면 {1}키를 누르세요.	0=enter key 1=backspace key
+
+ACCESSIBILITY_UI_SHOP_READ_GOLD	골드 보기	
+ACCESSIBILITY_UI_SHOP_READ_RUNESTONES	룬스톤 보기	
+ACCESSIBILITY_UI_SHOP_READ_ARCANE_ORBS	아케인 오브 읽기	China only
+ACCESSIBILITY_UI_SHOP_BUY_PACKS	카드 팩 구입	
+ACCESSIBILITY_UI_SHOP_BUY_MINI_SETS	미니세트 구입	
+ACCESSIBILITY_UI_SHOP_BUY_HERO_SKINS	영웅 스킨 구입	
+ACCESSIBILITY_UI_SHOP_BUY_BUNDLES	묶음 상품 구입	
+ACCESSIBILITY_UI_SHOP_BUY_OTHERS	기타 구입	
+ACCESSIBILITY_UI_SHOP_ITEM_READ_DESCRIPTION	설명 보기	
+ACCESSIBILITY_UI_SHOP_ITEM_BUY_FOR_N_GOLD	{0}골드로 지금 구입	0=amount e.g. Buy for {100} gold
+ACCESSIBILITY_UI_SHOP_ITEM_BUY_FOR_N_RUNESTONES	{0} 룬스톤으로 지금 구입	0=amount e.g. Buy for {100} rrunestones
+ACCESSIBILITY_UI_SHOP_ITEM_BUY_FOR_N_ARCANE_ORBS	아케인 오브 {0}개로 구매	China only, 0=amount e.g. Buy for {100} arcane orbs
+ACCESSIBILITY_UI_SHOP_ITEM_GET_FOR_FREE	무료로 얻기	Some items in the shop are free
+ACCESSIBILITY_UI_SHOP_READ_CARDS	카드 보기	
+ACCESSIBILITY_UI_SHOP_READ_CARDS_HELP	방향키를 이용하여 카드를 읽을 수 있습니다.	
+ACCESSIBILITY_UI_SHOP_PURCHASE_COMPLETE_GOLD_REMAINING	남은 골드 {0}	0=amount e.g. {150} gold remaining
+ACCESSIBILITY_UI_SHOP_PURCHASE_COMPLETE_RUNESTONES_REMAINING	남은 룬스톤 {0}	0=amount e.g. {150} runestones remaining
+ACCESSIBILITY_UI_SHOP_PURCHASE_COMPLETE_ARCANE_ORBS_REMAINING	아케인 오브 {0}개 남음	0=amount e.g. {150} arcane orbs remaining
+ACCESSIBILITY_UI_SHOP_NOT_ENOUGH_RUNESTONES	룬스톤이 부족합니다.	
+ACCESSIBILITY_UI_SHOP_NOT_ENOUGH_ARCANE_ORBS	아케인 오브가 부족합니다	China only
+ACCESSIBILITY_UI_SHOP_CURRENCY_CONVERSION_PAGE_HELP	좌우 방향키로 전환할 룬스톤 수를 조절하세요	China only
+ACCESSIBILITY_UI_SHOP_CURRENCY_CONVERSION_PAGE_MAX_AMOUNT	룬스톤을 최대 {0}개까지 아케인 오브로 전환할 수 있습니다. 룬스톤 1개는 아케인 오브 10개입니다	China only. 0=Max amount
+
+ACCESSIBILITY_SCREEN_GO_BACK	뒤로 가기	
+
+ACCESSIBILITY_SCREEN_FATAL_ERROR_SCREEN_TITLE	심각한 오류가 발생했습니다.	
+
+ACCESSIBILITY_SCREEN_END_GAME_SCREEN_HERO_LEVEL_UP	영웅 레벨이 {0}(으)로 올랐습니다.	0=level
+
+ACCESSIBILITY_SCREEN_CHOOSE_ADVENTURER_SCREEN_TITLE	모험가 선택 화면	
+ACCESSIBILITY_SCREEN_CHOOSE_MISSION_TITLE	모험 선택 화면	
+ACCESSIBILITY_SCREEN_CHOOSE_MISSION_OPTION	{0}, {1}	0 = mission number, 1 = completion status
+ACCESSIBILITY_SCREEN_PLAYING_LOCKED_MISSION	잠긴 모험입니다.	
+ACCESSIBILITY_SCREEN_MISSION_LOCKED	잠김	
+ACCESSIBILITY_SCREEN_MISSION_AVAILABLE	가능	
+ACCESSIBILITY_SCREEN_MISSION_COMPLETED	완료됨	
+ACCESSIBILITY_SCREEN_CHOOSE_ADVENTURER_SCREEN_HERO_CHOSEN_HELP	시작하려면 {0}키, 취소하고 메인 메뉴로 돌아가려면 {1}키를 누르세요.	0=Enter key 1=Backspace key
+
+ACCESSIBILITY_SCREEN_ADVENTURE_SCREEN_TITLE	모험 화면	
+ACCESSIBILITY_SCREEN_ADVENTURE_SCREEN_ADVENTURE_MENU_TITLE	모험 메뉴	
+ACCESSIBILITY_SCREEN_ADVENTURE_SCREEN_ADVENTURE_MENU_PLAY_OPTION	시작하기	
+ACCESSIBILITY_SCREEN_ADVENTURE_SCREEN_ADVENTURE_MENU_READ_DECK_OPTION	덱 보기	
+ACCESSIBILITY_SCREEN_ADVENTURE_SCREEN_ADVENTURE_MENU_RETIRE_OPTION	중단하기	
+ACCESSIBILITY_SCREEN_ADVENTURE_SCREEN_WAITING_FOR_VO_HELP	음성 해설이 끝나기를 기다리고 있습니다.	
+ACCESSIBILITY_SCREEN_ADVENTURE_SCREEN_READING_DECK_HELP	방향키를 이용하여 카드를 읽을 수 있습니다.	
+ACCESSIBILITY_SCREEN_ADVENTURE_SCREEN_CANT_READ_DECK	덱 확인이 불가능한 모험입니다.	
+ACCESSIBILITY_SCREEN_ADVENTURE_SCREEN_ADVENTURE_COMPLETE	모험 끝!	
+ACCESSIBILITY_SCREEN_ADVENTURE_SCREEN_PROGRESS_MESSAGE	전체 {1} 중 {0} 진행 중	0=current opponent number 1=number of opponents
+
+ACCESSIBILITY_SCREEN_CHOOSE_ADVENTURE_SCREEN_MENU_TITLE	모험 선택 화면	
+ACCESSIBILITY_SCREEN_CHOOSE_ADVENTURE_SCREEN_MENU_BOOK_OF_HEROES_OPTION	영웅들의 이야기	
+ACCESSIBILITY_SCREEN_CHOOSE_ADVENTURE_SCREEN_MENU_BOOK_OF_MERCENARIES_OPTION	용병들의 이야기	
+ACCESSIBILITY_SCREEN_CHOOSE_ADVENTURE_SCREEN_MENU_ASHES_PROLOGUE_OPTION	황폐한 아웃랜드 프롤로그	
+ACCESSIBILITY_SCREEN_CHOOSE_ADVENTURE_SCREEN_MENU_DEATH_KNIGHT_PROLOGUE_OPTION	리치 왕의 진군 프롤로그	
+ACCESSIBILITY_SCREEN_CHOOSE_ADVENTURE_SCREEN_PRACTICE_CHOOSE_DIFFICULTY_MENU_TITLE	난이도 선택	
+ACCESSIBILITY_SCREEN_CHOOSE_ADVENTURE_SCREEN_PRACTICE_CHOOSE_DIFFICULTY_MENU_NORMAL_OPTION	일반	
+ACCESSIBILITY_SCREEN_CHOOSE_ADVENTURE_SCREEN_PRACTICE_CHOOSE_DIFFICULTY_MENU_EXPERT_OPTION	영웅	
+ACCESSIBILITY_SCREEN_CHOOSE_ADVENTURE_SCREEN_PRACTICE_CHOOSE_EXPERT_LOCKED	보통 난이도의 상대를 모두 물리쳐야 영웅 난이도에 도전할 수 있습니다.	
+
+ACCESSIBILITY_SCREEN_CHOOSE_OPPONENT_MENU_UNDEFEATED_OPPONENT_LABEL	무패	
+
+ACCESSIBILITY_SCREEN_COLLECTION_MANAGER_BROWSE_COLLECTION	컬렉션 둘러보기	
+ACCESSIBILITY_SCREEN_COLLECTION_MANAGER_EDIT_DECK	덱 수정	
+ACCESSIBILITY_SCREEN_COLLECTION_MANAGER_DELETE_DECK	덱 삭제	
+ACCESSIBILITY_SCREEN_COLLECTION_MANAGER_RECIPE_OWNED_CARDS_COUNT	{1}장 중 {0}장 채움	0=number of owned cards in deck recipe 1=number of cards in deck e.g. {20} of {30} cards owned
+ACCESSIBILITY_SCREEN_COLLECTION_MANAGER_RECIPE_CHOOSE_HELP	이 레시피로 덱을 만들려면 {0}키, 다른 레시피를 선택하려면 {1}키를 누르세요.	0=Enter key 1=Backspace key
+ACCESSIBILITY_SCREEN_COLLECTION_MANAGER_CUSTOM_DECK_CHOOSE_HELP	커스텀 덱을 만들려면 {0}키, 다른 레시피를 선택하려면 {1}키를 누르세요.	0=Enter key 1=Backspace key
+ACCESSIBILITY_SCREEN_COLLECTION_MANAGER_EDIT_DECK_MENU_ADD_CARDS_OPTION	카드 추가	
+ACCESSIBILITY_SCREEN_COLLECTION_MANAGER_EDIT_DECK_MENU_SEE_DECK_OPTION	덱 보기	
+ACCESSIBILITY_SCREEN_COLLECTION_MANAGER_EDIT_DECK_MENU_SEE_SIDEBOARD_OPTION	사이드 덱 보기	
+ACCESSIBILITY_SCREEN_COLLECTION_MANAGER_EDIT_DECK_MENU_LOAD_SAVED_VERSION_OPTION	저장된 버전 불러오기	
+ACCESSIBILITY_SCREEN_COLLECTION_MANAGER_EDIT_DECK_MENU_BACK_TO_DECK_OPTION	덱으로 돌아가기	Used when editing a sideboard
+ACCESSIBILITY_SCREEN_COLLECTION_MANAGER_EDIT_DECK_MENU_SEE_DECK_OPTION_EMPTY_DECK	덱이 비었습니다.	
+ACCESSIBILITY_SCREEN_COLLECTION_MANAGER_EDIT_DECK_MENU_SEE_DECK_OPTION_EMPTY_SIDEBOARD	사이드 덱이 비었습니다.	
+ACCESSIBILITY_SCREEN_COLLECTION_MANAGER_EDIT_DECK_CARDS_IN_DECK	{1}장 중 {0}장 채움	0=number of cards in deck 1=max number of cards in deck e.g. {10} of {30} cards in deck
+ACCESSIBILITY_SCREEN_COLLECTION_MANAGER_EDIT_DECK_COST_OF_MINIONS_IN_DECK	하수인 비용: 마나 {1} 중 {0}	Spoken when Vyranoth is in the current deck. 0=current cost of minions 1=target cost for Vyranoth's effect to trigger e.g. Cost of minions: {10} of {100} mana
+ACCESSIBILITY_SCREEN_COLLECTION_MANAGER_EDIT_DECK_CARDS_IN_SIDEBOARD	사이드 덱 {1}장 중 {0}장 채움	0=number of cards in sideboard 1=max number of cards in sideboard e.g. {10} of {30} cards in sideboard
+ACCESSIBILITY_SCREEN_COLLECTION_MANAGER_EDIT_DECK_INVALID_CARD	유효하지 않습니다.	
+ACCESSIBILITY_SCREEN_COLLECTION_MANAGER_EDIT_DECK_SIDEBOARD	사이드 덱	Used in place of the deck name when editing a sideboard
+ACCESSIBILITY_SCREEN_COLLECTION_MANAGER_EDIT_DECK_FORMAT_CHANGED	유형이 변경됨	
+ACCESSIBILITY_SCREEN_COLLECTION_MANAGER_READ_COLLECTION_HELP	방향키를 이용하여 카드를 읽을 수 있습니다. 직업 간 이동을 원하면 {0}키를 누르세요.	0=Tab key
+ACCESSIBILITY_SCREEN_COLLECTION_MANAGER_READ_COLLECTION_FILTERS_HELP	마나별로 카드를 필터링해서 보고 싶다면 숫자 키를 누르세요. 컬렉션 내에서 전체 검색하려면 {0}키를 누르세요.	0=ctrl+f
+ACCESSIBILITY_SCREEN_COLLECTION_MANAGER_READ_COINS_HELP	방향키와 {0}키를 이용하여 사용 가능한 모든 동전을 확인할 수 있습니다.	0=Enter key
+ACCESSIBILITY_SCREEN_COLLECTION_MANAGER_READ_CARD_BACKS_HELP	방향키와 {0}키를 이용하여 사용 가능한 모든 카드 뒷면을 확인할 수 있습니다.	0=Enter key
+ACCESSIBILITY_SCREEN_COLLECTION_MANAGER_READ_HERO_SKINS_HELP	방향키와 {0}키를 이용하여 사용 가능한 모든 영웅 스킨을 확인할 수 있습니다.	0=Enter key
+ACCESSIBILITY_SCREEN_COLLECTION_MANAGER_READ_BATTLEGROUNDS_HERO_SKINS_HELP	방향키와 {0}키로 사용할 수 있는 영웅 스킨을 살펴보세요. 가진 스킨과 모든 스킨을 전환하려면 {1}키를 누르세요.	0=Enter key 1=Tab key
+ACCESSIBILITY_SCREEN_COLLECTION_MANAGER_EDIT_DECK_ADD_CARD_HELP	카드를 덱에 추가하려면 {0}키를 누르세요.	0=Enter key
+ACCESSIBILITY_SCREEN_COLLECTION_MANAGER_EDIT_DECK_REMOVE_CARD_HELP	카드를 덱에서 제거하려면 {0}키를 누르세요.	0=Enter key
+ACCESSIBILITY_SCREEN_COLLECTION_MANAGER_EDIT_DECK_CRAFT_CARD_HELP	카드를 조합하거나, 분해하려면 {0}키를 누르세요.	0=Shift+Enter
+ACCESSIBILITY_SCREEN_COLLECTION_MANAGER_EDIT_DECK_RENAME_DECK_PROMPT	새로운 덱 이름을 입력하세요.	
+ACCESSIBILITY_SCREEN_COLLECTION_MANAGER_SEARCH_PROMPT	검색어를 입력하세요.	
+ACCESSIBILITY_SCREEN_COLLECTION_MANAGER_MANA_FILTER_ON	{0} 마나 필터 켬	{0} mana crystal filter e.g. {7+} mana filter on
+ACCESSIBILITY_SCREEN_COLLECTION_MANAGER_MANA_FILTER_OFF	마나 필터 끔	
+ACCESSIBILITY_SCREEN_COLLECTION_MANAGER_CHANGE_SET	세트 변경	Used for changing between standard cards, wild cards, united in stormwind, etc.
+ACCESSIBILITY_SCREEN_COLLECTION_MANAGER_FAVORITE_HERO_SKIN_SET	영웅 스킨 선호를 변경했습니다.	Spoken after setting a new favorite Hero Skin
+ACCESSIBILITY_SCREEN_COLLECTION_MANAGER_FAVORITE_BATTLEGROUNDS_GUIDE_SKIN_SET	바텐더 선호를 변경했습니다.	Spoken after setting a new favorite bartender in Battlegrounds
+ACCESSIBILITY_SCREEN_COLLECTION_MANAGER_FAVORITE_BATTLEGROUNDS_FINISHER_SET	타격 효과 선호를 변경했습니다.	Spoken after setting a new favorite strike in Battlegrounds
+ACCESSIBILITY_SCREEN_COLLECTION_MANAGER_FAVORITE_CARD_BACK_SET	카드 뒷면 선호를 변경했습니다.	Spoken after setting a new favorite Card Back
+ACCESSIBILITY_SCREEN_COLLECTION_MANAGER_FAVORITE_COIN_SET	동전 외형 선호를 변경했습니다.	Spoken after setting a new favorite Coin
+
+ACCESSIBILITY_SCREEN_COLLECTION_MANAGER_CRAFTING_CRAFT_CARDS	카드 제작	
+ACCESSIBILITY_SCREEN_COLLECTION_MANAGER_CRAFTING_READ_DUST	신비한 가루 조회	
+ACCESSIBILITY_SCREEN_COLLECTION_MANAGER_CRAFTING_MASS_DISENCHANT_FOR_N_DUST	카드 {0}장에서 신비한 가루 {1}개 추출	0=number of extra cards 1=amount of dust e.g. Disenchant 5 extra cards for {100} Arcane Dust
+ACCESSIBILITY_SCREEN_COLLECTION_MANAGER_CRAFTING_READ_CARD	카드 읽기	
+ACCESSIBILITY_SCREEN_COLLECTION_MANAGER_CRAFTING_READ_RELATED_CARDS	관련된 카드 읽기	
+ACCESSIBILITY_SCREEN_COLLECTION_MANAGER_CRAFTING_READ_FLAVOR	플레이버 텍스트 읽기	
+ACCESSIBILITY_SCREEN_COLLECTION_MANAGER_CRAFTING_CRAFT_CARD_FOR_N_DUST	신비의 가루 {0}개 조합	0=amount of dust e.g. Craft for {100} Arcane Dust
+ACCESSIBILITY_SCREEN_COLLECTION_MANAGER_CRAFTING_DISENCHANT_CARD_FOR_N_DUST	신비의 가루 {0}개 추출	0=amount of dust e.g. Disenchant to gain {100} Arcane Dust
+ACCESSIBILITY_SCREEN_COLLECTION_MANAGER_CRAFTING_CRAFT_CARD_ERROR_NOT_ENOUGH_DUST	신비의 가루가 부족합니다.	
+ACCESSIBILITY_SCREEN_COLLECTION_MANAGER_CRAFTING_CRAFT_CARD_ERROR_CARD_LIMIT_REACHED	그 카드의 사본은 이미 충분히 가지고 있습니다.	
+ACCESSIBILITY_SCREEN_COLLECTION_MANAGER_CRAFTING_CRAFT_CARD_DONE	카드 제작 완료	
+ACCESSIBILITY_SCREEN_COLLECTION_MANAGER_CRAFTING_DISENCHANT_DONE	추출 완료	
+
+ACCESSIBILITY_SCREEN_COLLECTION_MANAGER_BATTLEGROUNDS_BROWSE_HERO_SKINS	영웅 스킨 둘러보기	
+ACCESSIBILITY_SCREEN_COLLECTION_MANAGER_BATTLEGROUNDS_BROWSE_GUIDE_SKINS	바텐더 둘러보기	
+ACCESSIBILITY_SCREEN_COLLECTION_MANAGER_BATTLEGROUNDS_BROWSE_FINISHERS	타격 효과 둘러보기	
+ACCESSIBILITY_SCREEN_COLLECTION_MANAGER_BATTLEGROUNDS_HERO_SKIN_FILTER_MODE_OWNED	가진 영웅 스킨:	Spoken when the battlegrounds collection is filtered to show only owned hero skins
+ACCESSIBILITY_SCREEN_COLLECTION_MANAGER_BATTLEGROUNDS_HERO_SKIN_FILTER_MODE_ALL	모든 영웅 스킨:	Spoken when the battlegrounds collection is filtered to show all hero skins
+
+ACCESSIBILITY_SCREEN_PACK_OPENING_OPEN_CARDS_HELP	방향키와 {0}키를 이용하여 카드를 개봉할 수 있습니다.	0=Enter key
+ACCESSIBILITY_SCREEN_PACK_OPENING_MASS_PACK_OPENING_HELP	방향키와 {0}키를 이용하여 카드를 하나씩 개봉할 수 있습니다. 모든 카드를 개봉하려면 {1}키를 누르세요.	0=enter key 1=space key
+ACCESSIBILITY_SCREEN_PACK_OPENING_CATCHUP_PACK_OPENING_HELP	방향키를 이용하여 새 카드를 탐색할 수 있습니다. 계속하려면 {0}키를 누르세요.	0=enter key
+ACCESSIBILITY_SCREEN_PACK_OPENING_NO_CARD_PACKS	가진 카드 팩이 없습니다.	
+
+ACCESSIBILITY_MASS_PACK_OPENING_QUANTITY_PROMPT	팩 몇 개를 개봉할까요? {0}에서 {1} 사이의 값을 입력하세요.	0=minimum value 1=maximum value
+ACCESSIBILITY_MASS_PACK_OPENING_QUANTITY_PROMPT_ERROR	{0}에서 {1} 사이의 값을 입력해야 합니다.	0=minimum quantity 1=maximum quantity
+
+ACCESSIBILITY_MASS_PACK_OPENING_SUMMARY_LEGENDARY_COUNT	전설 카드 {0}장	0=number of cards
+ACCESSIBILITY_MASS_PACK_OPENING_SUMMARY_EPIC_COUNT	특급 카드 {0}장	0=number of cards
+ACCESSIBILITY_MASS_PACK_OPENING_SUMMARY_RARE_COUNT	희귀 카드 {0}장	0=number of cards
+ACCESSIBILITY_MASS_PACK_OPENING_SUMMARY_COMMON_COUNT	일반 카드 {0}장	0=number of cards
+ACCESSIBILITY_MASS_PACK_OPENING_SUMMARY_CLASS_COUNT	{1} 카드 {0}장	0=number of cards 1=class name
+ACCESSIBILITY_MASS_PACK_OPENING_SUMMARY_HELP	방향키를 이용하여 받은 카드 요약 정보를 확인할 수 있습니다. 다 확인했다면 {0}키를 누르세요.	0=enter key
+
+ACCESSIBILITY_SCREEN_DECK_PICKER_TRAY_DISPLAY_LOANER_DECK	{0}까지 덱 빌림	
+
+ACCESSIBILITY_SCREEN_HEARTHSTONE_PLAY_HEARTHSTONE	하스스톤 플레이	
+ACCESSIBILITY_SCREEN_HEARTHSTONE_RANKED_READ_RANK	현재 등급 보기	
+ACCESSIBILITY_SCREEN_HEARTHSTONE_RANKED_READ_RANK_CURRENT_STARS	별 {1}개 중 {0}개	0=current stars 1=star slots e.g. {1} out of {3} stars
+ACCESSIBILITY_SCREEN_HEARTHSTONE_RANKED_READ_RANK_CURRENT_STAR_BONUS	추가 별 {0}점	0=current star bonus e.g. {2} star bonus
+
+ACCESSIBILITY_SCREEN_BATTLEGROUNDS_SEE_PARTY	참가자 보기	
+ACCESSIBILITY_SCREEN_BATTLEGROUNDS_READ_STATS	상태 확인	
+ACCESSIBILITY_SCREEN_BATTLEGROUNDS_OPTIONS_NARRATE_ATTACKS	전투 중 공격 읽기	
+ACCESSIBILITY_SCREEN_BATTLEGROUNDS_SWITCH_TO_DUOS	태그로 전환	
+ACCESSIBILITY_SCREEN_BATTLEGROUNDS_SWITCH_TO_SOLO	솔로로 전환	
+
+ACCESSIBILITY_SCREEN_BATTLEGROUNDS_PARTY_MEMBER_WAITING	초대됨	
+ACCESSIBILITY_SCREEN_BATTLEGROUNDS_PARTY_MEMBER_READY	준비됨	
+ACCESSIBILITY_SCREEN_BATTLEGROUNDS_PARTY_MEMBER_LEADER	리더	
+ACCESSIBILITY_SCREEN_BATTLEGROUNDS_PARTY_MEMBER_NOT_READY	준비 중	
+ACCESSIBILITY_SCREEN_BATTLEGROUNDS_PARTY_MEMBER_SPECTATE	플레이 중	
+
+ACCESSIBILITY_TOAST_QUEST_PROGRESS_TOAST_TITLE	퀘스트 진행 축하 알림	
+ACCESSIBILITY_TOAST_QUEST_PROGRESS_TOAST_PROGRESS	{1} 중 {0} 진행 완료	0=current progress 1=total
+
+ACCESSIBILITY_TOAST_QUEST_TOAST_TITLE	퀘스트를 완수했습니다!	
+
+ACCESSIBILITY_TUTORIAL_LOADING_TUTORIAL	여정의 시작 불러오는 중	
+ACCESSIBILITY_TUTORIAL_WELCOME_BACK	여정의 시작에 다시 온 것을 환영합니다.	
+
+ACCESSIBILITY_TUTORIAL_NARRATOR_INTRO	앞으로 6경기를 플레이하며 게임 조작법을 배워볼 것입니다.	
+ACCESSIBILITY_TUTORIAL_NARRATOR_HELP_KEYS	도움이 필요하다면 언제든지 {0}키를 누르세요. 여정의 시작이 끝난 이후에도 언제든지 {0}키를 눌러 도움을 받을 수 있습니다.	0=F1 key
+ACCESSIBILITY_TUTORIAL_NARRATOR_INTRO_END	준비가 되었나요?	
+ACCESSIBILITY_TUTORIAL_FREE_STARTING_PACK	앞에는 입문자를 위한 기본 마법사 팩이 있습니다. {0}키를 눌러 개봉해보세요.	0=Enter key
+ACCESSIBILITY_TUTORIAL_NICE_WORK	바로 그거죠.	
+ACCESSIBILITY_TUTORIAL_NICE_JOB	잘하고 있어요.	
+ACCESSIBILITY_TUTORIAL_NICE_ONE	잘했어요.	
+ACCESSIBILITY_TUTORIAL_GOOD_JOB	그렇죠.	
+ACCESSIBILITY_TUTORIAL_YOU_GOT_IT	잘 따라오고 있군요.	
+ACCESSIBILITY_TUTORIAL_REMEMBER_HOW_TO_DO_IT	어떻게 하는지 기억하시나요?	
+ACCESSIBILITY_TUTORIAL_REMEMBER_HOW_TO_DO_THAT	방법이 기억 나시나요?	
+ACCESSIBILITY_TUTORIAL_TRY_IT_OUT	다른 방법으로 시도해보세요.	
+ACCESSIBILITY_TUTORIAL_ALL_RIGHT	네, 맞습니다.	
+ACCESSIBILITY_TUTORIAL_LETS_LEARN_HOW	어떻게 하는지 배워볼까요?	
+ACCESSIBILITY_TUTORIAL_CAN_YOU_DO_IT	할 수 있나요?	
+ACCESSIBILITY_TUTORIAL_THINK_YOU_CAN_DO_IT	할 수 있습니까?	
+ACCESSIBILITY_TUTORIAL_GOT_IT	알겠습니다.	
+ACCESSIBILITY_TUTORIAL_NO_ENDTURN_HP	영웅 능력을 사용하지 않았습니다. {0}키를 눌러 선택하세요.	0=r key
+
+ACCESSIBILITY_TUTORIAL_HOGGER_START	첫번째 상대는 놀인 들창코입니다. 이제 강력한 마법사인 제이나 프라우드무어 입장에서 플레이하게 될 것입니다.	
+ACCESSIBILITY_TUTORIAL_HOGGER_FORCE_CARD_READ	방향키를 이용하여 카드를 먼저 읽어보세요.	
+ACCESSIBILITY_TUTORIAL_HOGGER_SUMMON_MINION_FIRST	방금 뽑은 하수인을 먼저 소환하세요.	
+ACCESSIBILITY_TUTORIAL_HOGGER_FORCE_LOOK_AT_OPPONENT_MINIONS_FIRST	{0}키와 방향키를 이용하여 상대가 처음으로 소환한 하수인을 확인할 수 있습니다.	0=g key
+ACCESSIBILITY_TUTORIAL_HOGGER_2_0	턴이 시작될 때마다 덱에서 카드 한 장을 뽑습니다. 어떤 카드를 뽑았는지 확인해볼까요?	
+ACCESSIBILITY_TUTORIAL_HOGGER_2_1	{0}키를 눌러 손에 있는 카드를 볼 수 있습니다.	0=c key
+ACCESSIBILITY_TUTORIAL_HOGGER_2_2	이 카드는 하수인 카드인 '멀록 약탈꾼'입니다.	
+ACCESSIBILITY_TUTORIAL_HOGGER_2_2B	이 카드를 내면 아군 영웅을 위해 싸우는 생명체를 소환합니다.	
+ACCESSIBILITY_TUTORIAL_HOGGER_2_2D	이 생명체를 소환하려면 마나 1이 필요하고, 공격력 1과 생명력 2를 가지고 있습니다.	
+ACCESSIBILITY_TUTORIAL_HOGGER_2_3	한번 소환해볼까요?	
+ACCESSIBILITY_TUTORIAL_HOGGER_2_4	{0}키를 눌러 할 수 있습니다.	0=Enter key
+ACCESSIBILITY_TUTORIAL_HOGGER_2_5	확인은 {0}키, 취소는 {1}키를 누르세요.	0=Enter key 1=Backspace key
+ACCESSIBILITY_TUTORIAL_HOGGER_2_6	하수인을 소환하더라도 바로 공격할 수는 없고, 다음 턴이 올 때까지 기다려야 합니다.	
+ACCESSIBILITY_TUTORIAL_HOGGER_3_0	적 하수인이 영웅을 공격하여 약간의 피해를 줍니다.	
+ACCESSIBILITY_TUTORIAL_HOGGER_3_1	생명력이 얼마나 남았는지 확인해볼까요?	
+ACCESSIBILITY_TUTORIAL_HOGGER_3_2	위/아래 방향키를 이용하여 영웅 카드를 읽어볼 수 있습니다.	
+ACCESSIBILITY_TUTORIAL_HOGGER_3_2_HELP	{0}키와 방향키를 이용하여 영웅의 남은 생명력을 확인할 수 있습니다.	0=v key
+ACCESSIBILITY_TUTORIAL_HOGGER_3_3	생명력이 0이 되면 패배하게 됩니다. 물론 28이면 지금 앞에 있는 적에겐 차고 넘치죠.	
+ACCESSIBILITY_TUTORIAL_HOGGER_3_4	이제 적 영웅도 살펴볼까요? {0}키를 눌러보세요.	0=f key
+ACCESSIBILITY_TUTORIAL_HOGGER_3_5	남은 체력을 어떻게 볼 수 있을까요?	
+ACCESSIBILITY_TUTORIAL_HOGGER_3_5_HELP	방향키를 이용하여 적 영웅 카드를 조회할 수 있습니다.	
+ACCESSIBILITY_TUTORIAL_HOGGER_3_6	적 영웅의 생명력이 0이 되면 이깁니다.	
+ACCESSIBILITY_TUTORIAL_HOGGER_3_7	그럼 계속해 볼까요?	
+ACCESSIBILITY_TUTORIAL_HOGGER_4_1	새로운 하수인 카드를 뽑았습니다. 이 하수인도 소환할 수 있을까요?	
+ACCESSIBILITY_TUTORIAL_HOGGER_4_1_HELP	{0}키와 {1}키를 이용하여 하수인을 소환할 수 있습니다.	0=c key 1=Enter key
+ACCESSIBILITY_TUTORIAL_HOGGER_4_2	필드에 먼저 소환된 하수인이 있다면, 왼쪽/오른쪽 방향키를 이용하여 새 하수인을 불러낼 위치를 선택할 수 있습니다.	
+ACCESSIBILITY_TUTORIAL_HOGGER_4_4	필드에는 두 하수인이 소환되어 있습니다. 물론 방금 소환한 하수인은 공격 차례가 올 때까지 기다려야겠죠?	
+ACCESSIBILITY_TUTORIAL_HOGGER_4_5	이제 필드를 탐색하는 법을 배워볼까요?	
+ACCESSIBILITY_TUTORIAL_HOGGER_4_6	왼쪽/오른쪽 방향키를 이용하여 아군 하수인들을 둘러볼 수 있습니다.	
+ACCESSIBILITY_TUTORIAL_HOGGER_4_6_HELP	{0}키와 방향키를 이용하여 소환된 하수인들을 확인할 수 있습니다.	0=b key
+ACCESSIBILITY_TUTORIAL_HOGGER_4_8	적 하수인들도 확인해볼까요? {0}키를 눌러보세요.	0=g key
+ACCESSIBILITY_TUTORIAL_HOGGER_4_9	이 하수인 카드를 읽을 수 있나요?	
+ACCESSIBILITY_TUTORIAL_HOGGER_4_9_HELP	위/아래 방향키를 이용하여 적 하수인들을 둘러볼 수 있습니다.	
+ACCESSIBILITY_TUTORIAL_HOGGER_4_10	자 그럼, 이제 이 하수인을 공격해볼까요?	
+ACCESSIBILITY_TUTORIAL_HOGGER_4_11	지난 턴에 소환했던 멀록 약탈꾼을 선택해보세요.	
+ACCESSIBILITY_TUTORIAL_HOGGER_4_11_HELP	{0}키를 눌러 하수인 목록을 불러오고, {1}키를 눌러 공격을 시작할 수 있습니다.	0=b key 1=Enter key
+ACCESSIBILITY_TUTORIAL_HOGGER_4_12	{0}키를 눌러 적 하수인을 공격하세요.	0=Enter key
+ACCESSIBILITY_TUTORIAL_HOGGER_4_13	적 하수인을 공격할 수 있나요?	
+ACCESSIBILITY_TUTORIAL_HOGGER_4_13_HELP	{0}키와 {1}키를 이용하여 적 하수인을 공격할 수 있습니다.	0=g key 1=Enter key
+ACCESSIBILITY_TUTORIAL_HOGGER_4_16	두 하수인은 똑같이 공격력 2와 생명력 1을 가지고 있어 둘 다 처치되었습니다.	
+ACCESSIBILITY_TUTORIAL_HOGGER_4_17	다른 하수인은 지쳐서 행동이 불가능합니다. 차례를 마치는 법을 기억하고 있나요?	
+ACCESSIBILITY_TUTORIAL_HOGGER_6_1	또다른 하수인을 찾았습니다.	
+ACCESSIBILITY_TUTORIAL_HOGGER_6_2	두가지의 가능한 동작이 있다는 걸 눈치챘나요?	
+ACCESSIBILITY_TUTORIAL_HOGGER_6_3	새로운 하수인을 소환하거나, 아니면 지금 필드에 나와있는 하수인으로 공격을 시작할 수 있습니다.	
+ACCESSIBILITY_TUTORIAL_HOGGER_6_4	{0}키를 눌러 손에 있는 카드를 보거나, {1}키를 눌러 소환된 하수인을 볼 수 있습니다.	0=c key 1=b key
+ACCESSIBILITY_TUTORIAL_HOGGER_6_5	그런데 더 쉬운 방법은 없을까요?	
+ACCESSIBILITY_TUTORIAL_HOGGER_6_6	{0}키를 눌러보세요.	0=Tab key
+ACCESSIBILITY_TUTORIAL_HOGGER_6_7	방금 막 뽑은 하수인을 소환하는 동작을 찾을 수 있습니다.	
+ACCESSIBILITY_TUTORIAL_HOGGER_6_8	{0}키를 다시 눌러보세요.	0=Tab key
+ACCESSIBILITY_TUTORIAL_HOGGER_6_9	지난 턴에 소환한 하수인으로 공격하는 동작을 찾을 수 있습니다.	
+ACCESSIBILITY_TUTORIAL_HOGGER_6_10	{0}키를 이용하면 언제나 유효한 동작을 탐색할 수 있으니 꼭 기억하세요.	0=key
+ACCESSIBILITY_TUTORIAL_HOGGER_6_12	이제 새 하수인을 소환해볼까요?	
+ACCESSIBILITY_TUTORIAL_HOGGER_6_12_HELP	{0}키 또는 {1}키, 그리고 {2}키를 이용하여 하수인을 소환할 수 있습니다.	0=Tab key 1=c key 2=Enter key
+ACCESSIBILITY_TUTORIAL_HOGGER_6_13	이제 적 하수인도 공격해볼까요?	
+ACCESSIBILITY_TUTORIAL_HOGGER_6_13_HELP	{0}키 또는 {1}키로 하수인을 고르고, {2}키를 눌러 공격을 시작할 수 있습니다.	0=Tab key 1=b key 2=Enter key
+ACCESSIBILITY_TUTORIAL_HOGGER_6_14	이제 적 하수인을 공격하거나 적 영웅을 직접 공격하는 선택지가 있습니다.	
+ACCESSIBILITY_TUTORIAL_HOGGER_6_15	{0}키를 눌러 대상 목록을 탐색할 수 있고, {1}키나 {2}키를 눌러 빠르게 대상을 지정할 수도 있지요.	0=Tab key 1=g key 2=f key
+ACCESSIBILITY_TUTORIAL_HOGGER_6_16	공격할 대상을 선택하세요.	
+ACCESSIBILITY_TUTORIAL_HOGGER_6_16_HELP	{0}키와 {1}키를 이용하여 적 하수인을 공격할 수 있습니다.	0=Tab key 1=Enter key
+ACCESSIBILITY_TUTORIAL_HOGGER_6_21	이제 차례를 마칠 때가 왔습니다.	
+ACCESSIBILITY_TUTORIAL_HOGGER_8_1	이제부터는 혼자서 플레이할 수 있도록 도와드리겠습니다. 필요한게 있다면 언제든 불러주세요.	
+
+ACCESSIBILITY_TUTORIAL_MILLHOUSE_SEE_MANA_HELP	남은 마나를 조회하려면 언제든지 {0}키를 누르세요.	0=a key
+
+ACCESSIBILITY_TUTORIAL_CHO_1	부두교 의술사가 적 영웅을 치료합니다.	
+ACCESSIBILITY_TUTORIAL06_HELP_02	하수인끼리 싸울 때는 서로 피해를 받게 됩니다.	
+
+ACCESSIBILITY_TUTORIAL_MUKLA_START	이 게임에서는 이전에 보지 못한 능력을 가진 카드를 볼 수 있습니다.	
+ACCESSIBILITY_TUTORIAL_MUKLA_START_B	돌진 또는 도발과 같이 카드를 읽을 때 이해할 수 없는 키워드가 있다면 {0}키를 눌러 자세한 설명을 볼 수 있습니다.	0=i key
+ACCESSIBILITY_TUTORIAL_MUKLA_START_C	시작할 준비가 되었나요? {0}키를 누르세요.	0=Enter key
+ACCESSIBILITY_TUTORIAL_MUKLA_TAUNT_HELP	은빛털고릴라 우두머리는 도발 능력을 가지고 있습니다.	
+ACCESSIBILITY_TUTORIAL_MUKLA_TAUNT_HELP_B	다른 하수인을 공격하기 위해서는 먼저 도발 능력을 가진 하수인을 처치해야 합니다.	
+ACCESSIBILITY_TUTORIAL_MUKLA_TAUNT_HELP_C	도발은 영웅을 보호하는 데에 사용할 수 있는 매우 유용한 능력입니다.	
+
+ACCESSIBILITY_TUTORIAL_HEMET_HERO_POWER_HELP	이제부터 아군 영웅과 적 영웅은 영웅 능력을 가지게 됩니다.	
+ACCESSIBILITY_TUTORIAL_HEMET_HERO_POWER_HELP_B	모든 영웅은 고유한 영웅 능력을 가지고 있으며, 한 턴에 한 번 사용할 수 있습니다.	
+ACCESSIBILITY_TUTORIAL_HEMET_HERO_POWER_HELP_C	아군 영웅의 능력을 보려면 {0}키, 적 영웅의 능력을 보려면 {1}키를 누르세요.	0=hero power key 1=opponent hero power key
+
+ACCESSIBILITY_TUTORIAL05_HELP_03	이 게임은 매우 불공평합니다. 개발자를 탓하세요.	
+ACCESSIBILITY_TUTORIAL05_HELP_04	도발은 하수인들의 공격으로부터 영웅을 보호해줄 것입니다.	
+ACCESSIBILITY_TUTORIAL_ILLIDAN_WEAPON_EQUIPPED_HELP	상대가 무기를 장착한 것 같습니다.	
+ACCESSIBILITY_TUTORIAL_ILLIDAN_WEAPON_EQUIPPED_HELP_B	무기는 영웅에게 장착시킬 수 있는 특수한 카드입니다.	
+ACCESSIBILITY_TUTORIAL_ILLIDAN_WEAPON_EQUIPPED_HELP_C	각 무기에는 약간의 공격력과 약간의 내구도가 있지요.	
+ACCESSIBILITY_TUTORIAL_ILLIDAN_WEAPON_EQUIPPED_HELP_D	무기를 장착한 영웅은 매 턴 상대를 공격할 수 있습니다.	
+ACCESSIBILITY_TUTORIAL_ILLIDAN_WEAPON_EQUIPPED_HELP_E	적 영웅은 공격력 2, 내구도 2의 아지노스의 쌍날검을 장착했습니다.	
+ACCESSIBILITY_TUTORIAL_ILLIDAN_WEAPON_EQUIPPED_HELP_F	이제 적 영웅은 턴 동안 어떤 아군이든 2의 피해를 입힐 수 있습니다.	
+ACCESSIBILITY_TUTORIAL_ILLIDAN_WEAPON_EQUIPPED_HELP_G	마법사는 무기를 자주 사용하지 않지만, 다른 직업을 잠금 해제하면 무기를 사용해볼 기회가 많을 것입니다.	
+ACCESSIBILITY_TUTORIAL_ILLIDAN_WEAPON_EQUIPPED_HELP_H	언제든지 {0}키를 눌러 내 무기를, {1}키를 눌러 상대의 무기를 확인할 수 있습니다.	0=weapon key 1=opponent weapon key
+ACCESSIBILITY_TUTORIAL_ILLIDAN_WEAPON_DURABILITY_HELP	소리를 들었나요? 무기는 사용할 때마다 내구도가 감소합니다.	
+ACCESSIBILITY_TUTORIAL_ILLIDAN_WEAPON_DURABILITY_HELP_B	내구도가 0이 되면 그 무기는 파괴되고, 영웅은 더 이상 공격할 수 없게 됩니다.	
+
+ACCESSIBILITY_IN_GAME_TUTORIAL_MULLIGAN_FIRST_TIME	모든 일반적인 게임은 멀리건 단계부터 시작합니다.	
+ACCESSIBILITY_IN_GAME_TUTORIAL_MULLIGAN_FIRST_TIME_B	이 단계에서 두 플레이어는 맨 처음에 손에 있는 카드를 덱의 임의의 카드와 교체할 수 있습니다.	
+ACCESSIBILITY_IN_GAME_TUTORIAL_MULLIGAN_FIRST_TIME_C	방향키와 {0}키를 이용하여 처음 손에 주어진 카드를 둘러보세요.	0=Tab key
+ACCESSIBILITY_IN_GAME_TUTORIAL_MULLIGAN_FIRST_TIME_D	마음에 들지 않는 카드가 있으면 {0}키를 눌러 체크하세요.	0=Spacebar key
+ACCESSIBILITY_IN_GAME_TUTORIAL_MULLIGAN_FIRST_TIME_E	교체하려는 카드를 모두 체크한 후, {0}키를 누르고 게임을 시작할 수 있습니다.	0=Enter key
+
+ACCESSIBILITY_SCREEN_COLLECTION_MANAGER_ETC_TUTORIAL	사이드 덱을 편집하려면, 덱 편집 모드로 전환하고, 이 카드에 접근한 뒤 스페이스 키를 누르세요.	
+
+ACCESSIBILITY_BATTLEGROUNDS_TUTORIAL_DRAGBUY_TUTORIAL_OVERRIDE	{0}키 및 {1}키를 이용하여 하수인을 구매할 수 있습니다.	0=g key 1=Enter key
+ACCESSIBILITY_BATTLEGROUNDS_TUTORIAL_DRAGBUY_BODY_TUTORIAL_OVERRIDE	{0}키 및 {1}키를 이용하여 3골드에 하수인을 구매할 수 있습니다. 하수인들을 모아 상대를 제압하세요.	0=g key 1=Enter key
+ACCESSIBILITY_BATTLEGROUNDS_TUTORIAL_DRAGSELL_TUTORIAL_OVERRIDE	{0}키 및 {1}키를 이용하여 하수인을 판매할 수 있습니다.	0=b key 1=Enter key
+ACCESSIBILITY_BATTLEGROUNDS_TUTORIAL_DRAGSELL_BODY_TUTORIAL_OVERRIDE	{0}키 및 {1}키를 이용하여 하수인을 판매할 수 있습니다. 여유 공간을 확보하고 1골드도 얻으세요.	0=b key 1=Enter key
+ACCESSIBILITY_BATTLEGROUNDS_TUTORIAL_MINION_MOVE_TUTORIAL_OVERRIDE	{0}키 및 {1}키를 이용하여 하수인의 위치를 변경할 수 있습니다.	0=b key 1=Space key
+ACCESSIBILITY_BATTLEGROUNDS_TUTORIAL_MINION_UPGRADE_TAVERN_TUTORIAL_OVERRIDE	{0}키 및 {1}키를 이용하여 선술집을 강화할 수 있습니다.	0=u key 1=Enter key
+ACCESSIBILITY_BATTLEGROUNDS_TUTORIAL_REFRESH_TUTORIAL_OVERRIDE	{0}키 및 {1}키를 이용하여 판매 중인 하수인 라인업을 1골드에 바꿀 수 있습니다.	0=r key 1=Enter key
+ACCESSIBILITY_BATTLEGROUNDS_TUTORIAL_FREEZE_TUTORIAL_OVERRIDE	{0}키 및 {1}키를 이용하여 하수인을 빙결 상태로 만듭니다. 빙결된 하수인은 다음 턴에 다시 열람할 수 있습니다.	0=f key 1=Enter key
+ACCESSIBILITY_BATTLEGROUNDS_TUTORIAL_READ_TIME_REMAINING	{0}키를 눌러 남은 시간을 확인할 수 있습니다.	e key
+ACCESSIBILITY_BATTLEGROUNDS_TUTORIAL_SUMMON_MINION_HELP	{0}키 및 {1}키를 이용하여 하수인을 소환할 수 있습니다.	0=c key 1=Enter key
+
+ACCESSIBILITY_INPUT_KEY_OVERRIDE_Return	엔터	Optional. Overrides the Return key to be read as Enter by TTS
+
+ACCESSIBILITY_ARENA_DRAFT_SWITCH_HELP	현재 덱 화면과 추가할 카드 선택 화면 간 전환하려면 {0}키를 누르세요. 	
+ACCESSIBILITY_ARENA_WINS_LOSSES	{0}승 {1}패	0 is wins, 1 is losses
+ACCESSIBILITY_MODES_ARENA	투기장	For use in the modes menu
+ACCESSIBILITY_ARENA_RATING	평점: {0}	0 is arena rating pulled from datamodel
+ACCESSIBILITY_ARENA_TICKETS_COUNT	입장권 {0}개	0 is number of tickets.
+ACCESSIBILITY_ARENA_BEGIN_NEW_NORMAL_RUN	새 일반 투기장 시작.	Button to start a new standard arena run.
+ACCESSIBILITY_ARENA_BEGIN_NEW_UNDERGROUND_RUN	새 지하 투기장 시작.	Button to start a new underground arena run.
+ACCESSIBILITY_ARENA_RETIRE_BUTTON	포기.	Retire button.
+ACCESSIBILITY_ARENA_HELP_DRAFTING_HERO	영웅을 선택한 후 같은 영웅에서 {0}키를 눌러 확정하세요. 확정하기 전에 마음이 바뀌면 다른 영웅을 선택하거나 {1}키를 눌러 취소하세요.	Help for hero drafting.
+ACCESSIBILITY_ARENA_HERO_SELECTED_PROMPT	이 영웅으로 계속하려면 {0}키를, 다른 영웅을 고르려면 {1}키를 누르세요.	0 is confirm 1 is back.
+ACCESSIBILITY_ARENA_HELP_DRAFTING_HERO_POWER	영웅 능력을 선택한 후 같은 영웅에서 {0}키를 눌러 확정하세요. 확정하기 전에 마음이 바뀌면 다른 영웅 능력을 선택하거나 {1}키를 누르세요. 이것이 실제 게임에서 쓸 영웅 능력이며, 영웅 선택은 나오는 카드에만 영향을 줍니다.	Help for hero power drafting.
+ACCESSIBILITY_ARENA_HERO_POWER_SELECTED_PROMPT	이 영웅 능력으로 계속하려면 {0}키를, 다른 능력을 고르려면 {1}키를 누르세요.	0 is confirm 1 is back.
+ACCESSIBILITY_ARENA_MENU_TITLE_WELCOME	투기장에 오신 것을 환영합니다!	No run title for arena.
+ACCESSIBILITY_ARENA_MENU_TITLE_WELCOME_BACK	투기장에 돌아오신 것을 환영합니다!	Run in progress title for arena.
+ACCESSIBILITY_ARENA_MENU_TITLE_RUN_COMPLETE	투기장 완료!	Run is over menu.
+ACCESSIBILITY_ARENA_CLAIM_REWARDS	보상 {0}개 받기!	Claim arena run rewards, 0 is number of packages.
+ACCESSIBILITY_ARENA_CHANGE_TO_NORMAL_MODE	일반 투기장으로 전환.	Switch to normal mode button.
+ACCESSIBILITY_ARENA_CHANGE_TO_UNDERGROUND_MODE	지하 투기장으로 전환.	Switch to underground mode button.
+ACCESSIBILITY_ARENA_DRAFT_PACKAGE_HELP	좌우 방향키로 메뉴를 이동하고 위아래 방향키로 항목을 읽으세요. 이것은 선택하면 모든 카드를 받는 카드 묶음입니다. 이 묶음을 선택하려면 {0}키를, 돌아가서 다른 것을 고르려면 {1}키를 누르세요.	Package selection help in arena, 0 is confirm and 1 is back.
+ACCESSIBILITY_ARENA_EMPTY_DECK	아직 고른 카드가 없습니다.	No deck to view.
+
+ACCESSIBILITY_ARENA_VIEW_DECK_BUTTON	덱 보기.	View deck button in arena menu.
+ACCESSIBILITY_ARENA_REDRAFT_ALREADY_DRAGGING_FROM_SLOT	칸에서 덱으로 카드를 옮기는 중입니다. 교체를 확정하려면 카드에서 {0}키를, 중단하려면 {1}키를 누르세요.	0 is confirm 1 is back
+ACCESSIBILITY_ARENA_REDRAFT_ALREADY_DRAGGING_FROM_DECK	덱에서 칸으로 카드를 옮기는 중입니다. 교체를 확정하려면 카드에서 {0}키를, 중단하려면 {1}키를 누르세요.	0 is confirm 1 is back
+ACCESSIBILITY_ARENA_REDRAFT_EMPTY_SLOT	{0}번 칸이 비어 있습니다.	0 is slot number
+ACCESSIBILITY_ARENA_REDRAFT_SLOT_EMPTY_ERROR	그 칸은 비어 있습니다. 덱에서 선택한 카드와 바꾸려면 카드가 있는 칸을 선택하세요.	Trying to drag card to empty slot error
+ACCESSIBILITY_ARENA_REDRAFT_PROMPT_SWAP_SLOT	덱에서 선택한 카드와 바꿀 카드에서 {0}키를 누르세요.	0 is confirm
+ACCESSIBILITY_ARENA_REDRAFT_PROMPT_SWAP_DECK	칸에서 선택한 카드와 바꿀 카드에서 {0}키를 누르세요.	0 is confirm
+ACCESSIBILITY_ARENA_REDRAFT_DRAG_CANCELLED	교체를 취소했습니다.	Cancel redraft card swap
+ACCESSIBILITY_ARENA_EXIT_EDIT_DECK_CONFIRM	다시 고르기를 마치려고 합니다. 계속하려면 {0}키나 {1}키를, 취소하려면 다른 키를 누르세요.	0 is confirm 1 is e.
+ACCESSIBILITY_ARENA_REDRAFT_DECK_HELP	카드에서 {0}키를 누르면 빈칸이 있을 때 그 칸으로 옮깁니다. 카드에서 {1}키를 누르면 선택하고 칸으로 이동합니다. 카드가 있는 칸에서 {2}키를 누르면 두 카드의 자리를 바꿉니다. 진행 중인 교체를 취소하려면 {3}키를 누르세요.	0 is confirm, 1 is space, 2 is confirm, 3 is back
+ACCESSIBILITY_ARENA_REDRAFT_SLOT_HELP	카드가 있는 칸에서 {0}키를 누르면 만드는 중인 덱으로 옮깁니다. 카드가 있는 칸에서 {1}키를 누르면 선택하고 덱으로 이동합니다. 덱의 카드에서 {2}키를 누르면 두 카드의 자리를 바꿉니다. 진행 중인 교체를 취소하려면 {3}키를 누르세요.	0 is confirm, 1 is space, 2 is confirm, 3 is back
+ACCESSIBILITY_ARENA_REDRAFT_GENERAL_HELP	만드는 중인 덱의 카드 수를 들으려면 {0}키를, 고르기를 마치려면 {1}키를 누르세요.	General help for all redraft views.
+ACCESSIBILITY_ARENA_REDRAFT_DECK_COUNT	만드는 중인 덱에 카드가 {0}장 있습니다.	0 is number of cards in deck
+
+ACCESSIBILITY_ACHIEVEMENT_CATEGORY_TITLE	카테고리 선택	
+ACCESSIBILITY_ACHIEVEMENT_CATEGORY_RECENT	최근 달성함	
+ACCESSIBILITY_ACHIEVEMENT_CATEGORY_ITEM	{0}: 점수 : {1} / {2} ({3}), {4} / {5} 달성함	should be self explanatory, {0} is the category or subcategory name.
+ACCESSIBILITY_ACHIEVEMENT_CLAIMABLE	등반 가능:	
+ACCESSIBILITY_ACHIEVEMENT_VIEW_TIER	등급 {0} / {1}	0 is current tier, 1 is highest tier
+ACCESSIBILITY_ACHIEVEMENT_VIEW_PROGRESS	{0} / {1} 진행됨	0 is current, 1 is how much is needed
+ACCESSIBILITY_ACHIEVEMENT_VIEW_CLAIM	등반 업적	
+ACCESSIBILITY_ACHIEVEMENT_VIEW_EARN	{0}점 획득	0 is number of points
+ACCESSIBILITY_ACHIEVEMENT_COULD_NOT_CLAIM	등반 불가능	
+ACCESSIBILITY_ACHIEVEMENT_LIST_HELP	좌우 방향키로 업적 목록을, 위아래 방향키로 선택한 업적의 정보를 살펴보세요. 받을 수 있는 업적을 받으려면 {0}키를 누르세요. 이전 메뉴로 돌아가려면 {1}키를 누르세요. 모든 업적과 미완료 업적을 전환하려면 {2}키를 누르세요.	
+ACCESSIBILITY_ACHIEVEMENT_SHOWING_INCOMPLETE	미완료 업적 {0} / {1}	
+ACCESSIBILITY_CHOOSE_DECK_COLLECTION_AVAILABLE	컬렉션에 접근하려면 C키를 누르세요.	Available in some choose deck menus
+ACCESSIBILITY_JOURNAL_EVENT_REWARD_TRACK_PREVIEW	레벨 {0}: 경험치 {1}점 필요	0 is the level number
+ACCESSIBILITY_JOURNAL_EVENT_REWARD_TRACK_DESC	, 보상: {0}	0 is text description of rewards. This is appended to the previous item.
+
+ACCESSIBILITY_TAVERN_GUIDE_QUEST_COMPLETED	완료!	
+ACCESSIBILITY_TAVERN_GUIDE_QUEST_UNLOCK_REQUIREMENT	{0} 필요	0=unlock requirement e.g. Requires Apprentice Level 9.
+ACCESSIBILITY_TAVERN_GUIDE_QUEST_SET_LABEL	{0}: {1}	0= quest set name 1=quest set description
+ACCESSIBILITY_TAVERN_GUIDE_QUEST_RECOMMENDED_CLASSES	추천 직업: {0}	0=classes
+ACCESSIBILITY_TAVERN_GUIDE_NEW	새 이벤트!	Spoken when the tavern guide has a new quest or reward
+ACCESSIBILITY_TAVERN_GUIDE_CLAIM_REWARD	보상 받기!	Spoken when a tavern guide quest set has been completed and a reward can be claimed
+
+ACCESSIBILITY_APPRENTICE_REWARD_REMINDER	일지에서 획득한 보상을 확인하세요.	
+
+ACCESSIBILITY_DUELS_CHOOSE_HERO_POWER_HELP	방향키를 눌러 영웅 능력을 탐색할 수 있습니다. 선택하려면 {0}키를 누르세요.	{0} enter key
+ACCESSIBILITY_DUELS_CHOOSE_STARTER_TREASURE_HELP	방향키를 눌러 시작 보물을 탐색할 수 있습니다. 선택하려면 {0}키를 누르세요.	{0} enter key
+ACCESSIBILITY_DUELS_CHOOSE_TREASURE_REWARD_HELP	방향키를 눌러 보물을 탐색할 수 있습니다. 선택하려면 {0}키를 누르세요. 덱을 조회하려면 {1}키를 누르세요.	{0} is enter, {1} is D key
+ACCESSIBILITY_DUELS_CHOOSE_LOOT_HELP	전리품 꾸러미 사이를 이동하려면 {0}키 또는 {1}키를 누르세요. 꾸러미 안에 어떤 카드가 있는지 확인하려면 방향키를 누르세요. 선택하려면 {2}키를 누르고, 덱을 조회하려면 {3}키를 누르세요.	{0} Tab {1} Shift+Tab {2} Enter {3} D key
+
+ACCESSIBILITY_GAMEPLAY_TRY_AGAIN	다시 시도	
+
+ACCESSIBILITY_NEW_TUTORIAL_NARRATOR_INTRO	앞으로 3경기를 플레이하며 게임 조작법을 배워볼 것입니다.	
+
+ACCESSIBILITY_NEW_TUTORIAL_REXXAR_START	첫번째 상대는 사냥꾼 렉사르입니다. 이제 강력한 마법사인 제이나 프라우드무어 입장에서 플레이하게 될 것입니다.	
+ACCESSIBILITY_NEW_TUTORIAL_REXXAR_2_2	이 카드는 하수인 카드인 '마나 지룡'입니다.	
+ACCESSIBILITY_NEW_TUTORIAL_REXXAR_2_2D	이 하수인은 1의 생명력과 2의 공격력을 가지고 있습니다.	
+ACCESSIBILITY_NEW_TUTORIAL_REXXAR_3_0	적이 하수인을 소환했습니다.	
+ACCESSIBILITY_NEW_TUTORIAL_REXXAR_3_2	{0}키를 누르면 적 하수인을 확인할 수 있습니다.	0=g
+ACCESSIBILITY_NEW_TUTORIAL_REXXAR_3_4	이번에는 {0}키를 눌러 내 하수인을 확인해볼까요?	0=b
+ACCESSIBILITY_NEW_TUTORIAL_REXXAR_3_5	하수인이 둘 이상이라면, 왼쪽/오른쪽 방향키를 이용하여 하수인 사이를 이동할 수 있습니다.	
+ACCESSIBILITY_NEW_TUTORIAL_REXXAR_4_0	카드 한 장을 가져왔습니다. 어떤 카드인지 확인해볼까요?	
+ACCESSIBILITY_NEW_TUTORIAL_REXXAR_4_1	이 주문으로 킁킁이에게 피해를 줄 수 있을 것 같군요. {0}키를 눌러 카드를 내보세요.	0=Enter key
+ACCESSIBILITY_NEW_TUTORIAL_REXXAR_4_2	적 하수인을 선택하고 {0}키를 눌러 대상으로 지정할 수 있습니다.	0=Enter key
+ACCESSIBILITY_NEW_TUTORIAL_REXXAR_4_2_HELP	{0}키를 눌러 적 하수인을 선택하고 {1}키를 눌러 대상으로 지정할 수 있습니다.	0=G 1=Enter key
+ACCESSIBILITY_NEW_TUTORIAL_REXXAR_4_3	이제 생명력을 확인하는 방법을 알아보겠습니다.	
+ACCESSIBILITY_NEW_TUTORIAL_REXXAR_4_5	내 영웅의 체력이 모두 소진되면 패배하게 됩니다.	
+ACCESSIBILITY_NEW_TUTORIAL_REXXAR_4_9	내 마나 지룡이 공격할 준비가 된 것 같습니다.  선택하고 {0}키를 눌러볼까요?	0=Enter key
+ACCESSIBILITY_NEW_TUTORIAL_REXXAR_4_10	적 영웅을 공격할 수 있나요?	
+ACCESSIBILITY_NEW_TUTORIAL_REXXAR_4_10_HELP	{0}키와 {1}키를 이용하여 적 영웅을 공격할 수 있습니다.	0=F 1=Enter
+ACCESSIBILITY_NEW_TUTORIAL_REXXAR_4_11	차례를 어떻게 마치는지 기억하나요?	
+ACCESSIBILITY_NEW_TUTORIAL_REXXAR_6_3	방금 뽑은 하수인을 소환하거나 필드에 있는 하수인으로 공격을 시작할 수 있습니다.	
+ACCESSIBILITY_NEW_TUTORIAL_REXXAR_6_9	두번째 옵션을 보고 있군요. 내 필드에 있는 하수인으로 적을 공격할 수 있습니다.	
+ACCESSIBILITY_NEW_TUTORIAL_REXXAR_7_0	돌진 키워드를 가진 하수인은 소환된 차례에 바로 공격할 수 있습니다!	
+
+ACCESSIBILITY_NEW_TUTORIAL_GARROSH_TAUNT_HELP	적 하수인인 '블러드후프 용사'에게는 도발 능력이 있습니다.	
+
+ACCESSIBILITY_NEW_TUTORIAL_LICH_KING_WEAPON_EQUIPPED_HELP_E	적 영웅은 공격력 5, 내구도 3의 서리한을 장착했습니다.	
+ACCESSIBILITY_NEW_TUTORIAL_LICH_KING_WEAPON_EQUIPPED_HELP_F	이제 적 영웅은 자신의 차례일 때 공격력 5를 얻어, 어떤 대상이든 공격할 수 있습니다.	
+
+ACCESSIBILITY_NEW_TUTORIAL_DEFEATED_REXXAR	렉사르를 물리쳤습니다!	
+ACCESSIBILITY_NEW_TUTORIAL_DEFEATED_GARROSH	가로쉬 헬스크림을 물리쳤습니다!	
+ACCESSIBILITY_NEW_TUTORIAL_DEFEATED_LICH_KING	리치 왕을 물리쳤습니다!	
+ACCESSIBILITY_NEW_TUTORIAL_NEXT_REXXAR	다음 상대는 렉사르입니다.	
+ACCESSIBILITY_NEW_TUTORIAL_NEXT_GARROSH	다음 상대는 가로쉬 헬스크림입니다.	
+ACCESSIBILITY_NEW_TUTORIAL_NEXT_LICH_KING	다음 상대는 리치 왕입니다.	
+
+ACCESSIBILITY_REWRITE_LOADED	Hearthstone Maccess {0} 불러옴	
+ACCESSIBILITY_REWRITE_NEW_NAME	모드 이름이 바뀌었습니다: Hearthstone Maccess	
+ACCESSIBILITY_REWRITE_UNSUPPORTED	Hearthstone Maccess가 아직 이 화면을 읽을 수 없습니다 ({0})	
+ACCESSIBILITY_REWRITE_MATCH_UNAVAILABLE	이 게임 버전에서는 대전 읽기를 사용할 수 없습니다. 없는 항목: {0}	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_MARKED	{0}, 표시됨	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_LIMIT_REMOVED	피해 제한 해제됨	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_DAMAGE_LIMIT	피해 제한 {0}	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_PLAYER_FIRST	{0} 먼저 전투	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_FIRST_IN_TEAM	내가 먼저 전투합니다	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_HELP_LEADERBOARD	좌우 방향키로 순위표를, 위아래 방향키로 자세한 내용을 살펴보세요. 닫으려면 {0}키를 누르세요	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_PARTNER_FIGHTS	{0} 전투 중, 하수인 {1}마리	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_YOU_FIGHT	내 전투 진행 중, 하수인 {0}마리	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_KNOCKED_OUT	{0}팀 탈락. {1}팀 남음	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_TEAMMATE_CHRONUM	파트너 크로넘 {0}	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_TEAMMATE_GOLD_OF	파트너 골드 {0} / {1}	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_TEAMMATE_GOLD	파트너 골드 {0}	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_CANT_SWITCH_BOARDS	지금은 전장을 전환할 수 없습니다	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_OPPONENT_NO_TRINKETS	상대에게 장신구가 없습니다.	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_DEITY	신: {0}	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_OPPONENT_NO_QUEST_REWARD	상대에게 퀘스트 보상이 없습니다.	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_MARKED_NOT_SOLD	{0} 카드는 표시되어 있어 팔 수 없습니다. 표시를 해제하려면 {1}키를 누르세요.	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_NOW_UNMARKED	표시 해제됨	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_NOW_MARKED	표시됨	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_DUOS_PASSED_CARD	파트너에게 {0} 카드를 넘겼습니다.	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_EMOTE	{0}: {1}	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_TRIPLE_CREATED	3연속 완성	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_QUEST_FINISHED	퀘스트 완료	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_BUDDY_RECEIVED	전우 획득	
+ACCESSIBILITY_REWRITE_DUOS_REFRESH_COST	파트너가 {0}골드로 새로 고칠 수 있습니다	
+ACCESSIBILITY_REWRITE_DUOS_TAVERN_FROZEN	파트너의 선술집이 빙결 상태입니다	
+ACCESSIBILITY_REWRITE_DUOS_TAVERN_THAWED	파트너의 선술집이 빙결 상태가 아닙니다	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_CANT_UPGRADE_TAVERN	내 선술집을 강화할 수 없습니다	
+ACCESSIBILITY_REWRITE_DUOS_UPGRADE_UNAVAILABLE	파트너가 선술집을 강화할 수 없습니다	
+ACCESSIBILITY_REWRITE_DUOS_UPGRADE_COST	파트너가 {0}골드로 강화할 수 있습니다	
+ACCESSIBILITY_REWRITE_DUOS_DARK_GIFT_COST	파트너가 {0}골드로 어둠의 선물을 살 수 있습니다	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_MOVE_COUNT	{0} / {1}	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_UNLOCK_COST	토큰 {0}개로 이 영웅을 잠금 해제할까요?	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_PARTNER_SELECTED	파트너가 {0} 선택함	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_PARTNER_CONFIRMING	파트너가 {0} 확정 중	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_HELP_TEAMMATES_TIMEWARP	파트너가 시간 왜곡 속에 있습니다. {0}키와 방향키로 파트너가 살 수 있는 항목을 살펴보세요. 파트너의 크로넘을 확인하려면 {1}키를 누르세요	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_HELP_TEAMMATES_BOARD	파트너의 전장입니다. {0}키는 손, {1}키는 하수인, {2}키는 선술집, {3}키는 골드를 확인합니다	
+ACCESSIBILITY_REWRITE_DUOS_HELP_TAVERN	{0}키는 강화 비용, {1}키는 새로 고침 비용, {2}키는 빙결 상태, {3}키는 어둠의 선물 비용을 확인합니다	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_HELP_BACK_TO_YOUR_BOARD	내 전장으로 돌아가려면 {0}키를 누르세요	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_HELP_QUEST_KEYS	퀘스트 보상은 {0}키, 상대의 퀘스트 보상은 {1}키로 확인하세요. 영웅 능력 자리에 있는 보상은 {2}키나 {3}키로도 확인할 수 있습니다.	
+ACCESSIBILITY_REWRITE_GUIDE_OPEN	이 게임의 하수인과 선술집 주문 안내를 보려면 {0}키를 누르세요	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_TURN_HELP	턴 또는 전투 번호를 들으려면 {0}키를 누르세요	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_HELP_THEIR_BUDDY	상대의 전우를 확인하려면 {0}키를 누르세요	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_HELP_OPPONENT_HERO_POWER	다음 상대의 영웅 능력을 확인하려면 {0}키를 누르세요	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_HELP_OPPONENT_TRINKETS	다음 상대의 장신구를 확인하려면 {0}키를 누르세요	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_HELP_TYPE_FILTER	밥의 선술집에 표시할 하수인 종족을 고르려면 {0}키를 누르세요. 목록에서 스페이스는 종족을 선택하거나 해제하고, Enter는 적용하며, 백스페이스는 필터를 그대로 둡니다. 태그에서는 나와 파트너가 각자 자기 선술집의 필터를 가집니다. 목록에서 Tab과 Shift+Tab으로 전환하세요.	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_HELP_PAUSE_FILTER	종족 필터를 잠시 끄려면 {0}키를, 다시 켜려면 한 번 더 누르세요.	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_HELP_ACTIVATE	내 하수인에서 {0}키나 {1}키를 누르면 능력을 발동합니다.	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_HELP_MARK	내 하수인에서 {0}키를 누르면 표시하고, 다시 누르면 해제합니다. 표시된 하수인은 팔 수 없습니다.	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_OPPONENT_NO_BUDDY	상대에게 전우가 없습니다.	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_FILTER_NOTHING_MATCHES	밥의 선술집에 필터와 일치하는 항목이 없습니다	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_FILTER_CHECKED	선택됨	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_FILTER_NOT_CHECKED	선택 안 됨	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_FILTER_YOURS	내 필터	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_FILTER_TEAMMATES	파트너의 필터	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_FILTER_TITLE	밥의 선술집에 표시	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_FILTER_TITLE_DUOS	{0}. 밥의 선술집에 표시	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_FILTER_SHOW_EVERYTHING	모두 표시	
+ACCESSIBILITY_REWRITE_GLOBAL_DONE	완료	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_FILTER_UNCHANGED	종족 필터가 바뀌지 않았습니다.	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_FILTERS_UNCHANGED	종족 필터가 바뀌지 않았습니다.	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_FILTER_NONE_SET	설정된 종족 필터가 없습니다. {0}키로 종족을 고르세요.	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_FILTER_OFF	종족 필터 꺼짐. 밥의 선술집에 모두 표시됩니다.	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_FILTERS_OFF	종족 필터 꺼짐. 밥의 선술집에 모두 표시됩니다.	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_FILTER_ON	종족 필터 켜짐. {0} 숨김.	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_FILTER_HIDDEN_AMALGAMS	아말감	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_FILTER_HIDDEN_NEUTRAL	중립 하수인	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_FILTER_HIDDEN_SPELLS	선술집 주문	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_FILTER_AMALGAMS	아말감, {0}	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_FILTER_NEUTRAL	중립 하수인, {0}	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_FILTER_SPELLS	선술집 주문, {0}	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_FILTER_PART_OFF	{0}: 꺼짐.	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_FILTER_PART_ON	{0}: {1} 숨김.	
+ACCESSIBILITY_REWRITE_BG_LOBBY_READY_COUNT	{1}명 중 {0}명 준비됨	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_RATING_SOLOS	솔로	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_RATING_DUOS	태그	
+ACCESSIBILITY_REWRITE_BG_RULE_BUY	선술집의 하수인에서 {0}키를 누르세요. 3골드가 듭니다	
+ACCESSIBILITY_REWRITE_BG_RULE_SELL	아군 하수인에서 {0}키를 두 번 누르면 1골드를 얻습니다	
+ACCESSIBILITY_REWRITE_BG_RULE_MOVE	내 하수인에서 {0}키를 누르고 방향키로 자리를 고른 뒤 {1}키를 누르세요	
+ACCESSIBILITY_REWRITE_BG_RULE_PORTAL	내 전장과 파트너의 전장을 전환하려면 {0}키를 누르세요	
+ACCESSIBILITY_REWRITE_BG_RULE_PASS	손에 있는 카드에서 {0}키를 두 번 누르세요. 1골드가 듭니다	
+ACCESSIBILITY_REWRITE_BG_RULE_PING	체크 표시는 {0}키, 엑스 표시는 {1}키, 차원문은 {2}키, 물음표는 {3}키를 누르세요	
+ACCESSIBILITY_REWRITE_BG_RULE_SWAP	파티장은 3명 이상일 때 파티 목록에서 {0}키로 팀을 다시 나눌 수 있습니다	
+ACCESSIBILITY_REWRITE_BG_HISTORY_PARTNER	파트너 {0}	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_LOCKED_CHOICE	{0}. 잠금 해제하려면 {1}키를 누르세요	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_FACING_NEXT	{0}, 다음 상대	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_FACING	{0}, 상대	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_ELIMINATION	{0}. 상대 탈락	
+ACCESSIBILITY_REWRITE_GUIDE_NAME	안내	
+ACCESSIBILITY_REWRITE_GUIDE_ANY	전체	
+ACCESSIBILITY_REWRITE_GUIDE_CARD_KEYS	좌우 방향키로 카드를 이동하고 위아래 방향키로 카드를 읽습니다. {0}키는 검색, {1}키는 필터로 돌아가기, {2}키는 안내 닫기입니다.	
+ACCESSIBILITY_REWRITE_GUIDE_FILTER_KEYS	위아래 방향키로 필터를 고릅니다. Enter는 카드를 열거나 탭을 전환합니다. 좌우 방향키는 등급이나 종족을 바꿉니다. Tab과 Shift + Tab은 어느 필터에서든 종족을 바꿉니다. {0}키는 모든 카드를 검색합니다. {1}키나 {2}키는 안내를 닫습니다.	
+ACCESSIBILITY_REWRITE_GUIDE_ALL_TYPES	모든 종족	
+ACCESSIBILITY_REWRITE_GUIDE_CLOSED	안내 닫힘	
+ACCESSIBILITY_REWRITE_GUIDE_COUNT	카드, {0}	
+ACCESSIBILITY_REWRITE_GUIDE_TAB	탭, {0}	
+ACCESSIBILITY_REWRITE_GUIDE_TIER	등급, {0}	
+ACCESSIBILITY_REWRITE_GUIDE_TYPE	종족, {0}	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_POOL_BANNED	{0}, 이번 게임에서 제외됨	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_PARTY_SWAP	다른 플레이어와 교체	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_PARTY_SWAP_LEADER_ONLY	파티장만 팀을 바꿀 수 있습니다	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_PARTY_SWAP_ONE_TEAM	교체할 다른 팀이 없습니다	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_PARTY_SWAP_MOVE_TO	{0}팀으로 이동	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_PARTY_SWAP_WITH	{0} 교체 대상	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_PARTY_SWAP_FAILED	팀이 바뀌지 않았습니다	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_PARTY_SWAP_MOVE_TO_HELP	{0}팀으로 갈 사람을 고르세요	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_PARTY_SWAP_HELP	{0} 플레이어와 자리를 바꿀 사람을 고르세요	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_PARTY_HELP_SWAP	선택한 플레이어를 다른 팀 플레이어와 바꾸려면 {0}키를 누르세요	
+ACCESSIBILITY_REWRITE_BG_UNREADY	{0} 준비 취소	
+ACCESSIBILITY_REWRITE_BG_READY	{0} 준비됨	
+ACCESSIBILITY_REWRITE_BG_ALL_READY	모두 준비되었습니다	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_PARTY_EMPTY_PLACE	빈자리, {0}팀	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_PARTY_MEMBER	{0}, {1}팀	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_PARTY_TEAMS_CHANGED	팀이 바뀌었습니다	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_PARTY_TEAMMATE	이제 파트너는 {0}입니다	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_PARTY_NO_TEAMMATE	지금은 파트너가 없습니다	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_PARTY_TEAM	{0}팀: {1}	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_QUEST_REWARD_NOT_YET	퀘스트 보상, 아직 획득하지 못함	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_QUEST_REWARD_EARNED	퀘스트 보상, 획득함	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_HAS_SEVERAL	{0}, {1}개	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_NOT_EARNED_YET	{0}, 아직 획득하지 못함	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_COSTS	비용 {0}	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_CARDS_COST	{0} 비용 {1}	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_CARD_COSTS	{0} 비용 {1}	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_TEAMMATE_TIER	파트너의 선술집이 {0}단계가 되었습니다	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_TEAMMATE_BOUGHT	파트너가 {0} 구매	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_TEAMMATE_PLAYED	파트너가 {0} 카드 냄	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_TEAMMATE_SOLD	파트너가 {0} 판매	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_TEAMMATE_GOT	파트너가 {0} 획득	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_TEAMMATE_REFRESHED	파트너가 새로 고침. {0}	
+ACCESSIBILITY_REWRITE_QUESTS_PLACE_DUOS	전장 태그	
+ACCESSIBILITY_REWRITE_QUESTS_PLACE_CLOSED	지금은 열 수 없습니다	
+ACCESSIBILITY_REWRITE_STORY_PART_FINISHED	{0}, 완료	
+ACCESSIBILITY_REWRITE_UPDATE_UNFINISHED_EARLIER_GLACIER	Hearthstone Maccess 업데이트가 끝나지 않았습니다. 하스스톤에 이전 버전의 게임 파일이 남아 있어 일부 기능이 작동하지 않습니다. 하스스톤을 종료하고 Glacier를 연 다음, 라이브러리의 Hearthstone Maccess에서 Repair Hearthstone Maccess를 선택하세요.	
+ACCESSIBILITY_REWRITE_UPDATE_UNFINISHED_GLACIER	Hearthstone Maccess 업데이트가 끝나지 않았습니다. 하스스톤에 버전 {0}의 게임 파일이 남아 있어 일부 기능이 작동하지 않습니다. 하스스톤을 종료하고 Glacier를 연 다음, 라이브러리의 Hearthstone Maccess에서 Repair Hearthstone Maccess를 선택하세요.	
+ACCESSIBILITY_REWRITE_UPDATE_UNFINISHED_EARLIER	Hearthstone Maccess 업데이트가 끝나지 않았습니다. 하스스톤에 이전 버전의 게임 파일이 남아 있어 일부 기능이 작동하지 않습니다. F3키를 누르고 Hearthstone Maccess 복구를 선택하세요.	
+ACCESSIBILITY_REWRITE_UPDATE_UNFINISHED	Hearthstone Maccess 업데이트가 끝나지 않았습니다. 하스스톤에 버전 {0}의 게임 파일이 남아 있어 일부 기능이 작동하지 않습니다. F3키를 누르고 Hearthstone Maccess 복구를 선택하세요.	
+ACCESSIBILITY_REWRITE_GAME_MISMATCH	Hearthstone Maccess의 일부가 아직 이 하스스톤 버전과 맞지 않아 일부 기능이 작동하지 않을 수 있습니다. F3키의 모드 설정에서 새 버전을 확인하세요	
+ACCESSIBILITY_REWRITE_GAMEPLAY_NOT_ACCEPTED	게임이 받아들이지 않았습니다. 다시 시도하세요.	
+ACCESSIBILITY_REWRITE_PET_XP_GAIN	{0} 경험치 {1} 획득	
+ACCESSIBILITY_REWRITE_MERCENARIES_EXPERIENCE_GAINED	획득한 경험치	
+ACCESSIBILITY_REWRITE_BRAWL_REWARDS_ADDED	선술집 난투 보상이 컬렉션에 추가되었습니다.	
+ACCESSIBILITY_REWRITE_ASSEMBLE_BOARD	전장을 살펴보거나 선택으로 돌아가려면 {0}키를 누르세요	
+ACCESSIBILITY_REWRITE_BOARD_HELP_CLICK	클릭하려면 {0}키를 누르세요.	
+ACCESSIBILITY_REWRITE_BOARD_CHOOSE_OF_MANY	숫자 키로 처음 열 개 중 하나를 고르세요. 1은 맨 왼쪽, 0은 열 번째입니다.	
+ACCESSIBILITY_REWRITE_BOARD_CHOOSE	1부터 {0}까지의 숫자 키로 고르세요. 1은 맨 왼쪽입니다.	
+ACCESSIBILITY_REWRITE_BOARD_HOLD	계속 잡고 있으려면 {0}키를 누르고 있으세요.	
+ACCESSIBILITY_REWRITE_BOARD_PLACES	{0}, 자리 {1}곳	
+ACCESSIBILITY_REWRITE_BOARD_TOP_LEFT_CORNER	왼쪽 위 모서리	
+ACCESSIBILITY_REWRITE_BOARD_TOP_RIGHT_CORNER	오른쪽 위 모서리	
+ACCESSIBILITY_REWRITE_BOARD_BOTTOM_LEFT_CORNER	왼쪽 아래 모서리	
+ACCESSIBILITY_REWRITE_BOARD_BOTTOM_RIGHT_CORNER	오른쪽 아래 모서리	
+ACCESSIBILITY_REWRITE_BOARD_NOT_READY	아직 준비되지 않았습니다.	
+ACCESSIBILITY_REWRITE_BOARD	게임판	
+ACCESSIBILITY_REWRITE_BOARD_EMPTY	이 게임판에는 클릭할 것이 없습니다.	
+ACCESSIBILITY_REWRITE_BOARD_HELP	좌우 방향키로 게임판에 있는 것을, 위아래 방향키로 자세한 내용을 살펴보세요. {0} 모서리 사이를 이동하려면 {1}키나 {2}키를 누르세요. 게임판을 닫으려면 {3}키나 {4}키를 누르세요.	
+ACCESSIBILITY_REWRITE_BOARD_CLOSED	게임판을 닫았습니다.	
+ACCESSIBILITY_REWRITE_BOARD_GONE	더 할 수 있는 것이 없습니다.	
+ACCESSIBILITY_REWRITE_BOARD_TOP_LEFT	왼쪽 위	
+ACCESSIBILITY_REWRITE_BOARD_TOP_RIGHT	오른쪽 위	
+ACCESSIBILITY_REWRITE_BOARD_BOTTOM_LEFT	왼쪽 아래	
+ACCESSIBILITY_REWRITE_BOARD_BOTTOM_RIGHT	오른쪽 아래	
+ACCESSIBILITY_REWRITE_BOARD_IS_OFF	{0}, 꺼짐	
+ACCESSIBILITY_REWRITE_BOARD_IS_ON	{0}, 켜짐	
+ACCESSIBILITY_REWRITE_BOARD_CARRY	{0}, {1} 쪽으로 이동	
+ACCESSIBILITY_REWRITE_BOARD_HUMAN_JUDGE	인간 심판	
+ACCESSIBILITY_REWRITE_BOARD_ORC_JUDGE	오크 심판	
+ACCESSIBILITY_REWRITE_BOARD_KNIGHT_JUDGE	기사 심판	
+ACCESSIBILITY_REWRITE_BOARD_DUMMY	허수아비	
+ACCESSIBILITY_REWRITE_BOARD_DUMMY_SHIELD	허수아비의 방패	
+ACCESSIBILITY_REWRITE_BOARD_DUMMY_SWORD	허수아비의 검	
+ACCESSIBILITY_REWRITE_BOARD_ARCHERY	양궁 과녁	
+ACCESSIBILITY_REWRITE_BOARD_GUN_LEVER	레이저 포 레버	
+ACCESSIBILITY_REWRITE_BOARD_BULLSEYE	명중!	
+ACCESSIBILITY_REWRITE_BOARD_LEVER	레버	
+ACCESSIBILITY_REWRITE_BOARD_KNOB	손잡이	
+ACCESSIBILITY_REWRITE_BOARD_RUNE_MATCHES	{0}, 룬이 바닥의 룬과 일치합니다	
+ACCESSIBILITY_REWRITE_BOARD_LEFT_PAGE	책의 왼쪽 면	
+ACCESSIBILITY_REWRITE_BOARD_RIGHT_PAGE	책의 오른쪽 면	
+ACCESSIBILITY_REWRITE_BOARD_FLOOR_RUNE	바닥의 룬	
+ACCESSIBILITY_REWRITE_BOARD_FLOOR_RUNE_MATCHES	바닥의 룬, 책의 면과 일치합니다	
+ACCESSIBILITY_REWRITE_BOARD_CLICKED	클릭함	
+ACCESSIBILITY_REWRITE_BOARD_OPENS	열림	
+ACCESSIBILITY_REWRITE_BOARD_CLOSES	닫힘	
+ACCESSIBILITY_REWRITE_BOARD_BREAKS	부서짐	
+ACCESSIBILITY_REWRITE_BOARD_FALLS	떨어짐	
+ACCESSIBILITY_REWRITE_BOARD_ON	켜짐	
+ACCESSIBILITY_REWRITE_BOARD_OFF	꺼짐	
+ACCESSIBILITY_REWRITE_BOARD_LAUNCHES	발사됨	
+ACCESSIBILITY_REWRITE_BOARD_BURSTS	터짐	
+ACCESSIBILITY_REWRITE_BOARD_SHAKES	흔들림	
+ACCESSIBILITY_REWRITE_BOARD_GLOWS	빛남	
+ACCESSIBILITY_REWRITE_GAMEPLAY_BURNING_STAGE	불타는 중, 3단계 중 {0}단계	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_TEAMMATE_HERO	파트너의 영웅	
+ACCESSIBILITY_REWRITE_GAMEPLAY_POWER_DISABLED	{0}, 비활성화됨	
+ACCESSIBILITY_REWRITE_CARD_SPELL_SCHOOL	{0} {1}	
+ACCESSIBILITY_REWRITE_CARD_ABILITY_LOCKED	{0}, 잠김	
+ACCESSIBILITY_REWRITE_GAMEPLAY_COST_OPPOSING_HEALTH	상대 생명력 {0}	
+ACCESSIBILITY_REWRITE_MERCENARIES_ABILITY_CHOSEN	{0}, 선택됨	
+ACCESSIBILITY_REWRITE_MERCENARIES_ABILITY_ON_COOLDOWN	{0}, 재사용 대기 {1}턴	
+ACCESSIBILITY_REWRITE_MERCENARIES_ABILITY_CANT_USE_NOW	{0}, 지금은 사용할 수 없음	
+ACCESSIBILITY_REWRITE_MERCENARIES_SPEED	속도 {0}	
+ACCESSIBILITY_REWRITE_MERCENARIES_COOLDOWN	재사용 대기 {0}턴	
+ACCESSIBILITY_REWRITE_MERCENARIES_NO_ABILITY_CHOSEN	선택한 능력 없음	
+ACCESSIBILITY_REWRITE_OPTIONS_MATCH_CUES_FULL	대전 알림, 전체 문장	
+ACCESSIBILITY_REWRITE_OPTIONS_MATCH_CUES_NO_PREVIEW	대전 알림, 간략, 공격 예측 없음	
+ACCESSIBILITY_REWRITE_OPTIONS_MATCH_CUES_BRIEF	대전 알림, 간략	
+ACCESSIBILITY_REWRITE_GAMEPLAY_POWER_USED	{0}, 사용함	
+ACCESSIBILITY_REWRITE_GAMEPLAY_POWER_ALREADY_USED	{0} 이미 사용했습니다	
+ACCESSIBILITY_REWRITE_GAMEPLAY_MINION_ASLEEP	잠듦	
+ACCESSIBILITY_REWRITE_GAMEPLAY_MINION_CANNOT_ATTACK_YET	이 하수인은 아직 공격할 수 없습니다	
+ACCESSIBILITY_REWRITE_GAMEPLAY_CHOOSING	상대가 선택 중, 카드 {0}장	
+ACCESSIBILITY_REWRITE_GAMEPLAY_CHOOSING_FULL	상대가 카드 {0}장 중에서 선택하고 있습니다	
+ACCESSIBILITY_REWRITE_GAMEPLAY_QUEST_PROGRESS	{0} 진행 상황, {1}	
+ACCESSIBILITY_REWRITE_GAMEPLAY_DEFENDER_DIES	죽음	
+ACCESSIBILITY_REWRITE_GAMEPLAY_DEFENDER_DIES_FULL	이 공격으로 {0} 죽음	
+ACCESSIBILITY_REWRITE_GAMEPLAY_ATTACKER_DIES	내 공격자가 죽습니다	
+ACCESSIBILITY_REWRITE_GAMEPLAY_ATTACKER_DIES_FULL	내 공격자 {0} 죽음	
+ACCESSIBILITY_REWRITE_GAMEPLAY_TURN_ELAPSED	이번 턴 {0}초 지남	
+ACCESSIBILITY_REWRITE_GAMEPLAY_TURN_ESTIMATE	약 {0}초 남음	
+ACCESSIBILITY_REWRITE_GAMEPLAY_HELP_BOARD	게임판으로 가서 애완동물과 놀고 모서리에 있는 것을 클릭하려면 {0}키를 누르세요	
+ACCESSIBILITY_REWRITE_GAMEPLAY_HELP_BOARD_NO_PETS	게임판으로 가서 모서리에 있는 것을 클릭하려면 {0}키를 누르세요	
+ACCESSIBILITY_REWRITE_GAMEPLAY_AUTO_ATTACK_STOPPED	자동 공격이 중지되었습니다.	
+ACCESSIBILITY_REWRITE_GAMEPLAY_FRIENDLY_POSITION	내 쪽, 위치 {0} / {1}	
+ACCESSIBILITY_REWRITE_GAMEPLAY_OPPOSING_POSITION	상대 쪽, 위치 {0} / {1}	
+ACCESSIBILITY_REWRITE_GAMEPLAY_POSITION_BETWEEN	{0}, {1} 사이	
+ACCESSIBILITY_REWRITE_GAMEPLAY_POSITION_AFTER	{0} 뒤	
+ACCESSIBILITY_REWRITE_GAMEPLAY_POSITION_BEFORE	{0} 앞	
+ACCESSIBILITY_REWRITE_GAMEPLAY_NO_TARGET_SELECTED	선택한 대상 없음	
+ACCESSIBILITY_REWRITE_GAMEPLAY_2V2_QUERY_CANCEL_END_TURN	아군을 기다리는 중. 턴 종료를 취소하려면 {0}키를 다시 누르세요.	
+ACCESSIBILITY_REWRITE_GAMEPLAY_2V2_WAITING_FOR_ALLY	아군을 기다리는 중.	
+ACCESSIBILITY_REWRITE_GAMEPLAY_2V2_END_TURN_CANCELLED	턴 종료 취소됨.	
+ACCESSIBILITY_REWRITE_GAMEPLAY_2V2_ALLY_DONE	아군이 완료했습니다.	
+ACCESSIBILITY_REWRITE_GAMEPLAY_2V2_PASSED_CARD	아군에게 {0} 카드를 넘겼습니다.	
+ACCESSIBILITY_REWRITE_GAMEPLAY_2V2_CANT_PASS	지금은 {0} 카드를 넘길 수 없습니다.	
+ACCESSIBILITY_REWRITE_GAMEPLAY_2V2_SPECTATOR_SWITCH	관전 중: 전장이 관전하는 플레이어를 따라갑니다	
+ACCESSIBILITY_REWRITE_GAMEPLAY_2V2_ALLYS_BOARD	아군의 전장	
+ACCESSIBILITY_REWRITE_GAMEPLAY_2V2_SPECTATED_BOARD	{0}의 전장	
+ACCESSIBILITY_REWRITE_GAMEPLAY_2V2_ON_ALLYS_BOARD	아군의 전장입니다. 내 전장으로 돌아가려면 {0}키를 누르세요.	
+ACCESSIBILITY_REWRITE_GAMEPLAY_SPECTATOR_CANT_CHOOSE	관전 중인 플레이어만 선택할 수 있습니다	
+ACCESSIBILITY_REWRITE_MATCH_UNSELECTED	선택 안 됨	
+ACCESSIBILITY_REWRITE_MATCH_SELECTED	선택됨	
+ACCESSIBILITY_REWRITE_MATCH_MINIMUM	카드를 {0}장 이상 선택하세요	
+ACCESSIBILITY_REWRITE_MATCH_MAXIMUM	카드를 {0}장까지 선택하세요	
+ACCESSIBILITY_REWRITE_GAMEPLAY_MARKS_OF_EVIL	악의 징표 {0}개	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_MOVE_HELP	{0}키와 {1}키로 이동하세요. 하수인을 놓으려면 {2}키나 {3}키를, 취소하려면 {4}키를 누르세요.	
+ACCESSIBILITY_REWRITE_GAMEPLAY_REPEAT_POSITION_HELP	위치와 주변 카드를 들으려면 {0}키를 누르세요	
+ACCESSIBILITY_REWRITE_MATCH_GROUP_HELP	방향키로 선택지를 읽으세요. {0}키는 카드를 선택하거나 해제하고, {1}키는 확정하며, {2}키는 전장을 살펴봅니다	
+ACCESSIBILITY_REWRITE_GAMEPLAY_NO_SQUELCH	이 상대는 음소거할 수 없습니다.	
+ACCESSIBILITY_REWRITE_MERCENARIES_CHOOSE_ABILITY_WITH_KEY	{0}, {1}키로 능력을 고르세요	
+ACCESSIBILITY_REWRITE_MERCENARIES_CHOOSE_ABILITY	{0}, 능력을 고르세요	
+ACCESSIBILITY_REWRITE_MERCENARIES_ABILITY_CANCELLED	{0} 취소됨	
+ACCESSIBILITY_REWRITE_MERCENARIES_TAB_FOR_BOARD	전장을 살펴보려면 {0}키를 누르세요	
+ACCESSIBILITY_REWRITE_MERCENARIES_CANCEL_ABILITY_HELP	이 선택을 취소하려면 {0}키를 누르세요	
+ACCESSIBILITY_REWRITE_MERCENARIES_ALL_READY	모든 용병이 준비되었습니다. 전투하려면 {0}키를 누르세요.	
+ACCESSIBILITY_REWRITE_MERCENARIES_ABILITIES_OF	{0} 능력	
+ACCESSIBILITY_REWRITE_MERCENARIES_NO_ABILITIES_NOW	열린 능력 없음	
+ACCESSIBILITY_REWRITE_MERCENARIES_NO_ABILITIES_OPEN	열린 능력이 없습니다. {0}키로 용병을 고르고 Enter를 누르세요.	
+ACCESSIBILITY_REWRITE_MERCENARIES_CHOOSE_FROM_BENCH	{1}키로 대기석에서 용병 {0}명을 고르세요	
+ACCESSIBILITY_REWRITE_MERCENARIES_BENCH_DONE	용병을 골랐습니다. 준비되면 {0}키를 누르세요.	
+ACCESSIBILITY_REWRITE_MERCENARIES_ZONE_BENCH	대기석	
+ACCESSIBILITY_REWRITE_MERCENARIES_ZONE_MERCENARIES	용병	
+ACCESSIBILITY_REWRITE_MERCENARIES_ZONE_OPPONENT_MERCENARIES	상대 용병	
+ACCESSIBILITY_REWRITE_MERCENARIES_BENCH_EMPTY	대기석이 비어 있습니다	
+ACCESSIBILITY_REWRITE_MERCENARIES_NONE_IN_PLAY	전장에 내 용병이 없습니다	
+ACCESSIBILITY_REWRITE_MERCENARIES_OPPONENT_NONE_IN_PLAY	전장에 상대 용병이 없습니다	
+ACCESSIBILITY_REWRITE_MERCENARIES_OPPONENT_BENCH	상대 대기석. 용병 {0}명	
+ACCESSIBILITY_REWRITE_MERCENARIES_QUERY_END_TURN_BENCH	아직 대기석에서 용병을 낼 수 있습니다. 계속할까요?	
+ACCESSIBILITY_REWRITE_MERCENARIES_QUERY_END_TURN_ABILITIES	능력을 고르지 않은 용병이 있습니다. 계속할까요?	
+ACCESSIBILITY_REWRITE_MERCENARIES_QUERY_END_TURN_NAMED	{0} 능력을 고르지 않았습니다. 계속할까요?	
+ACCESSIBILITY_REWRITE_MERCENARIES_FIGHT_HELP	전투하려면 {0}키를 누르세요	
+ACCESSIBILITY_REWRITE_MERCENARIES_READY_HELP	준비되면 {0}키를 누르세요	
+ACCESSIBILITY_REWRITE_MERCENARIES_BACK_TO_MERCENARY_HELP	{1} 쪽으로 돌아가려면 {0}키를 누르세요	
+ACCESSIBILITY_REWRITE_MERCENARIES_LOOK_AT_ABILITIES_HELP	능력을 보려면 {0}키를 누르세요	
+ACCESSIBILITY_REWRITE_MERCENARIES_CHOOSE_ABILITY_HELP	이 능력을 고르려면 {0}키를 누르세요	
+ACCESSIBILITY_REWRITE_MERCENARIES_PLAY_MERCENARY_HELP	이 용병을 내려면 {0}키를 누르세요	
+ACCESSIBILITY_REWRITE_MERCENARIES_OPEN_ABILITIES_HELP	능력을 고르려면 {0}키를 누르세요	
+ACCESSIBILITY_REWRITE_MERCENARIES_SEE_BENCH_HELP	내 대기석을 보려면 {0}키를 누르세요	
+ACCESSIBILITY_REWRITE_MERCENARIES_SEE_MERCENARIES_HELP	내 용병을 보려면 {0}키를 누르세요	
+ACCESSIBILITY_REWRITE_MERCENARIES_SEE_ABILITIES_HELP	열린 능력으로 가려면 {0}키를 누르세요	
+ACCESSIBILITY_REWRITE_MERCENARIES_SEE_OPPONENT_MERCENARIES_HELP	상대 용병을 보려면 {0}키를 누르세요	
+ACCESSIBILITY_REWRITE_MERCENARIES_COUNT_OPPONENT_BENCH_HELP	상대 대기석 인원을 확인하려면 {0}키를 누르세요	
+ACCESSIBILITY_REWRITE_PLAY_HAND_REPLACEMENT	내 손에서 {0} 카드가 {1} 카드로 바뀜	
+ACCESSIBILITY_REWRITE_GAMEPLAY_OPPONENT_EXTRA_HERO_POWER	상대가 다른 영웅 능력 {0} 획득	
+ACCESSIBILITY_REWRITE_GAMEPLAY_PLAYER_EXTRA_HERO_POWER	내가 다른 영웅 능력 {0} 획득	
+ACCESSIBILITY_REWRITE_MERCENARIES_YOUR_BENCH	내 대기석	
+ACCESSIBILITY_REWRITE_MERCENARIES_OPPONENTS_BENCH	상대 대기석	
+ACCESSIBILITY_REWRITE_MERCENARIES_ON_YOUR_BENCH	내 대기석: {0}	
+ACCESSIBILITY_REWRITE_MATCH_THEIR_CRYSTALS_LOST	상대가 마나 수정 {0}개 잃음	
+ACCESSIBILITY_REWRITE_MATCH_CRYSTALS_LOST	마나 수정 {0}개 잃음	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_NOW_COSTS	현재 비용 {0}	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_NOW_COST	현재 비용 {0}	
+ACCESSIBILITY_REWRITE_GAMEPLAY_MULLIGAN_FIRST	첫 번째	
+ACCESSIBILITY_REWRITE_GAMEPLAY_MULLIGAN_SECOND	두 번째	
+ACCESSIBILITY_REWRITE_GAMEPLAY_MULLIGAN_THIRD	세 번째	
+ACCESSIBILITY_REWRITE_GAMEPLAY_MULLIGAN_FOURTH	네 번째	
+ACCESSIBILITY_REWRITE_GAMEPLAY_MULLIGAN_FIFTH	다섯 번째	
+ACCESSIBILITY_REWRITE_GAMEPLAY_MULLIGAN_SIXTH	여섯 번째	
+ACCESSIBILITY_REWRITE_GAMEPLAY_MULLIGAN_SEVENTH	일곱 번째	
+ACCESSIBILITY_REWRITE_GAMEPLAY_MULLIGAN_EIGHTH	여덟 번째	
+ACCESSIBILITY_REWRITE_GAMEPLAY_MULLIGAN_NINTH	아홉 번째	
+ACCESSIBILITY_REWRITE_GAMEPLAY_MULLIGAN_TENTH	열 번째	
+ACCESSIBILITY_REWRITE_GAMEPLAY_MULLIGAN_OPPONENT_KEPT_ALL	상대가 카드 {0}장을 모두 유지했습니다.	
+ACCESSIBILITY_REWRITE_GAMEPLAY_MULLIGAN_OPPONENT_KEPT_CARD	상대가 카드를 유지했습니다.	
+ACCESSIBILITY_REWRITE_GAMEPLAY_MULLIGAN_OPPONENT_REPLACED_ALL	상대가 카드 {0}장을 모두 교체했습니다.	
+ACCESSIBILITY_REWRITE_GAMEPLAY_MULLIGAN_OPPONENT_REPLACED_CARD	상대가 카드를 교체했습니다.	
+ACCESSIBILITY_REWRITE_GAMEPLAY_MULLIGAN_OPPONENT_KEPT_SOME	상대가 유지한 카드: {0}.	
+ACCESSIBILITY_REWRITE_GAMEPLAY_MULLIGAN_OPPONENT_KEPT_ONE	상대가 유지한 카드: {0}.	
+ACCESSIBILITY_REWRITE_PET_HELP_POKE	찔러 보려면 {0}키를 누르세요.	
+ACCESSIBILITY_REWRITE_PET_HELP_PET	쓰다듬으려면 {0}키를 누르고, 계속 쓰다듬으려면 반복해서 누르세요.	
+ACCESSIBILITY_REWRITE_PET_OPPONENTS	상대의 애완동물, {0}	
+ACCESSIBILITY_REWRITE_PET_TEAMMATES	파트너의 애완동물, {0}	
+ACCESSIBILITY_REWRITE_PET_YOURS	내 애완동물, {0}	
+ACCESSIBILITY_REWRITE_PET_WAITING	{0}, 레벨을 올릴 수 있음	
+ACCESSIBILITY_REWRITE_PET_PETTING	{0} 쓰다듬는 중.	
+ACCESSIBILITY_REWRITE_PET_ANGRY	{0} 화남.	
+ACCESSIBILITY_REWRITE_PET_HELP_TREAT	{1}에게 주려면 {0}키를 누르세요.	
+ACCESSIBILITY_REWRITE_PET_TREAT_GONE	{0}, 지금은 없음	
+ACCESSIBILITY_REWRITE_PET_NO_TREAT	지금은 간식이 없습니다.	
+ACCESSIBILITY_REWRITE_PET_TREAT_BERRY	우주 열매	
+ACCESSIBILITY_REWRITE_PET_TREAT_BONE	뼈다귀	
+ACCESSIBILITY_REWRITE_PET_TREAT_FRUIT	과일	
+ACCESSIBILITY_REWRITE_PET_TREAT_RIBS	갈비	
+ACCESSIBILITY_REWRITE_PET_TREAT_MAGGOT	구더기	
+ACCESSIBILITY_REWRITE_PET_TREAT_FISH	물고기	
+ACCESSIBILITY_REWRITE_PET_TREAT_RARE_FISH	느조스 물고기	
+ACCESSIBILITY_REWRITE_PET_TREAT_MURLOC	멀록	
+ACCESSIBILITY_REWRITE_PET_EATS	{0} 먹음.	
+ACCESSIBILITY_REWRITE_PET_DRAINS	{0} 빨아들임.	
+ACCESSIBILITY_REWRITE_PET_HELP_TOY_CLICK	가지고 놀려면 {0}키를 누르세요.	
+ACCESSIBILITY_REWRITE_PET_HELP_TOY	가지고 놀려면 {0}키를 누르고, 계속 잡고 있으려면 {0}키를 누르고 있으세요.	
+ACCESSIBILITY_REWRITE_PET_LEVEL_UP_READY	{0} 레벨을 올릴 수 있습니다.	
+ACCESSIBILITY_REWRITE_PET_LEVEL_UP_HOW	{0}키를 누른 다음 {1}키를 누르세요.	
+ACCESSIBILITY_REWRITE_PET_NEW_SKIN	새 스킨: {0}.	
+ACCESSIBILITY_REWRITE_PET_TOY_PLUSH	봉제 인형	
+ACCESSIBILITY_REWRITE_PET_TOY_DAGGER	단검	
+ACCESSIBILITY_REWRITE_PET_TOY_SWORD	검	
+ACCESSIBILITY_REWRITE_PET_TOY_XAVIUS	자비우스 봉제 인형	
+ACCESSIBILITY_REWRITE_PET_TOY_ARALON	아랄론 봉제 인형	
+ACCESSIBILITY_REWRITE_PET_TOY_DUMMY	훈련용 허수아비	
+ACCESSIBILITY_REWRITE_PET_TOY_BAG	장난감 자루	
+ACCESSIBILITY_REWRITE_PET_TOY_GATE	공격대 관문	
+ACCESSIBILITY_REWRITE_PET_TOY_WINGED	날개 달린 봉제 인형	
+ACCESSIBILITY_REWRITE_PET_TOY_YARN	털실 뭉치	
+ACCESSIBILITY_REWRITE_PET_TOY_FISHING	낚싯대	
+ACCESSIBILITY_REWRITE_PET_HEALTH	{0} 생명력 {1}.	
+ACCESSIBILITY_REWRITE_PET_HANGS_ON	{0} 놓지 않음.	
+ACCESSIBILITY_REWRITE_PET_FLIES_AFTER	{0} 날아서 쫓아감.	
+ACCESSIBILITY_REWRITE_PET_BAG_PLUSH	알렉스트라자 봉제 인형을 꺼냈습니다.	
+ACCESSIBILITY_REWRITE_PET_BAG_DYNAMITE	다이너마이트를 꺼냈습니다.	
+ACCESSIBILITY_REWRITE_PET_BAG_NZOTH	느조스를 꺼냈습니다.	
+ACCESSIBILITY_REWRITE_PET_BAG_TOY	장난감을 꺼냈습니다.	
+ACCESSIBILITY_REWRITE_PET_PRIZE_PUZZLE_BOX	퍼즐 상자	
+ACCESSIBILITY_REWRITE_PET_PRIZE_BRAIN	뇌	
+ACCESSIBILITY_REWRITE_PET_PRIZE_EYE	눈	
+ACCESSIBILITY_REWRITE_PET_PRIZE_TABLET	석판	
+ACCESSIBILITY_REWRITE_PET_PRIZE_ORANGE_BIG	큰 주황색 물고기	
+ACCESSIBILITY_REWRITE_PET_PRIZE_ORANGE	주황색 물고기	
+ACCESSIBILITY_REWRITE_PET_PRIZE_ORANGE_SMALL	작은 주황색 물고기	
+ACCESSIBILITY_REWRITE_PET_PRIZE_CORRUPTED_BIG	큰 타락한 물고기	
+ACCESSIBILITY_REWRITE_PET_PRIZE_CORRUPTED	타락한 물고기	
+ACCESSIBILITY_REWRITE_PET_PRIZE_CORRUPTED_SMALL	작은 타락한 물고기	
+ACCESSIBILITY_REWRITE_PET_PRIZE_BLUE_BIG	큰 파란색 물고기	
+ACCESSIBILITY_REWRITE_PET_PRIZE_BLUE	파란색 물고기	
+ACCESSIBILITY_REWRITE_PET_PRIZE_BLUE_SMALL	작은 파란색 물고기	
+ACCESSIBILITY_REWRITE_PET_PRIZE_EGG	알	
+ACCESSIBILITY_REWRITE_PET_PRIZE_CRATE	상자	
+ACCESSIBILITY_REWRITE_PET_PRIZE_BOOT	타락한 장화	
+ACCESSIBILITY_REWRITE_PET_PRIZE_BOTTLE	병	
+ACCESSIBILITY_REWRITE_PET_CATCHES	{0} 붙잡음.	
+ACCESSIBILITY_REWRITE_PET_BREAKS	{0} 부숨.	
+ACCESSIBILITY_REWRITE_PET_HITS	{0} 때림.	
+ACCESSIBILITY_REWRITE_PET_THROW	던졌습니다.	
+ACCESSIBILITY_REWRITE_PET_FETCHES	{0} 도로 가져옴.	
+ACCESSIBILITY_REWRITE_PET_CAST	낚싯줄을 던졌습니다. 입질이 오면 {0}키를 누르세요.	
+ACCESSIBILITY_REWRITE_PET_BITE	입질이 왔습니다!	
+ACCESSIBILITY_REWRITE_PET_CAUGHT_SOMETHING	무언가 낚았습니다.	
+ACCESSIBILITY_REWRITE_PET_CAUGHT	{0} 낚음.	
+ACCESSIBILITY_REWRITE_PET_GOT_AWAY	도망갔습니다.	
+ACCESSIBILITY_REWRITE_PET_TOO_EARLY	너무 일렀습니다.	
+ACCESSIBILITY_REWRITE_PET_RAID	공격대가 쳐들어옵니다. {0}키를 계속 눌러 물리치세요.	
+ACCESSIBILITY_REWRITE_PET_FURIOUS	{0} 격노함. {1}키를 계속 누르세요!	
+ACCESSIBILITY_REWRITE_PET_RAID_LOST	공격대를 물리쳤습니다.	
+ACCESSIBILITY_REWRITE_PET_TANTRUM	{0} 떼를 씀.	
+ACCESSIBILITY_REWRITE_PET_TEAR	눈물이 떨어지고 꽃이 피어납니다.	
+ACCESSIBILITY_REWRITE_PET_DIGS	{0} 땅을 파고 가서 먹음.	
+ACCESSIBILITY_REWRITE_PET_COMES_BACK	돌아옵니다.	
+ACCESSIBILITY_REWRITE_PET_BITES	{0} 깨묾.	
+ACCESSIBILITY_REWRITE_PET_LASER	{0} 레이저를 쏨.	
+ACCESSIBILITY_REWRITE_PET_PLAYS	{0} 가지고 놂.	
+ACCESSIBILITY_REWRITE_HISTORY_SAVE_FAILED	전투 기록을 저장하는 중 오류가 발생했습니다. {0} {1}	
+ACCESSIBILITY_REWRITE_HISTORY_NAVIGATION_HELP	{0}키는 앞으로, {1}키는 뒤로 가고, {2}키는 선택을 옮기지 않고 끝까지 읽습니다	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_THEIR_ACTIVATION	상대가 {0} 발동	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_ACTIVATE	{0} 발동	
+ACCESSIBILITY_REWRITE_PLAY_TRANSFORMED	{0} 카드로 바뀜	
+ACCESSIBILITY_REWRITE_GAMEPLAY_OPPONENT_DREW_FROM_YOUR_DECK_BURNED	상대가 내 덱에서 {0} 카드를 뽑았지만 불탔습니다	
+ACCESSIBILITY_REWRITE_GAMEPLAY_DREW_FROM_OPPONENTS_DECK_BURNED	상대 덱에서 {0} 카드를 뽑았지만 불탔습니다	
+ACCESSIBILITY_REWRITE_CARD_ABILITY	능력: {0}	
+ACCESSIBILITY_REWRITE_MERCENARIES_EQUIPMENT	장비: {0}	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_POOL_RELATED_CARD	관련 카드: {0}	
+ACCESSIBILITY_REWRITE_MERCENARIES_USED_ON	{0}, {2}에게 {1} 사용	
+ACCESSIBILITY_REWRITE_MERCENARIES_USED	{0}, {1} 사용	
+ACCESSIBILITY_REWRITE_MERCENARIES_ATTACKED_WITH	{0}, {2} 능력으로 {1} 공격	
+ACCESSIBILITY_REWRITE_MERCENARIES_DEALING_DAMAGE	{0}, 피해 {1}	
+ACCESSIBILITY_REWRITE_MERCENARIES_RESTORING_HEALTH	{0}, 생명력 {1} 회복	
+ACCESSIBILITY_REWRITE_MERCENARIES_CRAFTED	{0} 제작함	
+ACCESSIBILITY_REWRITE_MERCENARIES_UPGRADED_TO_TIER	{0}단계로 강화함	
+ACCESSIBILITY_REWRITE_MERCENARIES_UNKNOWN_NAME	용병	
+ACCESSIBILITY_REWRITE_MERCENARIES_NEW	신규	
+ACCESSIBILITY_REWRITE_MERCENARIES_LEVEL	레벨 {0}	
+ACCESSIBILITY_REWRITE_MERCENARIES_MAX_LEVEL	최대 레벨 {0}	
+ACCESSIBILITY_REWRITE_MERCENARIES_ATTACK_HEALTH	공격력 {0}, 생명력 {1}	
+ACCESSIBILITY_REWRITE_MERCENARIES_COINS	주화 {0}개	
+ACCESSIBILITY_REWRITE_MERCENARIES_UPGRADE_AVAILABLE	강화 가능	
+ACCESSIBILITY_REWRITE_MERCENARIES_EQUIPPED_STATUS	장착됨	
+ACCESSIBILITY_REWRITE_MERCENARIES_NOT_OWNED	미보유	
+ACCESSIBILITY_REWRITE_MERCENARIES_ABILITY_UNLOCKS_AT_LEVEL	레벨 {0}에 잠금 해제	
+ACCESSIBILITY_REWRITE_MERCENARIES_ABILITY_TIER	{1}단계 중 {0}단계	
+ACCESSIBILITY_REWRITE_MERCENARIES_ABILITY_SPEED	속도 {0}	
+ACCESSIBILITY_REWRITE_MERCENARIES_ABILITY_COOLDOWN	재사용 대기 {0}턴	
+ACCESSIBILITY_REWRITE_MERCENARIES_NEXT_TIER	다음 단계, {0}	
+ACCESSIBILITY_REWRITE_MERCENARIES_ABILITY_NEXT_UPGRADE	다음 강화 비용 주화 {0}개	
+ACCESSIBILITY_REWRITE_MERCENARIES_ABILITY_UPGRADE_AVAILABLE	주화 {0}개로 강화 가능	
+ACCESSIBILITY_REWRITE_MERCENARIES_MYTHIC_EFFECT	신화 현상금에서 {0}	
+ACCESSIBILITY_REWRITE_MERCENARIES_NEXT_IN_TUTORIAL	{0}, 다음 연습 단계	
+ACCESSIBILITY_REWRITE_MERCENARIES_TAVERN	선술집	
+ACCESSIBILITY_REWRITE_MERCENARIES_YOUR_TEAMS	내 용병단	
+ACCESSIBILITY_REWRITE_MERCENARIES_CRAFTING_READY	{0}, {1}개 준비됨	
+ACCESSIBILITY_REWRITE_MERCENARIES_BACK_TO_VILLAGE	마을로 돌아가기	
+ACCESSIBILITY_REWRITE_MERCENARIES_TUTORIAL	연습: {0}	
+ACCESSIBILITY_REWRITE_MERCENARIES_MAXED_GROUP	최대	
+ACCESSIBILITY_REWRITE_MERCENARIES_EQUIPPED_VALUES	장비 포함, 공격력 {0}, 생명력 {1}	
+ACCESSIBILITY_REWRITE_MERCENARIES_MYTHIC_VALUES	신화 레벨 {0}, 공격력 {1}, 생명력 {2}	
+ACCESSIBILITY_REWRITE_MERCENARIES_TUTORIAL_UPGRADE	연습: {0} 강화	
+ACCESSIBILITY_REWRITE_MERCENARIES_REMOVE_ITEM	{0} 해제	
+ACCESSIBILITY_REWRITE_MERCENARIES_CANT_UPGRADE_LOCKED	레벨 {0}에 잠금 해제	
+ACCESSIBILITY_REWRITE_MERCENARIES_NEEDS_COINS	주화 {0}개 필요, {1}개 보유	
+ACCESSIBILITY_REWRITE_MERCENARIES_CONFIRM_UPGRADE	주화 {2}개로 {0} 능력을 {1}단계로 강화할까요? 확정하려면 Enter를 다시 누르세요.	
+ACCESSIBILITY_REWRITE_MERCENARIES_UPGRADING	강화 중	
+ACCESSIBILITY_REWRITE_MERCENARIES_NOT_OWNED_YET	아직 없습니다	
+ACCESSIBILITY_REWRITE_MERCENARIES_EQUIPPED_NOT_IN_PARTIES	장착했습니다. {0}에서도 사용하려면 Enter를 다시 누르세요.	
+ACCESSIBILITY_REWRITE_MERCENARIES_EQUIPPED	장착함	
+ACCESSIBILITY_REWRITE_MERCENARIES_EQUIPPED_IN_PARTIES	{0}에 장착됨	
+ACCESSIBILITY_REWRITE_MERCENARIES_PORTRAIT_ART	그림 {0}	
+ACCESSIBILITY_REWRITE_MERCENARIES_PORTRAIT	{0}: {1}	
+ACCESSIBILITY_REWRITE_MERCENARIES_NEW_COUNT	신규 {0}개	
+ACCESSIBILITY_REWRITE_MERCENARIES_LOCKED	잠김	
+ACCESSIBILITY_REWRITE_MERCENARIES_LOCKED_REASON	잠김. {0}	
+ACCESSIBILITY_REWRITE_MERCENARIES_EDIT_PARTY	용병단 편집	
+ACCESSIBILITY_REWRITE_MERCENARIES_DELETE_PARTY	용병단 삭제	
+ACCESSIBILITY_REWRITE_MERCENARIES_CREATE_TEAM	새 용병단 만들기	
+ACCESSIBILITY_REWRITE_MERCENARIES_TOO_MANY_PARTIES	용병단이 {0}개로 최대입니다	
+ACCESSIBILITY_REWRITE_MERCENARIES_EDITING_TEAM	{0} 편집 중, 용병 {1} / {2}	
+ACCESSIBILITY_REWRITE_MERCENARIES_ADD_MERCENARY	용병 추가	
+ACCESSIBILITY_REWRITE_MERCENARIES_SEE_PARTY	용병단 보기	
+ACCESSIBILITY_REWRITE_MERCENARIES_PARTY_COUNT	용병 {0} / {1}	
+ACCESSIBILITY_REWRITE_MERCENARIES_PARTY_MEMBER_HELP	장비나 초상화를 바꾸려면 용병에서 {0}키를 누르세요	
+ACCESSIBILITY_REWRITE_MERCENARIES_REMOVE_FROM_TEAM	{0} 제거	
+ACCESSIBILITY_REWRITE_MERCENARIES_COULDNT_ADD	그 용병을 추가할 수 없습니다	
+ACCESSIBILITY_REWRITE_MERCENARIES_ADDED_TO_TEAM	{0} 추가함	
+ACCESSIBILITY_REWRITE_MERCENARIES_REMOVED_FROM_TEAM	{0} 제거함	
+ACCESSIBILITY_REWRITE_MERCENARIES_COINS_OF	주화 {0} / {1}	
+ACCESSIBILITY_REWRITE_MERCENARIES_READY_TO_CRAFT	제작 가능	
+ACCESSIBILITY_REWRITE_MERCENARIES_CONFIRM_CRAFT	이 용병의 주화 {1}개로 {0} 용병을 제작할까요? 확정하려면 Enter를 다시 누르세요.	
+ACCESSIBILITY_REWRITE_MERCENARIES_CRAFTING_MERCENARY	{0} 제작 중	
+ACCESSIBILITY_REWRITE_MERCENARIES_MYTHIC_LEVEL	명성 레벨 {0}	
+ACCESSIBILITY_REWRITE_MERCENARIES_MYTHIC_PRICE	다음 레벨 비용 명성 {0}	
+ACCESSIBILITY_REWRITE_MERCENARIES_MYTHIC_TREASURE	보물, {0}, {1}	
+ACCESSIBILITY_REWRITE_MERCENARIES_FULLY_UPGRADED	모두 강화함	
+ACCESSIBILITY_REWRITE_MERCENARIES_MYTHIC_BALANCE	명성 {0} 필요, {1} 보유	
+ACCESSIBILITY_REWRITE_MERCENARIES_MYTHIC_BUY	명성 {2}로 {0} 항목을 명성 레벨 {1}로 강화할까요? {3} 보유 중입니다	
+ACCESSIBILITY_REWRITE_MERCENARIES_MYTHIC_CONFIRM	확정하려면 Enter를 다시 누르세요	
+ACCESSIBILITY_REWRITE_MERCENARIES_UPGRADE_FAILED	강화가 확정되지 않았습니다	
+ACCESSIBILITY_REWRITE_MERCENARIES_ITEM_REMOVED	{0} 해제함	
+ACCESSIBILITY_REWRITE_MERCENARIES_NO_TEAMS	아직 용병단이 없습니다	
+ACCESSIBILITY_REWRITE_MERCENARIES_EDIT_TEAMS	용병단 편집	
+ACCESSIBILITY_REWRITE_MERCENARIES_TEAM_CANT_PLAY	이 용병단으로는 플레이할 수 없습니다. 먼저 용병단에서 편집하세요.	
+ACCESSIBILITY_REWRITE_MERCENARIES_CONFIRM_FIND_GAME	게임을 찾으려면 Enter를 다시 누르세요	
+ACCESSIBILITY_REWRITE_MERCENARIES_PIT_RATING	평점 {0}	
+ACCESSIBILITY_REWRITE_MERCENARIES_PIT_CHEST	상자, {1}승 중 {0}승	
+ACCESSIBILITY_REWRITE_MERCENARIES_PVP_SEASON_REWARDS	시즌 보상	
+ACCESSIBILITY_REWRITE_MERCENARIES_PVP_REWARD_NOT_YET	평점 {0}: 아직 획득하지 못함	
+ACCESSIBILITY_REWRITE_MERCENARIES_PVP_REWARD_EARNED	평점 {0}: 획득함	
+ACCESSIBILITY_REWRITE_MERCENARIES_CONFIRM_LOCK_IN	이 용병단으로 확정하려면 Enter를 다시 누르세요	
+ACCESSIBILITY_REWRITE_MERCENARIES_FRIENDLY_CHALLENGE	용병단 친선전	
+ACCESSIBILITY_REWRITE_MERCENARIES_FRIENDS_PARTIES	{0}의 용병단	
+ACCESSIBILITY_REWRITE_MERCENARIES_NO_PARTIES_TO_BORROW	{0} 플레이어에게 빌릴 수 있는 용병단이 없습니다	
+ACCESSIBILITY_REWRITE_MERCENARIES_RUN_TURNS	이번 탐험의 턴 수, {0}	
+ACCESSIBILITY_REWRITE_MERCENARIES_RUN_BEST	최소 턴 수, {0}	
+ACCESSIBILITY_REWRITE_MERCENARIES_NODE_CANT_PLAY	지금은 이 지점을 플레이할 수 없습니다.	
+ACCESSIBILITY_REWRITE_MERCENARIES_NEW_ANOMALY	새로운 변칙: {0}	
+ACCESSIBILITY_REWRITE_MERCENARIES_NODE	지점	
+ACCESSIBILITY_REWRITE_MERCENARIES_ENEMIES	적: {0}	
+ACCESSIBILITY_REWRITE_MERCENARIES_MAP_POSITION	{0}, {1}	
+ACCESSIBILITY_REWRITE_MERCENARIES_MAP_PATHS	{0} 쪽으로 이어짐	
+ACCESSIBILITY_REWRITE_MERCENARIES_BOUNTY_MAP	현상금 지도	
+ACCESSIBILITY_REWRITE_MERCENARIES_NOTHING_TO_PLAY	지금은 플레이할 것이 없습니다	
+ACCESSIBILITY_REWRITE_MERCENARIES_ANOMALY	변칙: {0}	
+ACCESSIBILITY_REWRITE_MERCENARIES_READ_WHOLE_MAP	전체 지도 읽기	
+ACCESSIBILITY_REWRITE_MERCENARIES_READ_TEAM	용병단 읽기	
+ACCESSIBILITY_REWRITE_MERCENARIES_MAP_PRIZES	최종 우두머리 보상	
+ACCESSIBILITY_REWRITE_MERCENARIES_MAP_STEP	{0}단계: {1}	
+ACCESSIBILITY_REWRITE_MERCENARIES_TREASURE_CHOICE_FOR	{1}의 {0}	
+ACCESSIBILITY_REWRITE_MERCENARIES_CURRENT_TREASURE	현재 보물: {0}	
+ACCESSIBILITY_REWRITE_MERCENARIES_KEEP_TREASURE	{0} 유지	
+ACCESSIBILITY_REWRITE_MERCENARIES_CONFIRM_MAP_CHOICE	{0}. 확정하려면 Enter를 다시 누르세요	
+ACCESSIBILITY_REWRITE_MERCENARIES_VISITOR_TASK	임무: {0}	
+ACCESSIBILITY_REWRITE_MERCENARIES_BOUNTY_FAILED	현상금 실패	
+ACCESSIBILITY_REWRITE_MERCENARIES_BOUNTY_COMPLETE	현상금 완료	
+ACCESSIBILITY_REWRITE_GLOBAL_CONTINUE	계속	
+ACCESSIBILITY_REWRITE_MERCENARIES_CYCLE_HELP	목록을 이동하려면 {0}키나 {1}키를 누르세요. 끝에 이르면 반대쪽으로 이어집니다	
+ACCESSIBILITY_REWRITE_MERCENARIES_BY_ROLE_TAB_HELP	좌우 방향키로 용병을 이동하고 위아래 방향키로 선택한 용병을 읽으세요. {0}키는 역할 변경, {1}키는 검색, {2}키는 선택, {3}키는 뒤로 가기입니다	
+ACCESSIBILITY_REWRITE_MERCENARIES_BY_DIFFICULTY_HELP	좌우 방향키로 지역을 이동하고 위아래 방향키로 선택한 지역을 읽으세요. {0}키나 {3}키는 가능하면 같은 지역을 유지하며 난이도를 바꿉니다. {1}키는 선택, {2}키는 뒤로 가기입니다	
+ACCESSIBILITY_REWRITE_MERCENARIES_RENAME_PROMPT	용병단의 새 이름을 입력하세요	
+ACCESSIBILITY_REWRITE_MERCENARIES_PARTY_COPIED	용병단을 복사했습니다!	
+ACCESSIBILITY_REWRITE_MERCENARIES_DELETED	{0} 삭제함	
+ACCESSIBILITY_REWRITE_MERCENARIES_OTHER_TAB_HELP	{1} 쪽으로 가려면 {0}키를 누르세요	
+ACCESSIBILITY_REWRITE_MERCENARIES_BUILDING_NEXT_IN_TUTORIAL	다음 연습 단계	
+ACCESSIBILITY_REWRITE_MERCENARIES_TASKS_TO_CLAIM	받을 임무 {0}개	
+ACCESSIBILITY_REWRITE_MERCENARIES_NO_TASKS	임무 없음	
+ACCESSIBILITY_REWRITE_MERCENARIES_SEARCH_HELP	검색하려면 {0}키를 누르세요	
+ACCESSIBILITY_REWRITE_MERCENARIES_CLAIM_HELP	완료한 임무에서 {0}키는 보상을 받고 {1}키는 자세한 내용을 엽니다	
+ACCESSIBILITY_REWRITE_MERCENARIES_TASK_REWARD	보상: {0}	
+ACCESSIBILITY_REWRITE_MERCENARIES_TASK_DONE	완료	
+ACCESSIBILITY_REWRITE_MERCENARIES_TASK_COMPLETE	완료, 보상을 받을 수 있음	
+ACCESSIBILITY_REWRITE_MERCENARIES_TASK_IN_PROGRESS	진행 중	
+ACCESSIBILITY_REWRITE_MERCENARIES_PROGRESS	{0} / {1}	
+ACCESSIBILITY_REWRITE_MERCENARIES_CLAIMING	받는 중	
+ACCESSIBILITY_REWRITE_MERCENARIES_TASK_NEEDS_TRAVEL_POINT	현상금은 여행 지점에서 시작하지만 아직 건설되지 않았습니다. 작업장에서 건설하세요.	
+ACCESSIBILITY_REWRITE_MERCENARIES_TAKE_OFFER_FOR	명성 {0}에 교환, {1} 보유	
+ACCESSIBILITY_REWRITE_MERCENARIES_NEXT_TASK	연속 임무의 다음 임무, {0} / {1}	
+ACCESSIBILITY_REWRITE_MERCENARIES_PREVIOUS_TASK	연속 임무의 이전 임무, {0} / {1}	
+ACCESSIBILITY_REWRITE_GLOBAL_CLOSE	닫기	
+ACCESSIBILITY_REWRITE_MERCENARIES_REWARD_TIMES	{0}, {1}회	
+ACCESSIBILITY_REWRITE_MERCENARIES_TRAINING_HALL	훈련장	
+ACCESSIBILITY_REWRITE_MERCENARIES_SLOT	{0}번 칸	
+ACCESSIBILITY_REWRITE_MERCENARIES_SLOT_LOCKED	{0}: 잠김	
+ACCESSIBILITY_REWRITE_MERCENARIES_SLOT_EMPTY	{0}: 비어 있음, 훈련할 용병을 고르세요	
+ACCESSIBILITY_REWRITE_MERCENARIES_SLOT_TRAINING	{0}: {1}, 레벨 {2}	
+ACCESSIBILITY_REWRITE_MERCENARIES_MAX_LEVEL_ITEM	최대 레벨	
+ACCESSIBILITY_REWRITE_MERCENARIES_SLOT_TAKE_OUT	꺼내기	
+ACCESSIBILITY_REWRITE_MERCENARIES_SLOT_PREPARING	준비 중, {0}	
+ACCESSIBILITY_REWRITE_MERCENARIES_SLOT_EXPERIENCE	경험치 {0} / {1}	
+ACCESSIBILITY_REWRITE_MERCENARIES_SLOT_EXPERIENCE_FULL	경험치 {0}, 가득 참	
+ACCESSIBILITY_REWRITE_MERCENARIES_SLOT_COLLECT	경험치 받기	
+ACCESSIBILITY_REWRITE_MERCENARIES_SLOT_ENTER_TO	Enter: {0}	
+ACCESSIBILITY_REWRITE_MERCENARIES_TRAIN_IN_SLOT	{0}번 칸에서 훈련	
+ACCESSIBILITY_REWRITE_MERCENARIES_NAME_LEVEL	{0}, 레벨 {1}	
+ACCESSIBILITY_REWRITE_MERCENARIES_NONE_CAN_TRAIN	지금은 훈련할 수 있는 용병이 없습니다	
+ACCESSIBILITY_REWRITE_MERCENARIES_TRAINING	{0} 훈련 중	
+ACCESSIBILITY_REWRITE_MERCENARIES_TEAM_EMPTY	{0}, 비어 있음	
+ACCESSIBILITY_REWRITE_MERCENARIES_TEAM_SELECTED	{0}, 선택됨	
+ACCESSIBILITY_REWRITE_MERCENARIES_TEAM_NOT_COMPLETE	완성되지 않음	
+ACCESSIBILITY_REWRITE_MERCENARIES_TEAM_HAS_DISABLED	플레이할 수 없는 용병이 있음	
+ACCESSIBILITY_REWRITE_MERCENARIES_COMING_SOON_ITEM	곧 공개	
+ACCESSIBILITY_REWRITE_MERCENARIES_RETRY_TRAVEL	지역과 난이도를 확인할 수 없습니다. 다시 시도하려면 Enter를 누르세요	
+ACCESSIBILITY_REWRITE_MERCENARIES_CONFIRM_TRAVEL_DESCRIBED	{0} 이동하려면 Enter를 다시 누르세요	
+ACCESSIBILITY_REWRITE_MERCENARIES_CONFIRM_TRAVEL	이동하려면 Enter를 다시 누르세요	
+ACCESSIBILITY_REWRITE_MERCENARIES_BOUNTIES	현상금	
+ACCESSIBILITY_REWRITE_MERCENARIES_MYTHIC_LEVEL_OPTION	신화 레벨 {0}, 바꾸려면 Enter	
+ACCESSIBILITY_REWRITE_MERCENARIES_LEVEL_NUMBER	레벨 {0}	
+ACCESSIBILITY_REWRITE_MERCENARIES_LEVEL_CURRENT	레벨 {0}, 현재	
+ACCESSIBILITY_REWRITE_MERCENARIES_COMPLETED	완료됨	
+ACCESSIBILITY_REWRITE_MERCENARIES_BEST_MYTHIC_LEVEL	최고 신화 레벨 {0}	
+ACCESSIBILITY_REWRITE_MERCENARIES_NAMED_COINS	주화 {0}개	
+ACCESSIBILITY_REWRITE_MERCENARIES_RENOWN	명성	
+ACCESSIBILITY_REWRITE_MERCENARIES_COMING_SOON	곧 공개	
+ACCESSIBILITY_REWRITE_MERCENARIES_CONFIRM_CHOOSE_TEAM	용병단을 고르려면 Enter를 다시 누르세요	
+ACCESSIBILITY_REWRITE_MERCENARIES_BOUNTIES_UNAVAILABLE	지금은 현상금을 이용할 수 없습니다	
+ACCESSIBILITY_REWRITE_MERCENARIES_CONFIRM_START	시작하려면 Enter를 다시 누르세요	
+ACCESSIBILITY_REWRITE_MERCENARIES_VILLAGE	용병단 마을	
+ACCESSIBILITY_REWRITE_MERCENARIES_TUTORIAL_GO_TO	이동할 곳: {0}	
+ACCESSIBILITY_REWRITE_MERCENARIES_TUTORIAL_BUILD_TRAVEL_POINT	작업장에서 여행 지점을 건설하세요	
+ACCESSIBILITY_REWRITE_MERCENARIES_OPEN_PACKS	팩을 개봉하세요, {0}	
+ACCESSIBILITY_REWRITE_MERCENARIES_OPEN_PACK	팩을 개봉하세요	
+ACCESSIBILITY_REWRITE_MERCENARIES_GOLD	골드: {0}	
+ACCESSIBILITY_REWRITE_MERCENARIES_NOTHING_OPENED	아무것도 열리지 않았습니다. 다시 시도하세요.	
+ACCESSIBILITY_REWRITE_MERCENARIES_BUILDING_FULLY_UPGRADED	모두 강화함	
+ACCESSIBILITY_REWRITE_MERCENARIES_BUILDING_LOCKED_PROGRESS	잠김: {0}, {1}	
+ACCESSIBILITY_REWRITE_MERCENARIES_BUILDING_LOCKED_BECAUSE	잠김: {0}	
+ACCESSIBILITY_REWRITE_MERCENARIES_BUILD_FOR_FREE	무료로 건설	
+ACCESSIBILITY_REWRITE_MERCENARIES_BUILD_FOR_GOLD	{0}골드로 건설	
+ACCESSIBILITY_REWRITE_MERCENARIES_UPGRADE_FOR_FREE	무료로 강화	
+ACCESSIBILITY_REWRITE_MERCENARIES_UPGRADE_FOR_GOLD	{0}골드로 강화	
+ACCESSIBILITY_REWRITE_MERCENARIES_NOT_ENOUGH_GOLD	골드 부족	
+ACCESSIBILITY_REWRITE_MERCENARIES_WORKSHOP	작업장, {0}골드	
+ACCESSIBILITY_REWRITE_MERCENARIES_NOTHING_TO_BUILD	지금은 건설할 것이 없습니다	
+ACCESSIBILITY_REWRITE_MERCENARIES_ALREADY_FULLY_UPGRADED	이미 모두 강화했습니다	
+ACCESSIBILITY_REWRITE_MERCENARIES_NOT_UNLOCKED_YET	아직 잠금 해제되지 않았습니다	
+ACCESSIBILITY_REWRITE_MERCENARIES_NOT_ENOUGH_GOLD_TO_BUILD	골드가 부족합니다	
+ACCESSIBILITY_REWRITE_MERCENARIES_MAILBOX	우편함	
+ACCESSIBILITY_REWRITE_MERCENARIES_RENOWN_BALANCE	명성 {0}	
+ACCESSIBILITY_REWRITE_MERCENARIES_CONVERT_COINS	남는 주화 {0}개를 명성 {1}로 전환	
+ACCESSIBILITY_REWRITE_MERCENARIES_NO_SURPLUS_COINS	전환할 남는 주화가 없습니다	
+ACCESSIBILITY_REWRITE_MERCENARIES_CONFIRM_CONVERSION	남는 주화 {0}개를 명성 {1}로 전환할까요? 되돌릴 수 없습니다. 전환하려면 {2}키를 다시 누르세요.	
+ACCESSIBILITY_REWRITE_REWARD_MERCENARY_COINS	{1} 주화 {0}개	
+ACCESSIBILITY_REWRITE_MERCENARIES_PLUS_EXPERIENCE	{0}: 경험치 {1} 증가	
+ACCESSIBILITY_REWRITE_MERCENARIES_PLUS_EXPERIENCE_LEVEL_UP	{0}: 경험치 {1} 증가, 현재 레벨 {2}.	
+ACCESSIBILITY_REWRITE_MERCENARIES_ROLE_PROTECTOR	수호자	
+ACCESSIBILITY_REWRITE_MERCENARIES_ROLE_FIGHTER	투사	
+ACCESSIBILITY_REWRITE_MERCENARIES_ROLE_CASTER	시전자	
+ACCESSIBILITY_REWRITE_MERCENARIES_ORDER	행동 순서: {0}	
+ACCESSIBILITY_REWRITE_MERCENARIES_ORDER_TIE	동순위: {0}	
+ACCESSIBILITY_REWRITE_MERCENARIES_ROLE_DAMAGE	{0}, 이 대상에게 두 배의 피해를 줌	
+ACCESSIBILITY_REWRITE_MERCENARIES_WILL_USE	{0} 사용 예정, 속도 {1}	
+ACCESSIBILITY_REWRITE_MERCENARIES_MERCENARY_WILL_USE	{0}, {1} 사용 예정, 속도 {2}	
+ACCESSIBILITY_REWRITE_MERCENARIES_WILL_USE_ON	{0}, 대상 {1}	
+ACCESSIBILITY_REWRITE_MERCENARIES_NODE_AVAILABLE	이용 가능	
+ACCESSIBILITY_REWRITE_MERCENARIES_NODE_LOST	패배	
+ACCESSIBILITY_REWRITE_MERCENARIES_DEFEATED	처치됨	
+ACCESSIBILITY_REWRITE_BOOK_CHAPTER_MISSING	이 장을 보유하고 있지 않습니다	
+ACCESSIBILITY_REWRITE_BOOK_UNLOCK_ONE	이 장 잠금 해제	
+ACCESSIBILITY_REWRITE_BOOK_UNLOCK_REST	남은 장 잠금 해제	
+ACCESSIBILITY_REWRITE_ADVENTURE_PRIZE	보상, {0}	
+ACCESSIBILITY_REWRITE_ADVENTURE_WING_CHEST	{0} 완료 보상: {1}	
+ACCESSIBILITY_REWRITE_ADVENTURE_WING_NOT_OWNED	이 지구를 보유하고 있지 않습니다	
+ACCESSIBILITY_REWRITE_DUNGEON_OPPONENT	{0}, 생명력 {1}	
+ACCESSIBILITY_REWRITE_DUNGEON_POWER	{0}의 영웅 능력 읽기	
+ACCESSIBILITY_REWRITE_DUNGEON_HEALTH	내 영웅, 생명력 {0}	
+ACCESSIBILITY_REWRITE_DUNGEON_LOOT_NUMBER	{0}, 상자 {1} / {2}	
+ACCESSIBILITY_REWRITE_ADVENTURE_LOCKED_BECAUSE	잠김: {0}	
+ACCESSIBILITY_REWRITE_ADVENTURE_NEW	신규	
+ACCESSIBILITY_REWRITE_ADVENTURE_BOSS_WINS	처치한 우두머리: {0}	
+ACCESSIBILITY_REWRITE_ADVENTURE_RUN_WINS	승리: {0}	
+ACCESSIBILITY_REWRITE_DUNGEON_RUN_OVER	탐험이 끝났습니다. {1} 중 {0} 처치	
+ACCESSIBILITY_REWRITE_ARENA_DRAFT_COUNT	카드 {1}장 중 {0}장 선택	
+ACCESSIBILITY_REWRITE_ARENA_RESULT	투기장 보상	
+ACCESSIBILITY_REWRITE_DECK_READ_CURVE	마나 곡선과 영웅 능력	
+ACCESSIBILITY_REWRITE_ARENA_UNDERGROUND_LOCKED	{0}: 잠금 해제까지 {2}승 중 {1}승.	
+ACCESSIBILITY_REWRITE_ARENA_FAVOR_ODDS	{0}, 확률 {1}퍼센트	
+ACCESSIBILITY_REWRITE_ARENA_LEGENDARY_PACKAGE	투기장 전설 묶음	
+ACCESSIBILITY_REWRITE_ARENA_FIRST_CLASS	첫 번째 직업의 영웅 능력을 고르세요	
+ACCESSIBILITY_REWRITE_ARENA_SECOND_CLASS	두 번째 직업의 영웅을 고르세요	
+ACCESSIBILITY_REWRITE_ARENA_NEW_PICK	새 카드 {0} / {1}	
+ACCESSIBILITY_REWRITE_ARENA_CHOICE_HELP	{0}키는 마나 곡선과 영웅 능력을 읽습니다. {1}키는 뒤로 갑니다.	
+ACCESSIBILITY_REWRITE_BRAWL_INVITE_FRIEND	친구를 아군으로 초대	
+ACCESSIBILITY_REWRITE_BRAWL_ALREADY_EARNED	이미 획득한 보상입니다.	
+ACCESSIBILITY_REWRITE_BRAWL_ENTER_WITH_GOLD	{0}골드로 입장	
+ACCESSIBILITY_REWRITE_BRAWL_NOT_ENOUGH_GOLD	입장료는 {0}골드입니다. 골드가 부족합니다	
+ACCESSIBILITY_REWRITE_BRAWL_ENTER_WITH_RUNESTONES	룬스톤 {0}개로 입장	
+ACCESSIBILITY_REWRITE_BRAWL_NOT_ENOUGH_RUNESTONES	입장료는 룬스톤 {0}개입니다. 룬스톤이 부족합니다	
+ACCESSIBILITY_REWRITE_BRAWL_CONFIRM_GOLD	{0}골드를 써서 입장할까요?	
+ACCESSIBILITY_REWRITE_SHOP_YES_SPEND_GOLD	네, 골드를 씁니다	
+ACCESSIBILITY_REWRITE_BRAWL_CONFIRM_RUNESTONES	룬스톤 {0}개를 써서 입장할까요?	
+ACCESSIBILITY_REWRITE_SHOP_YES_SPEND_RUNESTONES	네, 룬스톤을 씁니다	
+ACCESSIBILITY_REWRITE_GLOBAL_NO	아니요	
+ACCESSIBILITY_REWRITE_EMOTE_REMOVED	제거함	
+ACCESSIBILITY_REWRITE_EMOTE_REPLACE	{0} 가득 참. 어떤 감정 표현을 교체할까요?	
+ACCESSIBILITY_REWRITE_EMOTE_SLOT	{0}: {1}	
+ACCESSIBILITY_REWRITE_EMOTE_ADD	{0}에 추가	
+ACCESSIBILITY_REWRITE_EMOTE_REMOVE	{0}에서 제거	
+ACCESSIBILITY_REWRITE_COLLECTION_NEW_COUNT	{0}, 신규 {1}개	
+ACCESSIBILITY_REWRITE_COLLECTION_BATTLEGROUNDS_BROWSE_BOARDS	게임판 둘러보기	
+ACCESSIBILITY_REWRITE_COLLECTION_BATTLEGROUNDS_BROWSE_EMOTES	감정 표현 둘러보기	
+ACCESSIBILITY_REWRITE_COLLECTION_BATTLEGROUNDS_BROWSE_PETS	애완동물 둘러보기	
+ACCESSIBILITY_REWRITE_COLLECTION_RUNES_LOCKED	지금은 룬을 바꿀 수 없습니다	
+ACCESSIBILITY_REWRITE_COLLECTION_RUNES	룬: {0}	
+ACCESSIBILITY_REWRITE_COLLECTION_RUNE_EMPTY	비어 있음	
+ACCESSIBILITY_REWRITE_COLLECTION_RUNE_SLOT	룬 {0}: {1}	
+ACCESSIBILITY_REWRITE_COLLECTION_RUNES_NONE	없음	
+ACCESSIBILITY_REWRITE_COLLECTION_RUNE_MISFITS	룬에 맞지 않는 카드 {0}장	
+ACCESSIBILITY_REWRITE_COLLECTION_RUNES_ALL_FIT	모든 카드가 룬에 맞습니다	
+ACCESSIBILITY_REWRITE_COLLECTION_RUNE_MISFITS_REMOVED	룬에 맞지 않는 카드 {0}장 제거함	
+ACCESSIBILITY_REWRITE_COLLECTION_UNUSABLE_CARDS	그중 {0}장은 사용할 수 없습니다 (없음, 허용되지 않음 또는 룬에 맞지 않음)	
+ACCESSIBILITY_REWRITE_COLLECTION_DECK_COSMETIC_CHOOSE	고르기	
+ACCESSIBILITY_REWRITE_COLLECTION_DECK_COSMETIC_HELP	이 덱에 사용하려면 {0}키를 누르세요	
+ACCESSIBILITY_REWRITE_CRAFT_OR_UPGRADE	신비한 가루 {0}개로 제작하거나 {1}개로 황금 카드로 강화	
+ACCESSIBILITY_REWRITE_UPGRADE_DONE	황금 카드로 강화함	
+ACCESSIBILITY_REWRITE_EMOTES_DECK_HELP	감정 표현을 살펴보거나 장착하려면 {0}키를, 감정 표현 덱을 관리하려면 {1}키를 누르세요	
+ACCESSIBILITY_REWRITE_COLLECTION_FAVORITE_BOARDS_CHANGED	즐겨 쓰는 게임판이 바뀌었습니다	
+ACCESSIBILITY_REWRITE_COLLECTION_FAVORITE_REMOVED	즐겨찾기에서 제거함	
+ACCESSIBILITY_REWRITE_COLLECTION_REMOVE_RUNE_MISFITS	룬에 맞지 않는 카드 제거 ({0})	
+ACCESSIBILITY_REWRITE_COLLECTION_DECK_TRIAL	체험용 카드 포함	
+ACCESSIBILITY_REWRITE_COLLECTION_DECK_COSMETIC	{0}: {1}	
+ACCESSIBILITY_REWRITE_DECK_CURVE_COST	마나 {0}, 카드 {1}장	
+ACCESSIBILITY_REWRITE_DECK_CURVE_HIGH	마나 {0} 이상, 카드 {1}장	
+ACCESSIBILITY_REWRITE_DECK_DIFFERENT_COSTS	{0}, 서로 다른 비용 {1} / {2}	
+ACCESSIBILITY_REWRITE_DECK_REPLACE_WITH	{0} 교체 카드	
+ACCESSIBILITY_REWRITE_DECK_SUGGESTION_ADDED	{0} 추가함	
+ACCESSIBILITY_REWRITE_DECK_RECIPE_PREVIEW	추천 카드를 읽으려면 {0}키를 누르세요	
+ACCESSIBILITY_REWRITE_EMOTE_EMPTY	비어 있음	
+ACCESSIBILITY_REWRITE_EMOTE_SWAP	{0}, 자리 바꾸기	
+ACCESSIBILITY_REWRITE_EMOTE_MOVE	{0}, 이쪽으로 이동	
+ACCESSIBILITY_REWRITE_EMOTE_PLACES_HELP	감정 표현을 옮기거나 바꾸거나 제거하려면 찬 자리에서 {0}키를 누르세요. 빈자리를 채우려면 {1}키를 누르고 가진 감정 표현을 고르세요.	
+ACCESSIBILITY_REWRITE_FAVORITE_UNOWNED	이 아이템을 보유하고 있지 않습니다	
+ACCESSIBILITY_REWRITE_FAVORITE_LAST	즐겨찾기가 하나 이상 필요합니다	
+ACCESSIBILITY_REWRITE_CRAFT_UPGRADE	일반 카드 {2}장 중 1장을 사용해 신비한 가루 {1}개로 {0} 카드를 황금으로 강화	
+ACCESSIBILITY_REWRITE_COLLECTION_DUST_BY_RARITY	{0}, 카드 {1}장, 가루 {2}개	
+ACCESSIBILITY_REWRITE_PET_LEVEL	레벨 {0} / {1}	
+ACCESSIBILITY_REWRITE_PET_MAX_LEVEL	최대 레벨	
+ACCESSIBILITY_REWRITE_PET_EXPERIENCE	다음 레벨까지 경험치 {0} / {1}	
+ACCESSIBILITY_REWRITE_PET_SKIN	{0}, 레벨 {1}	
+ACCESSIBILITY_REWRITE_PET_LAST_FAVORITE_SKIN	스킨 하나는 즐겨찾기로 남습니다	
+ACCESSIBILITY_REWRITE_DIALOG_CONNECTION_LOST	연결이 끊겼습니다	
+ACCESSIBILITY_REWRITE_ACHIEVEMENTS_CLAIMING	업적 {0}개 받는 중	
+ACCESSIBILITY_REWRITE_JOURNAL_WEB_EVENT	{0}. 모드가 이 게임 내 웹 페이지를 읽을 수 없습니다.	
+ACCESSIBILITY_REWRITE_QUESTS_GO_TO	{0} 쪽으로 이동	
+ACCESSIBILITY_REWRITE_JOURNAL_BOOK_FAILED	일지가 열리지 않았습니다. 주 메뉴로 돌아갑니다. 이전 일지를 보려면 그곳에서 다시 여세요.	
+ACCESSIBILITY_REWRITE_JOURNAL_NEWS	{0}, {1}	
+ACCESSIBILITY_REWRITE_JOURNAL_TO_CLAIM	받을 수 있음 {0}개	
+ACCESSIBILITY_REWRITE_JOURNAL_NEW	신규	
+ACCESSIBILITY_REWRITE_PROFILE_RATING	평점 {0}	
+ACCESSIBILITY_REWRITE_PROFILE_LEVEL	레벨 {0}	
+ACCESSIBILITY_REWRITE_QUESTS_TAB_HELP	{1} 쪽으로 가려면 {0}키를 누르세요	
+ACCESSIBILITY_REWRITE_QUESTS_HELP	가능하면 {0}키로 퀘스트를 다시 뽑거나 포기하세요. 뒤로 가려면 {1}키를 누르세요	
+ACCESSIBILITY_REWRITE_QUESTS_PLACES_HELP	퀘스트를 진행하는 곳으로 가거나, 가능하면 다시 뽑거나 포기하려면 {0}키를 누르세요. 뒤로 가려면 {1}키를 누르세요	
+ACCESSIBILITY_REWRITE_EVENT_LETTER	이벤트 편지 읽기	
+ACCESSIBILITY_REWRITE_REWARDS_TRACK_BROWSE	보상 둘러보기	
+ACCESSIBILITY_REWRITE_REWARDS_CLAIMING	보상 {0}개 받는 중	
+ACCESSIBILITY_REWRITE_REWARDS_TRACK_CLAIM_NO_ANSWER	게임이 그 보상을 지급하지 않았습니다. 다시 받아 보세요.	
+ACCESSIBILITY_REWRITE_JOURNAL_CONFIRM_KEYS	고르려면 {0}키를, 뒤로 가려면 {1}키를 누르세요	
+ACCESSIBILITY_REWRITE_JOURNAL_QUEST_DONE	퀘스트 완료	
+ACCESSIBILITY_REWRITE_JOURNAL_NEXT_QUEST	새 퀘스트	
+ACCESSIBILITY_REWRITE_STORY_SO_FAR	지금까지의 이야기	
+ACCESSIBILITY_REWRITE_STORY_NEXT	다음, {0}	
+ACCESSIBILITY_REWRITE_STORY_NO_ANSWER	게임이 응답하지 않았습니다. 다시 시도하세요.	
+ACCESSIBILITY_REWRITE_ACHIEVEMENTS_CLAIM_ALL	업적 {0}개 받기	
+ACCESSIBILITY_REWRITE_REWARDS_CLAIMING_HELP	보상을 받는 중입니다. 중지하려면 {0}키를 누르세요	
+ACCESSIBILITY_REWRITE_PROFILE_ARENA	최고 기록 {0}, 총 {1}	
+ACCESSIBILITY_REWRITE_REWARDS_TRACK_BROWSE_HELP	좌우 방향키로 보상을 이동하세요. 더 빨리 이동하려면 {0}키나 {1}키를 누르세요. 위아래 방향키로 보상을 읽으세요. {2}키는 보상 받기, {3}키는 뒤로 가기입니다	
+ACCESSIBILITY_REWRITE_STORY_SO_FAR_HELP	좌우 방향키로 이야기의 각 부분을 이동하고 위아래 방향키로 읽으세요. 장면을 재생하려면 {0}키를, 뒤로 가려면 {1}키를 누르세요	
+ACCESSIBILITY_REWRITE_JOURNAL_PATH_HELP	좌우 방향키로 경로 사이도 이동합니다	
+ACCESSIBILITY_REWRITE_STORY_PATH_CHOICE	{0} 항목을 고를까요? 이 선택은 되돌릴 수 없습니다. 확정하려면 {1}키를, 뒤로 가려면 {2}키를 누르세요	
+ACCESSIBILITY_REWRITE_REWARDS_CLAIMED_SO_FAR	{0} / {1}	
+ACCESSIBILITY_REWRITE_QUESTS_NO_REROLLS	이 퀘스트는 더 이상 다시 뽑을 수 없습니다	
+ACCESSIBILITY_REWRITE_NEWS_PAGE	메시지 {0} / {1}	
+ACCESSIBILITY_REWRITE_NEWS_NEXT	다음 메시지	
+ACCESSIBILITY_REWRITE_NEWS_VISIT	하스스톤에서 열기	
+ACCESSIBILITY_REWRITE_NEWS_BROWSER	브라우저에서 {0} 열기	
+ACCESSIBILITY_REWRITE_NEWS_PREVIOUS	이전 메시지	
+ACCESSIBILITY_REWRITE_REWARD_MERCENARY_NEW_ABILITY_NAMED	{0}: 새 능력, {1}	
+ACCESSIBILITY_REWRITE_REWARD_MERCENARY_NEW_ABILITY	{0}: 새 능력	
+ACCESSIBILITY_REWRITE_REWARD_MERCENARY_EQUIPMENT_NAMED	{0}: 장비, {1}	
+ACCESSIBILITY_REWRITE_REWARD_MERCENARY_EQUIPMENT	{0}: 장비	
+ACCESSIBILITY_REWRITE_REWARD_RENOWN	명성 {0}	
+ACCESSIBILITY_REWRITE_REWARD_RANDOM_MERCENARY	무작위 용병	
+ACCESSIBILITY_REWRITE_REWARD_A_MERCENARY	용병 1명	
+ACCESSIBILITY_REWRITE_REWARD_MERCENARY	용병: {0}	
+ACCESSIBILITY_REWRITE_REWARD_A_RANDOM_MERCENARY	무작위 용병 1명	
+ACCESSIBILITY_REWRITE_REWARD_RANDOM_MERCENARIES	무작위 용병 {0}명	
+ACCESSIBILITY_REWRITE_REWARD_MERCENARY_EXPERIENCE	경험치 {0}	
+ACCESSIBILITY_REWRITE_REWARD_EQUIPMENT	장비	
+ACCESSIBILITY_REWRITE_REWARD_MERCENARIES_PACKS	용병단 팩 {0}개	
+ACCESSIBILITY_REWRITE_REWARD_A_BOARD_SKIN	전장 게임판 스킨 1개	
+ACCESSIBILITY_REWRITE_REWARD_BOARD_SKINS	전장 게임판 스킨 {0}개	
+ACCESSIBILITY_REWRITE_REWARD_TRACK_EXPERIENCE	보상의 길 경험치 {0}	
+ACCESSIBILITY_REWRITE_REWARD_A_PET_SKIN	애완동물 스킨 1개	
+ACCESSIBILITY_REWRITE_REWARD_PET_SKIN	{0}, {1} 스킨	
+ACCESSIBILITY_REWRITE_REWARD_RANDOM_RARITY_CARDS	무작위 {1} 카드 {0}장	
+ACCESSIBILITY_REWRITE_REWARD_RANDOM_CARDS	무작위 카드 {0}장	
+ACCESSIBILITY_REWRITE_STORY_AUTOPLAY_OFF	자동 재생 꺼짐	
+ACCESSIBILITY_REWRITE_STORY_AUTOPLAY_ON	자동 재생 켜짐	
+ACCESSIBILITY_REWRITE_STORY_SCENE_KEYS	{0}키는 다음 대사, {1}키는 자동 재생, {2}키나 {3}키는 장면 건너뛰기입니다. {4}키는 대사를 반복합니다. 위아래 방향키는 말하는 이와 대화를 읽습니다.	
+ACCESSIBILITY_REWRITE_REWARDS_TRACK_BONUS_CLAIMED	레벨 {0}까지 받음	
+ACCESSIBILITY_REWRITE_REWARDS_TRACK_REQUIRES_PASS	{0} 필요	
+ACCESSIBILITY_REWRITE_REWARDS_TRACK_PART_REWARD	레벨 {0}, {1}: {2}	
+ACCESSIBILITY_REWRITE_REWARDS_TRACK_REWARD	레벨 {0}: {1}	
+ACCESSIBILITY_REWRITE_PLAY_STILL_CANCELLING	게임 찾기를 아직 취소하는 중입니다. 잠시 후 다시 시도하세요.	
+ACCESSIBILITY_REWRITE_RANK_CURRENT_CHEST	{0}, 내 상자	
+ACCESSIBILITY_REWRITE_MERCENARIES_MODE_NAME	용병	
+ACCESSIBILITY_REWRITE_MERCENARIES_DOWNLOAD_NEEDED	용병단을 하려면 추가 게임 데이터를 먼저 다운로드해야 합니다. 다운로드를 시작하려면 Enter를 다시 누르세요.	
+ACCESSIBILITY_REWRITE_MERCENARIES_DOWNLOAD_STARTED	다운로드를 시작했습니다. 몇 분 후 이 메뉴로 돌아와 용병단을 다시 선택하세요.	
+ACCESSIBILITY_REWRITE_MERCENARIES_STILL_DOWNLOADING	용병단을 아직 다운로드하는 중입니다. 몇 분 후 다시 시도하세요.	
+ACCESSIBILITY_REWRITE_MENU_BADGE	{0}, 신규	
+ACCESSIBILITY_REWRITE_TREASURES_FINISHED	{0}, 완료됨	
+ACCESSIBILITY_REWRITE_TREASURES_ENDING	{0}, 곧 종료	
+ACCESSIBILITY_REWRITE_FRIENDS_SOLOS_RATING	{0} 솔로 평점 {1}	
+ACCESSIBILITY_REWRITE_FRIENDS_DUOS_RATING	{0} 태그 평점 {1}	
+ACCESSIBILITY_REWRITE_OPTIONS_MOD_OPTIONS	모드 설정	
+ACCESSIBILITY_REWRITE_OPTIONS_BG_NEWS_OFF	전장 순위표 알림 꺼짐	
+ACCESSIBILITY_REWRITE_OPTIONS_BG_NEWS_ON	전장 순위표 알림 켜짐	
+ACCESSIBILITY_REWRITE_BACKGROUND_HEAR_LIVE	배경 음성, 계속 말하기	
+ACCESSIBILITY_REWRITE_BACKGROUND_REPLAY	배경 음성, 돌아올 때 놓친 내용 읽기	
+ACCESSIBILITY_REWRITE_BACKGROUND_QUIET	배경 음성, 놓친 내용 건너뛰기	
+ACCESSIBILITY_MAC_KEYS	키보드 배열:	
+ACCESSIBILITY_REWRITE_OPTIONS_CHANGE_MESSAGES	모드가 말하는 내용 바꾸기	
+ACCESSIBILITY_REWRITE_OPTIONS_CHECK_FOR_UPDATE	Hearthstone Maccess 새 버전 확인	
+ACCESSIBILITY_REWRITE_OPTIONS_REPAIR	Hearthstone Maccess 복구	
+ACCESSIBILITY_REWRITE_OPTIONS_KEYS_NOW_WINDOWS	Windows 키보드 배열. Control+F는 검색, Control+C는 복사입니다. Option과 Alt는 시스템용입니다.	
+ACCESSIBILITY_REWRITE_OPTIONS_KEYS_NOW_MAC	Mac 키보드 배열. Option+F는 검색입니다. Option과 방향키는 Home, End, Page Up, Page Down입니다. Command+C는 복사입니다. Control만 누르면 음성이 멈춥니다.	
+ACCESSIBILITY_REWRITE_OPTIONS_ANNOUNCEMENTS	알림	
+ACCESSIBILITY_REWRITE_OPTIONS_LOGS	로그	
+ACCESSIBILITY_REWRITE_OPTIONS_SEND_LOG	로그와 함께 오류 신고 보내기	
+ACCESSIBILITY_REWRITE_OPTIONS_EDITOR_IN_MATCH	대전 중입니다. 편집기가 열려 있는 동안에도 턴 시간이 흐릅니다	
+ACCESSIBILITY_REWRITE_OPTIONS_OPEN_EDITOR_ANYWAY	그래도 편집기 열기	
+ACCESSIBILITY_REWRITE_OPTIONS_UPDATE_IN_MATCH	대전 중입니다. 새 버전이 있어 업데이트하면 하스스톤이 다시 시작되어 대전에서 질 수 있습니다	
+ACCESSIBILITY_REWRITE_OPTIONS_CHECK_ANYWAY	그래도 확인	
+ACCESSIBILITY_REWRITE_OPTIONS_REPAIR_IN_MATCH	대전을 나가거나 게임 찾기를 취소한 후 Hearthstone Maccess를 복구할 수 있습니다.	
+ACCESSIBILITY_REWRITE_OPTIONS_OPEN_REPAIR_GLACIER	Glacier에서 복구 창을 여는 중입니다.	
+ACCESSIBILITY_REWRITE_OPTIONS_OPEN_REPAIR	복구 창을 여는 중입니다.	
+ACCESSIBILITY_REWRITE_OPTIONS_OPEN_REPAIR_WINDOWS	복구 창을 여는 중입니다. 먼저 Windows가 관리자 권한을 요청합니다.	
+ACCESSIBILITY_REWRITE_OPTIONS_APP_MISSING_REPAIR	Hearthstone Maccess 앱이 없습니다. 하스스톤을 종료하고 다운로드한 설치 프로그램을 다시 열어 Repair Hearthstone Maccess를 선택하세요.	
+ACCESSIBILITY_REWRITE_OPTIONS_GLACIER_DIDNT_OPEN	Glacier가 열리지 않았습니다. 응용 프로그램 폴더에서 Glacier를 여세요. Hearthstone Maccess는 라이브러리에 있습니다.	
+ACCESSIBILITY_REWRITE_OPTIONS_GLACIER_DIDNT_OPEN_WINDOWS	Glacier가 열리지 않았습니다. 시작 메뉴에서 Glacier를 여세요. Hearthstone Maccess는 라이브러리에 있습니다.	
+ACCESSIBILITY_REWRITE_OPTIONS_APP_WINDOWS_ERROR	Hearthstone Maccess 앱을 열 수 없습니다 (Windows 오류 {0})	
+ACCESSIBILITY_REWRITE_OPTIONS_APP_NO_ADMIN	Hearthstone Maccess 앱이 열리지 않았습니다. Windows가 관리자 권한을 주지 않았습니다	
+ACCESSIBILITY_REWRITE_OPTIONS_APP_DIDNT_OPEN	Hearthstone Maccess 앱을 열 수 없습니다	
+ACCESSIBILITY_REWRITE_OPTIONS_CHECKING_GLACIER	Glacier에서 Hearthstone Maccess 새 버전을 확인하는 중입니다.	
+ACCESSIBILITY_REWRITE_OPTIONS_CHECKING_WINDOWS	Hearthstone Maccess 새 버전을 확인하는 중입니다. 먼저 Windows가 관리자 권한을 요청합니다.	
+ACCESSIBILITY_REWRITE_OPTIONS_APP_MISSING_CHECK_WINDOWS	Hearthstone Maccess 앱이 Hearthstone 폴더 안의 Accessibility 폴더에 없습니다. 압축을 푼 폴더에서 Hearthstone Maccess.exe를 열고 Check for updates를 선택하세요.	
+ACCESSIBILITY_REWRITE_OPTIONS_CHECKING	Hearthstone Maccess 새 버전을 확인하는 중입니다.	
+ACCESSIBILITY_REWRITE_OPTIONS_APP_MISSING_CHECK	Hearthstone Maccess 앱이 Hearthstone 폴더 안의 Accessibility 폴더에 없습니다. 새 버전을 확인하려면 앱을 보관한 곳에서 여세요.	
+ACCESSIBILITY_REWRITE_OPTIONS_SEND_LOG_ABOUT	다른 사람의 이름, 채팅, 입력한 내용을 뺀 로그가 저장되었고, 브라우저에서 Arctic Labs 오류 신고 페이지가 열립니다. Arctic Labs 계정이 필요합니다. 무슨 일이 있었는지 쓴 다음 Log files 버튼을 누르세요. 로그 위치가 복사되었습니다. 열리는 창에서 Command+Shift+G를 누르고 Command+V로 붙여 넣은 다음 Return을 누르고 열기를 선택하세요. 신고를 보내기 전에는 아무것도 전송되지 않습니다.	
+ACCESSIBILITY_REWRITE_OPTIONS_SEND_LOG_ABOUT_WINDOWS	다른 사람의 이름, 채팅, 입력한 내용을 뺀 로그가 저장되었고, 브라우저에서 Arctic Labs 오류 신고 페이지가 열립니다. Arctic Labs 계정이 필요합니다. 무슨 일이 있었는지 쓴 다음 Log files 버튼을 누르세요. 로그 위치가 복사되었습니다. 열리는 창에 Control+V로 붙여 넣고 Enter를 누르세요. 신고를 보내기 전에는 아무것도 전송되지 않습니다.	
+ACCESSIBILITY_REWRITE_OPTIONS_SEND_LOG_ABOUT_GLACIER	로그가 첨부된 Hearthstone Maccess 오류 신고가 브라우저에서 열립니다. 다른 사람의 이름, 채팅, 입력한 내용은 들어 있지 않습니다. 무슨 일이 있었는지 쓰고 보내세요. 그 전에는 아무것도 전송되지 않습니다.	
+ACCESSIBILITY_REWRITE_OPTIONS_SEND_LOG_IN_MATCH	대전 중입니다. 브라우저를 쓰는 동안에도 턴 시간이 흐릅니다	
+ACCESSIBILITY_REWRITE_OPTIONS_SEND_LOG_GO_GLACIER	오류 신고 열기	
+ACCESSIBILITY_REWRITE_OPTIONS_SEND_LOG_GO	로그를 저장하고 오류 신고 열기	
+ACCESSIBILITY_REWRITE_OPTIONS_SEND_LOG_OPENING_GLACIER	오류 신고를 여는 중입니다.	
+ACCESSIBILITY_REWRITE_OPTIONS_SEND_LOG_FAILED	로그를 저장할 수 없습니다	
+ACCESSIBILITY_REWRITE_OPTIONS_SEND_LOG_OPENING	로그를 저장했습니다. 오류 신고를 여는 중입니다.	
+ACCESSIBILITY_REWRITE_OPTIONS_SEND_LOG_NO_BROWSER	브라우저가 열리지 않았습니다. 오류 신고 페이지 주소가 복사되었으니 브라우저에 붙여 넣으세요. 로그 저장 위치: {0}.	
+ACCESSIBILITY_REWRITE_OPTIONS_OPENING_EDITOR_GLACIER	Glacier에서 메시지 편집기를 여는 중입니다. 변경 내용은 저장하는 즉시 게임에 적용됩니다.	
+ACCESSIBILITY_REWRITE_OPTIONS_OPENING_EDITOR_WINDOWS	메시지 편집기를 여는 중입니다. 먼저 Windows가 관리자 권한을 요청합니다. 변경 내용은 저장하는 즉시 게임에 적용됩니다.	
+ACCESSIBILITY_REWRITE_OPTIONS_APP_MISSING_EDITOR_WINDOWS	Hearthstone Maccess 앱이 Hearthstone 폴더 안의 Accessibility 폴더에 없습니다. 압축을 푼 폴더에서 Hearthstone Maccess.exe를 열고 Change what the mod says를 선택하세요.	
+ACCESSIBILITY_REWRITE_OPTIONS_OPENING_EDITOR	메시지 편집기를 여는 중입니다. 변경 내용은 저장하는 즉시 게임에 적용됩니다.	
+ACCESSIBILITY_REWRITE_OPTIONS_APP_MISSING_EDITOR	Hearthstone Maccess 앱이 Hearthstone 폴더 안의 Accessibility 폴더에 없습니다. 앱을 보관한 곳에서 열고 Change what the mod says를 선택하세요.	
+ACCESSIBILITY_REWRITE_OPTIONS_ZONE_NAMES_NOW_SAID	구역 이름을 말하고, 태그에서 전장을 전환할 때 전장도 말합니다	
+ACCESSIBILITY_REWRITE_OPTIONS_ZONE_NAMES_NOW_NOT_BOARDS	구역 이름은 말하지만, 태그에서 전장을 전환할 때 누구의 전장인지는 말하지 않습니다	
+ACCESSIBILITY_REWRITE_OPTIONS_ZONE_NAMES_NOW_SKIPPED	키로 구역에 바로 가거나 태그에서 전장을 전환할 때 구역 이름을 건너뜁니다. 방향키로 구역에 들어가면 말합니다.	
+ACCESSIBILITY_REWRITE_OPTIONS_TIPS_NOW_SAID	도움말과 힌트를 말합니다	
+ACCESSIBILITY_REWRITE_OPTIONS_TIPS_NOW_SKIPPED	도움말과 힌트를 건너뜁니다. 게임의 도움말 풍선과 여관주인의 힌트를 읽지 않습니다.	
+ACCESSIBILITY_REWRITE_OPTIONS_TEAMMATE_NOW_SAID	파트너의 전장에 있는 동안 파트너가 사고, 내고, 팔고, 고르는 것을 말합니다	
+ACCESSIBILITY_REWRITE_OPTIONS_TEAMMATE_NOW_SKIPPED	파트너의 전장에 있는 동안 파트너가 사고, 내고, 팔고, 고르는 것을 말하지 않습니다	
+ACCESSIBILITY_REWRITE_OPTIONS_DEBUG_LOGGING_NOW_OFF	이번 세션의 디버그 로그 꺼짐	
+ACCESSIBILITY_REWRITE_OPTIONS_DEBUG_LOGGING_NOW_ON	이번 세션의 디버그 로그 켜짐	
+ACCESSIBILITY_REWRITE_OPTIONS_KEYS_WINDOWS	키보드 배열: Windows	
+ACCESSIBILITY_REWRITE_OPTIONS_KEYS_MAC	키보드 배열: Mac	
+ACCESSIBILITY_REWRITE_OPTIONS_ZONE_NAMES_SAID	구역으로 바로 갈 때 구역 이름: 말함	
+ACCESSIBILITY_REWRITE_OPTIONS_ZONE_NAMES_NOT_BOARDS	구역으로 바로 갈 때 구역 이름: 말함, 누구의 전장인지는 제외	
+ACCESSIBILITY_REWRITE_OPTIONS_ZONE_NAMES_SKIPPED	구역으로 바로 갈 때 구역 이름: 건너뜀	
+ACCESSIBILITY_REWRITE_OPTIONS_TIPS_SAID	도움말과 힌트: 말함	
+ACCESSIBILITY_REWRITE_OPTIONS_TIPS_SKIPPED	도움말과 힌트: 건너뜀	
+ACCESSIBILITY_REWRITE_OPTIONS_TEAMMATE_SAID	태그 파트너의 행동: 말함	
+ACCESSIBILITY_REWRITE_OPTIONS_TEAMMATE_SKIPPED	태그 파트너의 행동: 건너뜀	
+ACCESSIBILITY_REWRITE_OPTIONS_DEBUG_LOGGING_OFF	디버그 로그: 꺼짐	
+ACCESSIBILITY_REWRITE_OPTIONS_DEBUG_LOGGING_ON	디버그 로그: 켜짐	
+ACCESSIBILITY_REWRITE_OPTIONS_SPEECH	음성	
+ACCESSIBILITY_REWRITE_OPTIONS_ADJUST_SPEED	좌우 방향키로 속도를 조절하세요	
+ACCESSIBILITY_REWRITE_OPTIONS_ADJUST_PITCH	좌우 방향키로 음높이를 조절하세요	
+ACCESSIBILITY_REWRITE_OPTIONS_RESET_VOICE	속도, 음량, 음높이 초기화	
+ACCESSIBILITY_REWRITE_OPTIONS_ADJUST_WAIT	왼쪽 방향키는 쉬는 시간을 줄이고, 오른쪽 방향키는 끊김을 줄입니다	
+ACCESSIBILITY_REWRITE_OPTIONS_VOICE	목소리: {0}	
+ACCESSIBILITY_REWRITE_OPTIONS_VOICES	목소리 목록	
+ACCESSIBILITY_REWRITE_OPTIONS_OTHER_LANGUAGES	다른 언어	
+ACCESSIBILITY_REWRITE_PACK_RARITY_GLOW	{0}, {1} 빛	
+ACCESSIBILITY_REWRITE_PACKS_OPEN_FAILED	팩이 열리지 않았습니다. 다시 시도하려면 Enter를 누르세요	
+ACCESSIBILITY_REWRITE_PACKS_ONE_AT_A_TIME	이 팩은 하나씩 개봉합니다. 하나를 개봉하려면 Enter를 누르세요	
+ACCESSIBILITY_REWRITE_POPUP_UNREADABLE	Hearthstone Maccess가 읽을 수 없는 팝업이 하스스톤에 표시되고 있습니다	
+ACCESSIBILITY_REWRITE_POPUP_UNREADABLE_NAMED	Hearthstone Maccess가 읽을 수 없는 팝업이 하스스톤에 표시되고 있습니다: {0}	
+ACCESSIBILITY_REWRITE_POPUP_PRESS_ENTER_TO_CLICK_AWAY	{0}. 닫으려면 Enter를 누르세요	
+ACCESSIBILITY_REWRITE_POPUP_A_REWARD	보상	
+ACCESSIBILITY_REWRITE_TERMINAL_ERROR_CODE	오류 코드 {0}	
+ACCESSIBILITY_REWRITE_BLACKMARKET_CLOSED	시장이 닫혀 있습니다	
+ACCESSIBILITY_REWRITE_BLACKMARKET_BALANCE	쓸 수 있는 금액 {0}	
+ACCESSIBILITY_REWRITE_BLACKMARKET_ITEM	아이템	
+ACCESSIBILITY_REWRITE_BLACKMARKET_COSTS	비용 {0}	
+ACCESSIBILITY_REWRITE_BLACKMARKET_LOCKED	잠김	
+ACCESSIBILITY_REWRITE_MARKET_CAN_OFFER	가격을 제안할 수 있습니다	
+ACCESSIBILITY_REWRITE_BLACKMARKET_CONTAINS	{0} 포함	
+ACCESSIBILITY_REWRITE_BLACKMARKET_SOLD_OUT	품절	
+ACCESSIBILITY_REWRITE_BLACKMARKET_CANT_BUY	지금은 구매할 수 없습니다	
+ACCESSIBILITY_REWRITE_BLACKMARKET_NEEDS	{0} 필요, {1} 보유	
+ACCESSIBILITY_REWRITE_MARKET_TOTAL	{1}개 중 {0}개를 {2}에 구매할까요?	
+ACCESSIBILITY_REWRITE_MARKET_OFFER	잔액 전부인 {0}로 {2}개 중 {1}개를 제안할까요? 원래 가격은 {3}입니다	
+ACCESSIBILITY_REWRITE_BLACKMARKET_BOUGHT	{0} 구매함	
+ACCESSIBILITY_REWRITE_MARKET_CONFIRM_HELP	확정하려면 {0}키를, 취소하려면 {1}키를 누르세요	
+ACCESSIBILITY_REWRITE_MARKET_QUANTITY_HELP	{0}키와 {1}키로 수량을 바꾸고, 확정하려면 {2}키를, 취소하려면 {3}키를 누르세요	
+ACCESSIBILITY_REWRITE_SHOP_BOUGHT	구매함	
+ACCESSIBILITY_REWRITE_SHOP_CHAIN_STEP	{0}, {2}단계 중 {1}단계	
+ACCESSIBILITY_REWRITE_SHOP_CHAIN_TITLE	연속 상품	
+ACCESSIBILITY_REWRITE_SHOP_UNAVAILABLE	이용할 수 없음	
+ACCESSIBILITY_REWRITE_DARKMOON_NONE	지금은 다크문 축제 보물이 없습니다	
+ACCESSIBILITY_REWRITE_DARKMOON_OFFLINE	다크문 축제 보물을 이용하려면 온라인 상태여야 합니다	
+ACCESSIBILITY_REWRITE_DARKMOON_NO_ROLL	뽑기 없음	
+ACCESSIBILITY_REWRITE_DARKMOON_ROLL_FAILED	뽑기에 실패했습니다	
+ACCESSIBILITY_REWRITE_DARKMOON_OTHER_TREASURES	다른 보물	
+ACCESSIBILITY_REWRITE_DARKMOON_TOP_PRIZE	최고 경품	
+ACCESSIBILITY_REWRITE_DARKMOON_RARE_PRIZE	희귀 경품	
+ACCESSIBILITY_REWRITE_DARKMOON_OWNED	보유함	
+ACCESSIBILITY_REWRITE_DARKMOON_CHANCE	확률 {0}	
+ACCESSIBILITY_REWRITE_DARKMOON_PRIZES_OWNED	경품 {1}개 중 {0}개 보유	
+ACCESSIBILITY_REWRITE_DARKMOON_ENDED	{0}, 종료됨: 이 화면을 나가기 전이 마지막 뽑기 기회입니다	
+ACCESSIBILITY_REWRITE_DARKMOON_ENDS_IN_DAYS	{0}일 후 종료	
+ACCESSIBILITY_REWRITE_DARKMOON_ENDS_IN_HOURS	{0}시간 후 종료	
+ACCESSIBILITY_REWRITE_DARKMOON_ENDS_IN_MINUTES	{0}분 후 종료	
+ACCESSIBILITY_REWRITE_DARKMOON_ROLL	뽑기	
+ACCESSIBILITY_REWRITE_DARKMOON_ROLL_EVERY_PRIZE	뽑기: 모든 경품을 보유함	
+ACCESSIBILITY_REWRITE_DARKMOON_ROLL_ROLLING	뽑기: 뽑는 중	
+ACCESSIBILITY_REWRITE_DARKMOON_ROLL_NOT_AVAILABLE	뽑기: 지금은 이용할 수 없음	
+ACCESSIBILITY_REWRITE_DARKMOON_ROLL_FREE	무료로 뽑기	
+ACCESSIBILITY_REWRITE_DARKMOON_ROLL_PAID_IN_SHOP	뽑기: 여기가 아니라 상점에서 결제	
+ACCESSIBILITY_REWRITE_DARKMOON_ROLL_COST	룬스톤 {0}개로 뽑기 ({1}개 보유)	
+ACCESSIBILITY_REWRITE_DARKMOON_ROLL_COST_NOT_ENOUGH	룬스톤 {0}개로 뽑기: {1}개 보유, 부족함	
+ACCESSIBILITY_REWRITE_DARKMOON_ALREADY_ROLLING	이미 뽑는 중입니다	
+ACCESSIBILITY_REWRITE_DARKMOON_EVERY_PRIZE	이 보물의 모든 경품을 보유하고 있습니다	
+ACCESSIBILITY_REWRITE_DARKMOON_CANT_ROLL	지금은 뽑을 수 없습니다	
+ACCESSIBILITY_REWRITE_DARKMOON_NOT_RUNESTONES	이 뽑기는 룬스톤으로 결제하지 않으므로 여기서 할 수 없습니다	
+ACCESSIBILITY_REWRITE_DARKMOON_NEED_RUNESTONES	뽑으려면 룬스톤 {0}개가 필요하며 {1}개 보유 중입니다	
+ACCESSIBILITY_REWRITE_DARKMOON_STILL_LOADING	아직 불러오는 중입니다. 잠시 후 다시 시도하세요	
+ACCESSIBILITY_REWRITE_DARKMOON_ROLLING	뽑는 중	
+ACCESSIBILITY_REWRITE_DARKMOON_TREASURES	다크문 축제 보물	
+ACCESSIBILITY_REWRITE_DARKMOON_TREASURE_OWNED	{0}, {2}개 중 {1}개 보유	
+ACCESSIBILITY_REWRITE_DARKMOON_TREASURE_SHOWING	{0}, 표시 중	
+ACCESSIBILITY_REWRITE_DARKMOON_WAIT_FOR_ROLL	뽑기가 끝날 때까지 기다리세요	
+ACCESSIBILITY_REWRITE_DARKMOON_LOADING_TREASURE	{0} 불러오는 중	
+ACCESSIBILITY_REWRITE_SHOP_FREE	무료	
+ACCESSIBILITY_REWRITE_SHOP_MARKDOWN	{0}, 이전 가격 {1}	
+ACCESSIBILITY_REWRITE_SHOP_END_SOON	1시간 미만 남음	
+ACCESSIBILITY_REWRITE_SHOP_END_HOURS	{0}시간 남음	
+ACCESSIBILITY_REWRITE_SHOP_END_DAYS	{0}일 남음	
+ACCESSIBILITY_REWRITE_SHOP_TOKENS	전장 토큰 읽기	
+ACCESSIBILITY_REWRITE_SHOP_TICKETS	선술집 입장권 읽기	
+ACCESSIBILITY_REWRITE_SHOP_REWARD_CHOICE	보상을 고르세요	
+ACCESSIBILITY_REWRITE_SHOP_PRICE_UNSURE	구매하지 않음: 가격이 골드, 룬스톤 또는 아케인 오브인지 Hearthstone Maccess가 확인할 수 없습니다	
+ACCESSIBILITY_REWRITE_SHOP_CONFIRM_PURCHASE	{0}?	
+ACCESSIBILITY_REWRITE_CHAT_HISTORY_EMPTY	하스스톤을 시작한 후 메시지가 없습니다	
+ACCESSIBILITY_REWRITE_CHAT_HISTORY_NAME	채팅 기록	
+ACCESSIBILITY_REWRITE_CHAT_HISTORY_COPIED	복사함	
+ACCESSIBILITY_REWRITE_CHAT_HISTORY_HELP	위쪽 방향키나 {4}키는 이전 메시지, 아래쪽 방향키나 {5}키는 다음 메시지입니다. {3}키는 선택을 옮기지 않고 끝까지 읽습니다. {0}키는 답장, {1}키는 메시지 복사, {2}키는 채팅 기록 닫기입니다	
+ACCESSIBILITY_REWRITE_FRIENDS_STOP_SPECTATING	관전 그만하기	
+ACCESSIBILITY_REWRITE_FRIENDS_CHALLENGE_MERCENARIES	용병단 대전 신청	
+ACCESSIBILITY_REWRITE_FRIENDS_NOT_WATCHING	{0} 플레이어가 더 이상 관전하지 않습니다	
+ACCESSIBILITY_REWRITE_FRIENDS_INVITED_TO_WATCH	{0} 플레이어를 내 게임 관전에 초대함	
+ACCESSIBILITY_REWRITE_FRIENDS_CANCEL_INVITE	파티 초대 취소	
+ACCESSIBILITY_REWRITE_FRIENDS_SIGN_IN	친구 알림, 접속만	
+ACCESSIBILITY_REWRITE_FRIENDS_PRESENCE_OFF	친구 알림, 꺼짐	
+ACCESSIBILITY_REWRITE_FRIENDS_SIGN_IN_OUT	친구 알림, 접속과 접속 종료	
+ACCESSIBILITY_REWRITE_FRIENDS_NEW_CHATS	{0}, 읽지 않은 대화 {1}개	
+ACCESSIBILITY_REWRITE_OPTIONS_FRIENDS_BY_NAME	친구 목록 순서: 이름순	
+ACCESSIBILITY_REWRITE_OPTIONS_FRIENDS_BY_RECENT	친구 목록 순서: 최근 플레이하거나 대화한 순	
+ACCESSIBILITY_REWRITE_OPTIONS_FRIENDS_BY_GAME	친구 목록 순서: 하스스톤 접속자 먼저	
+ACCESSIBILITY_REWRITE_FRIENDS_CANT_INVITE_BATTLEGROUNDS	지금은 {0} 플레이어를 전장에 초대할 수 없습니다	
+ACCESSIBILITY_REWRITE_RAF_RECRUIT	{0}, 레벨 {1}	
+ACCESSIBILITY_REWRITE_RAF_PACKS_EARNED	팩 {1}개 중 {0}개 획득	
+ACCESSIBILITY_REWRITE_UNREAD_FRIEND	{0}, 읽지 않은 메시지	
+ACCESSIBILITY_REWRITE_BATTLEGROUNDS_PARTY_SWAP_TIP	파티를 다른 팀으로 나누려면 {0} 항목을 고른 다음 플레이어에서 {1}키를 누르세요	
+ACCESSIBILITY_REWRITE_SILENT_SCREEN	Hearthstone Maccess가 이 화면을 읽지 않습니다.	
+ACCESSIBILITY_REWRITE_GAME_SPEED_SLOWEST	게임 속도 {0}, 가장 느림	
+ACCESSIBILITY_REWRITE_GAME_SPEED_FASTEST	게임 속도 {0}, 가장 빠름	
+ACCESSIBILITY_REWRITE_TEXT_BOX_DELETED	{0} 삭제됨	
+ACCESSIBILITY_REWRITE_TEXT_BOX_UNSELECTED	{0} 선택 해제됨	
+ACCESSIBILITY_REWRITE_TEXT_BOX_START	텍스트 시작	
+ACCESSIBILITY_REWRITE_TEXT_BOX_END	텍스트 끝	
+ACCESSIBILITY_REWRITE_TEXT_BOX_COPIED	복사됨	
+ACCESSIBILITY_REWRITE_TEXT_BOX_CUT	잘라냄	
+ACCESSIBILITY_REWRITE_TEXT_BOX_BLANK	비어 있음	
+ACCESSIBILITY_REWRITE_TEXT_BOX_PASSWORD_STARS	별표 {0}개	
+ACCESSIBILITY_REWRITE_TEXT_BOX_PASSWORD_STAR	별표	
+ACCESSIBILITY_REWRITE_TEXT_BOX_SELECTED	{0} 선택됨	
+ACCESSIBILITY_REWRITE_TEXT_BOX_CHARACTERS	{0}자	
+ACCESSIBILITY_REWRITE_TEXT_BOX_CAPITAL	대문자 {0}	
+ACCESSIBILITY_REWRITE_TEXT_BOX_SPACE	스페이스	
+ACCESSIBILITY_REWRITE_TEXT_BOX_PERIOD	마침표	
+ACCESSIBILITY_REWRITE_TEXT_BOX_COMMA	쉼표	
+ACCESSIBILITY_REWRITE_TEXT_BOX_EXCLAMATION_MARK	느낌표	
+ACCESSIBILITY_REWRITE_TEXT_BOX_QUESTION_MARK	물음표	
+ACCESSIBILITY_REWRITE_TEXT_BOX_COLON	콜론	
+ACCESSIBILITY_REWRITE_TEXT_BOX_SEMICOLON	세미콜론	
+ACCESSIBILITY_REWRITE_TEXT_BOX_APOSTROPHE	아포스트로피	
+ACCESSIBILITY_REWRITE_TEXT_BOX_QUOTE	따옴표	
+ACCESSIBILITY_REWRITE_TEXT_BOX_DASH	붙임표	
+ACCESSIBILITY_REWRITE_TEXT_BOX_UNDERSCORE	밑줄	
+ACCESSIBILITY_REWRITE_TEXT_BOX_NUMBER_SIGN	우물 정	
+ACCESSIBILITY_REWRITE_TEXT_BOX_AT	골뱅이	
+ACCESSIBILITY_REWRITE_TEXT_BOX_SLASH	슬래시	
+ACCESSIBILITY_REWRITE_TEXT_BOX_BACKSLASH	백슬래시	
+ACCESSIBILITY_REWRITE_TEXT_BOX_LEFT_PAREN	왼쪽 괄호	
+ACCESSIBILITY_REWRITE_TEXT_BOX_RIGHT_PAREN	오른쪽 괄호	
+ACCESSIBILITY_REWRITE_TEXT_BOX_AND	그리고	
+ACCESSIBILITY_REWRITE_TEXT_BOX_PLUS	더하기	
+ACCESSIBILITY_REWRITE_TEXT_BOX_EQUALS	등호	
+ACCESSIBILITY_REWRITE_TEXT_BOX_STAR	별표	
+ACCESSIBILITY_REWRITE_TEXT_BOX_PERCENT	퍼센트	
+ACCESSIBILITY_REWRITE_TEXT_BOX_DOLLAR	달러	
+ACCESSIBILITY_REWRITE_TEXT_BOX_NEW_LINE	새 줄	
+ACCESSIBILITY_REWRITE_TEXT_BOX_TAB	탭	
+ACCESSIBILITY_REWRITE_TEXT_BOX_NOTHING_SELECTED	선택한 내용 없음	
+ACCESSIBILITY_REWRITE_TEXT_BOX_NOTHING_TO_UNDO	실행 취소할 내용 없음	
+ACCESSIBILITY_REWRITE_TEXT_BOX_NOTHING_TO_REDO	다시 실행할 내용 없음	
+ACCESSIBILITY_REWRITE_TEXT_BOX_HELP_MAC_WINDOWS	좌우 방향키로 글자 단위로, Control을 누른 채로 단어 단위로 이동하세요. 위아래 방향키로 전체를 읽으세요. Shift를 누른 채 이동하면 선택합니다. Control + 백스페이스는 단어를 삭제합니다. Command + A는 모두 선택, Command + C는 복사, Command + X는 잘라내기, Command + V는 붙여넣기, Command + Z는 실행 취소입니다. 마치려면 Enter를, 취소하려면 Escape를 누르세요	
+ACCESSIBILITY_REWRITE_TEXT_BOX_HELP_MAC	좌우 방향키로 글자 단위로, Option을 누른 채로 단어 단위로 이동하세요. 위아래 방향키로 전체를 읽으세요. Shift를 누른 채 이동하면 선택합니다. Option + 백스페이스는 단어를 삭제합니다. Command + A는 모두 선택, Command + C는 복사, Command + X는 잘라내기, Command + V는 붙여넣기, Command + Z는 실행 취소입니다. 마치려면 Enter를, 취소하려면 Escape를 누르세요	
+ACCESSIBILITY_REWRITE_TEXT_BOX_HELP_WINDOWS	좌우 방향키로 글자 단위로, Control을 누른 채로 단어 단위로 이동하세요. 위아래 방향키로 전체를 읽으세요. Shift를 누른 채 이동하면 선택합니다. Control + 백스페이스는 단어를 삭제합니다. Control + A는 모두 선택, Control + C는 복사, Control + X는 잘라내기, Control + V는 붙여넣기, Control + Z는 실행 취소입니다. 마치려면 Enter를, 취소하려면 Escape를 누르세요	
+ACCESSIBILITY_REWRITE_GLOBAL_PROBLEM_CANCELLED	Hearthstone Maccess에 문제가 생겨 하던 작업을 취소했습니다	
+ACCESSIBILITY_REWRITE_GLOBAL_PROBLEM_POPUP	Hearthstone Maccess가 이 팝업을 읽는 데 문제가 생겨 읽기를 중단했습니다	
+ACCESSIBILITY_REWRITE_GLOBAL_PROBLEM_SCREEN	이 화면에서 Hearthstone Maccess에 문제가 생겼습니다. 멈춰 있으면 뒤로 갔다가 다시 여세요	
+ACCESSIBILITY_REWRITE_FRIENDS_SOCIAL_MENU_UNAVAILABLE	지금은 친구 메뉴를 사용할 수 없습니다.	
+ACCESSIBILITY_REWRITE_KEY_WITH_OPTION	Option + {0}	
+ACCESSIBILITY_REWRITE_KEY_WITH_COMMAND	Command + {0}	
+ACCESSIBILITY_SCREEN_CHOOSE_CHAPTER_TITLE	장을 고르세요	
+ACCESSIBILITY_MODES_TAVERN	선술집	
+ACCESSIBILITY_ACHIEVEMENT_VIEW_COMPLETED	완료됨	
+ACCESSIBILITY_REWRITE_TIME_UNDER_A_MINUTE	1분 미만	
+ACCESSIBILITY_REWRITE_TIME_BOTH	{0} {1}	
+ACCESSIBILITY_REWRITE_TIME_DAYS	{0}일	
+ACCESSIBILITY_REWRITE_TIME_HOURS	{0}시간	
+ACCESSIBILITY_REWRITE_TIME_MINUTES	{0}분	
+ACCESSIBILITY_REWRITE_TIME_LEFT	{0} 남음	
+ACCESSIBILITY_REWRITE_ACTION_AVAILABILITY_UNKNOWN	이 동작을 할 수 있는지 확인할 수 없습니다	
+ACCESSIBILITY_REWRITE_STORY_PROGRESS	{0} / {1}	
+ACCESSIBILITY_REWRITE_STORY_PROGRESS_STEPS	현재 {0}, {1}에 보상	
+ACCESSIBILITY_LIST_AND	그리고	
+ACCESSIBILITY_REWRITE_MENU_LETTERS_HELP	글자를 누르면 그 글자로 시작하는 다음 항목으로 이동합니다	
+ACCESSIBILITY_REWRITE_MENU_AGAIN_HELP	맨 위에서 위쪽 방향키를 누르면 메시지를 다시 들을 수 있습니다	
+ACCESSIBILITY_REWRITE_DIALOG_BACK_CLOSES	백스페이스로 닫습니다	
+ACCESSIBILITY_REWRITE_DIALOG_CLOSE	닫기	
+ACCESSIBILITY_GAMEPLAY_ACTION_FAILED	실패했습니다	
+ACCESSIBILITY_REWRITE_DIALOG_STILL_OPEN	창이 아직 열려 있습니다	
+ACCESSIBILITY_REWRITE_POPUP_CHOOSE_BUTTON	이 팝업에는 닫기 버튼이 없습니다. 버튼 중 하나를 고르세요	
+ACCESSIBILITY_GAMEPLAY_CHOOSE_ONE	고르기	
+ACCESSIBILITY_GAMEPLAY_NOT_YOUR_TURN	내 턴이 아닙니다	
+ACCESSIBILITY_GAMEPLAY_CANT_DO_THAT_NOW	지금은 할 수 없습니다	
+ACCESSIBILITY_GAMEPLAY_CHOICES	선택지	
+ACCESSIBILITY_STATUS_SELECTED	선택됨	
+ACCESSIBILITY_GAMEPLAY_CONFIRM_CHOICES	확정	
+ACCESSIBILITY_GAMEPLAY_WAIT	잠시 기다려 주세요	
+ACCESSIBILITY_GAMEPLAY_NOT_CONFIRMED	게임이 아직 응답하지 않았습니다	
+ACCESSIBILITY_GAMEPLAY_INVALID_TARGET	올바른 대상이 아닙니다	
+ACCESSIBILITY_GAMEPLAY_MULLIGAN_CONFIRM_REQUESTED	확정하는 중	
+ACCESSIBILITY_GAMEPLAY_FINISH_PROMPT_FIRST	먼저 현재 동작을 마치거나 취소하세요	
+ACCESSIBILITY_GAMEPLAY_END_TURN_NOT_CONFIRMED	턴이 아직 끝나지 않았습니다	
+ACCESSIBILITY_GAMEPLAY_CANCELLED	취소됨	
+ACCESSIBILITY_GAMEPLAY_CANT_CANCEL	취소할 수 없습니다	
+ACCESSIBILITY_GAMEPLAY_LOADING	게임을 불러오는 중입니다	
+ACCESSIBILITY_REWRITE_HISTORY_CLOSED	기록 닫힘	
+ACCESSIBILITY_REWRITE_HISTORY_EMPTY	아직 아무 일도 없었습니다	
+ACCESSIBILITY_REWRITE_HISTORY	기록	
+ACCESSIBILITY_GAMEPLAY_READ_OVERLOADED	과부하 {0}	
+ACCESSIBILITY_GAMEPLAY_CHOOSE_AT_LEAST	{0}개 이상 선택하세요	
+ACCESSIBILITY_GAMEPLAY_PLAY_REJECTED	게임이 그 플레이를 거부했습니다	
+ACCESSIBILITY_REWRITE_MAIN_MENU	주 메뉴	
+ACCESSIBILITY_REWRITE_DECK_PICKER	덱을 고르세요	
+ACCESSIBILITY_REWRITE_MODE_PRACTICE	컴퓨터와 연습	
+ACCESSIBILITY_REWRITE_MODE_CASUAL	일반전	
+ACCESSIBILITY_REWRITE_NO_DECKS	덱이 없습니다	
+ACCESSIBILITY_REWRITE_SEARCHING	게임을 찾는 중입니다. 취소하려면 Enter를 누르세요	
+ACCESSIBILITY_REWRITE_MODE	모드: {0}	
+ACCESSIBILITY_REWRITE_DECK	{0}, {1}, {2}	
+ACCESSIBILITY_REWRITE_WILD	야생	
+ACCESSIBILITY_REWRITE_STANDARD	정규	
+ACCESSIBILITY_REWRITE_FIND_REQUESTED	{0} 덱으로 게임을 찾는 중	
+ACCESSIBILITY_REWRITE_FIND_NOT_STARTED	게임 찾기가 시작되지 않았습니다. 화면에 메시지가 있을 수 있습니다	
+ACCESSIBILITY_REWRITE_PLAY_HELP	모드를 고른 다음 덱을 골라 게임을 시작하세요	
+ACCESSIBILITY_REWRITE_GAME_FOUND	게임을 찾았습니다. 불러오는 중	
+ACCESSIBILITY_REWRITE_SEARCHING_SHORT	찾는 중	
+ACCESSIBILITY_REWRITE_SEARCH_CANCELLED	찾기 취소됨	
+ACCESSIBILITY_REWRITE_DECK_INCOMPLETE	이 덱은 완성되지 않았습니다 (카드 {0}장)	
+ACCESSIBILITY_REWRITE_ALREADY_SEARCHING	이미 게임을 찾고 있습니다	
+ACCESSIBILITY_REWRITE_SPEECH_RESTARTED	음성이 다시 시작됨	
+ACCESSIBILITY_REWRITE_OPTIONS_SPEECH_SYSTEM_VOICE_NO_VOICEOVER	음성: 시스템 목소리 (VoiceOver가 실행 중이 아님)	
+ACCESSIBILITY_REWRITE_OPTIONS_SPEECH_SYSTEM_VOICE_PREFERRED	음성: 시스템 목소리 (Return으로 VoiceOver 전환)	
+ACCESSIBILITY_REWRITE_OPTIONS_SPEECH_VOICEOVER	음성: VoiceOver (Return으로 시스템 목소리 전환)	
+ACCESSIBILITY_REWRITE_OPTIONS_WAIT_SHORTER	VoiceOver 대기: {0}퍼센트 짧게	
+ACCESSIBILITY_REWRITE_OPTIONS_WAIT_LONGER	VoiceOver 대기: {0}퍼센트 길게	
+ACCESSIBILITY_REWRITE_OPTIONS_WAIT_NORMAL	VoiceOver 대기: 보통	
+ACCESSIBILITY_REWRITE_OPTIONS_WAIT_OFF	VoiceOver 대기: 꺼짐	
+ACCESSIBILITY_REWRITE_SPEECH_SWITCHED_SYSTEM_VOICE_NO_VOICEOVER	시스템 목소리. Shift+F11과 Shift+F12로 속도를 바꿉니다.	
+ACCESSIBILITY_REWRITE_SPEECH_SWITCHED_SYSTEM_VOICE	시스템 목소리. 말이 끊기지 않지만 점자 디스플레이에는 게임 음성이 표시되지 않습니다. Shift+F11과 Shift+F12로 속도를 바꿉니다.	
+ACCESSIBILITY_REWRITE_SPEECH_SWITCHED_NO_VOICEOVER	VoiceOver가 실행 중이 아니어서 시스템 목소리로 말합니다.	
+ACCESSIBILITY_REWRITE_SPEECH_SWITCHED_VOICEOVER	VoiceOver 음성.	
+ACCESSIBILITY_REWRITE_SPEECH_WAIT_OFF	음성 대기 꺼짐. 새 메시지가 VoiceOver를 끊습니다.	
+ACCESSIBILITY_REWRITE_SPEECH_VOICEOVER_SPEED_UNKNOWN	VoiceOver 속도를 읽을 수 없습니다	
+ACCESSIBILITY_REWRITE_SPEECH_VOICEOVER_SPEED	VoiceOver 분당 약 {0}단어	
+ACCESSIBILITY_REWRITE_SPEECH_WAIT_MINUS	음성 대기, {0}퍼센트 감소. {1}.	
+ACCESSIBILITY_REWRITE_SPEECH_WAIT_PLUS	음성 대기, {0}퍼센트 증가. {1}.	
+ACCESSIBILITY_REWRITE_SPEECH_WAIT	음성 대기. {0}.	
+ACCESSIBILITY_REWRITE_SPEECH_SLOWEST	가장 느림, {0}	
+ACCESSIBILITY_REWRITE_SPEECH_FASTEST	가장 빠름, {0}	
+ACCESSIBILITY_REWRITE_SPEECH_SPEED	속도 {0}	
+ACCESSIBILITY_REWRITE_SPEECH_QUIETEST	가장 작음, {0}	
+ACCESSIBILITY_REWRITE_SPEECH_LOUDEST	가장 큼, {0}	
+ACCESSIBILITY_REWRITE_SPEECH_VOLUME	음량 {0}	
+ACCESSIBILITY_REWRITE_SPEECH_LOWEST	가장 낮음, {0}	
+ACCESSIBILITY_REWRITE_SPEECH_HIGHEST	가장 높음, {0}	
+ACCESSIBILITY_REWRITE_SPEECH_PITCH	음높이 {0}	
+ACCESSIBILITY_REWRITE_SPEECH_RESET	속도, 음량, 음높이 초기화됨	
+ACCESSIBILITY_REWRITE_SPEECH_DEFAULT_VOICE	기본 목소리, {0}	
+ACCESSIBILITY_REWRITE_OPTIONS_DEFAULT_VOICE	기본 목소리	
+ACCESSIBILITY_REWRITE_SPEECH_VOICE_FAILED	{0} 목소리는 여기서 작동하지 않아 바뀌지 않았습니다	
+ACCESSIBILITY_REWRITE_SPEECH_PERCENT	{0}퍼센트	
+ACCESSIBILITY_REWRITE_OPTIONS_SPEECH_NOT_WORKING_WINDOWS	음성: 작동하지 않음 (Tolk.dll을 불러올 수 없음)	
+ACCESSIBILITY_REWRITE_OPTIONS_SPEECH_WINDOWS_VOICE_NO_READER	음성: Windows 목소리 (실행 중인 화면 읽기 프로그램 없음)	
+ACCESSIBILITY_REWRITE_OPTIONS_SPEECH_WINDOWS_VOICE_PREFERRED	음성: Windows 목소리 (Enter로 화면 읽기 프로그램 전환)	
+ACCESSIBILITY_REWRITE_OPTIONS_SPEECH_SCREEN_READER	음성: {0} (Enter로 Windows 목소리 전환)	
+ACCESSIBILITY_REWRITE_SPEECH_WINDOWS_VOICE	Windows 목소리	
+ACCESSIBILITY_GAMEPLAY_UNKNOWN_SECRET	비밀	
+ACCESSIBILITY_GAMEPLAY_UNKNOWN_CARD	알 수 없는 카드	
+ACCESSIBILITY_GAMEPLAY_HERO	영웅	
+ACCESSIBILITY_STATUS_TAUNT	도발	
+ACCESSIBILITY_STATUS_DIVINE_SHIELD	천상의 보호막	
+ACCESSIBILITY_STATUS_STEALTH	은신	
+ACCESSIBILITY_STATUS_FROZEN	빙결	
+ACCESSIBILITY_STATUS_IMMUNE	면역	
+ACCESSIBILITY_STATUS_DORMANT	휴면	
+ACCESSIBILITY_STATUS_SILENCED	침묵	
+ACCESSIBILITY_STATUS_REBORN	환생	
+ACCESSIBILITY_STATUS_WINDFURY	질풍	
+ACCESSIBILITY_STATUS_POISONOUS	독성	
+ACCESSIBILITY_STATUS_LIFESTEAL	생명력 흡수	
+ACCESSIBILITY_STATUS_PLAYABLE	낼 수 있음	
+ACCESSIBILITY_STATUS_USED	사용함	
+ACCESSIBILITY_STATUS_USABLE	사용 가능	
+ACCESSIBILITY_STATUS_CAN_ATTACK	공격 가능	
+ACCESSIBILITY_STATUS_VALID_TARGET	대상	
+ACCESSIBILITY_GAMEPLAY_N_CARDS	카드 {0}장	
+ACCESSIBILITY_GAMEPLAY_YOUR_TURN	내 턴	
+ACCESSIBILITY_GAMEPLAY_DIFF_DISCARDED	버려짐	
+ACCESSIBILITY_GAMEPLAY_CARD	카드	
+ACCESSIBILITY_REWRITE_NO_BUYING	Hearthstone Maccess는 이 목록에서 구매 버튼을 누르지 않습니다	
