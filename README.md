@@ -10,24 +10,25 @@ Po polsku: [przejdź do polskiego opisu](#po-polsku).
 
 Polish (plPL), German (deDE), Spanish (esES), Latin American Spanish (esMX), French (frFR), Italian (itIT), Brazilian Portuguese (ptBR), Russian (ruRU), Japanese (jaJP), Korean (koKR), Thai (thTH), Simplified Chinese (zhCN) and Traditional Chinese (zhTW).
 
-The mod follows the language set for Hearthstone in Battle.net.
-
 Made for Hearthstone Maccess 37.2. Messages added in later versions are spoken in English until the files are updated.
+
+The patch uses the mod's own feature for changing its wording ("Change what the mod says"), so no file of the game or the mod is modified. Game updates and Repair should leave it alone.
 
 ## Install on a Mac
 
 1. Install Hearthstone Maccess.
-2. On this page, choose Code, then Download ZIP, and unzip it.
+2. Download `Hearthstone-Maccess-translations.zip` from [the latest release](https://github.com/Killer-64/Heathstone-access-Mac/releases/latest) and unzip it.
 3. Open `Install translations.command`. If macOS blocks it, type `bash` and a space in Terminal, paste the path of the file, and press Return.
-4. Restart Hearthstone.
 
-## Install on Windows
+The installer picks the language Battle.net has installed next to English. If there are several, it asks for one. If you already changed messages yourself, your wording is kept as a phrase set.
 
-Copy the folder of your language from `strings` into the `Strings` folder inside the Hearthstone folder, so that you get for example `Hearthstone\Strings\plPL\ACCESSIBILITY.txt`. This has not been tested on Windows.
+## Install by hand, also on Windows
+
+In the Hearthstone Maccess app choose "Change what the mod says", then the phrase sets, then "Import a phrase set from a file", and choose the file of your language from `phrases`. This has not been tested, on Windows in particular.
 
 ## Remove
 
-Delete `ACCESSIBILITY.txt` from `Hearthstone/Strings/<your language>`. The mod goes back to English.
+In the Hearthstone Maccess app choose "Change what the mod says", then the phrase sets, then "Use Original wording".
 
 ## Good to know
 
@@ -50,8 +51,7 @@ To poprawka językowa do moda [Hearthstone Maccess](https://arctic-labs.com/stor
 Instalacja na Macu:
 
 1. Zainstaluj Hearthstone Maccess.
-2. Na tej stronie wybierz Code, potem Download ZIP, i rozpakuj plik.
+2. Pobierz `Hearthstone-Maccess-translations.zip` z [najnowszego wydania](https://github.com/Killer-64/Heathstone-access-Mac/releases/latest) i rozpakuj.
 3. Otwórz `Install translations.command`. Jeśli macOS go zablokuje, wpisz w Terminalu `bash` i spację, wklej ścieżkę do pliku i naciśnij Return.
-4. Uruchom ponownie Hearthstone.
 
-Mod używa języka ustawionego dla Hearthstone w Battle.net. Aby usunąć poprawkę, skasuj plik `ACCESSIBILITY.txt` z folderu `Hearthstone/Strings/plPL`. Błędy w tłumaczeniu zgłaszaj w Issues.
+Poprawka korzysta z funkcji moda do zmiany jego komunikatów („Change what the mod says"), więc nie zmienia plików gry ani moda. Aby ją wyłączyć, wybierz w aplikacji Hearthstone Maccess kolejno „Change what the mod says", zestawy komunikatów i „Use Original wording". Błędy w tłumaczeniu zgłaszaj w Issues.

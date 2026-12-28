@@ -1,43 +1,60 @@
 #!/bin/bash
-# Copies the translated messages of Hearthstone Maccess into the game's Strings folder.
-# Usage: double-click, or: bash "Install translations.command" [Hearthstone folder]
+# Installs a translation of Hearthstone Maccess as the mod's own wording ("Change what the mod says").
+# Usage: double-click, or: bash "Install translations.command" [language, such as plPL] [Hearthstone folder]
 here="$(cd "$(dirname "$0")" && pwd)"
-hs="${1:-/Applications/Hearthstone}"
+language="${1:-}"
+hs="${2:-/Applications/Hearthstone}"
+acc="$hs/Accessibility"
 
-if [ ! -d "$hs/Strings" ]; then
-    echo "Hearthstone was not found in $hs."
-    echo "Run this again with the folder, for example: bash \"$0\" \"/path/to/Hearthstone\""
+if [ ! -e "$acc/HearthstoneAccess/HearthstoneAccess.dll" ]; then
+    echo "Hearthstone Maccess was not found in $hs."
+    echo "Install it first: https://arctic-labs.com/store/hearthstone-maccess"
     exit 1
 fi
-[ -e "$hs/Accessibility/HearthstoneAccess/HearthstoneAccess.dll" ] ||
-    echo "Note: Hearthstone Maccess doesn't seem to be installed. Get it from https://arctic-labs.com/store/hearthstone-maccess"
 
-count=0
-failed=0
-for source in "$here"/strings/*/ACCESSIBILITY.txt; do
-    language="$(basename "$(dirname "$source")")"
-    # Only the languages that Battle.net has installed
-    [ -d "$hs/Strings/$language" ] || continue
-    target="$hs/Strings/$language/ACCESSIBILITY.txt"
-    # Another mod's file is kept once, next to the new one
-    if [ -e "$target" ] && ! cmp -s "$source" "$target" && [ ! -e "$target.backup" ]; then
-        cp -p "$target" "$target.backup" || { echo "$language: could not back up the current file"; failed=1; continue; }
-    fi
-    if cp "$source" "$target"; then
-        echo "$language: installed"
-        count=$((count + 1))
+if [ -z "$language" ]; then
+    # The only language next to English that Battle.net has installed is used without asking
+    found=""
+    count=0
+    for file in "$here"/phrases/*.txt; do
+        code="$(basename "$file" .txt)"
+        if [ -d "$hs/Strings/$code" ]; then found="$code"; count=$((count + 1)); fi
+    done
+    if [ "$count" -eq 1 ]; then
+        language="$found"
     else
-        echo "$language: could not be copied"
-        failed=1
+        echo "Languages:"
+        for file in "$here"/phrases/*.txt; do
+            echo "$(basename "$file" .txt): $(sed -n '1s/^# Set: //p' "$file")"
+        done
+        printf "Type the code of your language, such as plPL, and press Return: "
+        read -r language
     fi
-done
+fi
 
-if [ "$failed" -ne 0 ]; then
-    echo "Something went wrong. See above."
+source="$here/phrases/$language.txt"
+if [ -z "$language" ] || [ ! -f "$source" ]; then
+    echo "There is no translation called \"$language\"."
     exit 1
 fi
-if [ "$count" -eq 0 ]; then
-    echo "None of the translated languages is installed in Hearthstone. Choose the language in Battle.net first."
+name="$(sed -n '1s/^# Set: //p' "$source")"
+target="$acc/macos-phrases.txt"
+sets="$acc/phrase-sets"
+mkdir -p "$sets" || exit 1
+
+# Wording that is already there is kept as a phrase set of its own
+if [ -s "$target" ] && ! cmp -s "$source" "$target"; then
+    kept="Before translation $(date '+%Y-%m-%d %H.%M.%S')"
+    { echo "# Set: $kept"; grep -v '^# Set: ' "$target"; } > "$sets/$kept.txt" ||
+        { echo "The current wording could not be saved, so nothing was changed."; exit 1; }
+    echo "Your previous wording is saved as the phrase set \"$kept\"."
+fi
+
+if cp "$source" "$sets/$name.txt" && cp "$source" "$target.new" && mv -f "$target.new" "$target"; then
+    echo "Done. Hearthstone Maccess now uses: $name ($language)."
+    echo "It works right away, even while Hearthstone is running."
+else
+    rm -f "$target.new"
+    echo "The translation could not be copied to $acc."
     exit 1
 fi
-echo "Done. Restart Hearthstone if it is running."
